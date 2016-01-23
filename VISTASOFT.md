@@ -1,10 +1,14 @@
-At this time, most of the information is still at [Vistalab wiki site](http://vistalab.stanford.edu/wiki). 
+# Introduction
+These web pages describes the Magnetic Resonance Imaging software developed and shared by a group of scientists at various research facilities around the world. The main common element is that most of the people who contributed to this repository spent time at Stanford.  But many of the contributions to the repository come well after they left sunny California to other interesting and exciting institutions.
 
+The vast majority of the software in this repository is written in Matlab.  We are currently developing methods so that people without Matlab licenses can also use the software, using modern containers such as docker.  The tools used here also take advantage of the work in other open-source projects, such as SPM, FSL, FreeSurfer, and mrTrix.
+
+At this time, most of the information is still at [Vistalab wiki site](http://vistalab.stanford.edu/wiki). 
 We will be transitioning to this github wiki site over the next few months.
 
-* [Vistasoft](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
-  + [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
-  + [Alignment](mrAlign)
+* [Vistasoft verview](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
+* [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
+* [Alignment](mrAlign)
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
   + [Visual field maps](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Retinotopy_Tutorial)
   + [Population receptive fields](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/PRF_Model)
