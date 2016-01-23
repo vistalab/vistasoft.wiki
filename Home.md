@@ -1,16 +1,15 @@
 # Vistasoft
-The vistasoft tools are an open-source Magnetic Resonance Imaging (MRI) software written and shared by a group of scientists at various research facilities around the world. Stanford is the common thread linking many of the people who contribute to this repository. 
+The vistasoft tools are open-source Magnetic Resonance Imaging (MRI) software. The package was written and shared by a group of scientists who are now at various research facilities around the world. Some history with Stanford (Wandell lab) is a common thread linking many of the people who contribute to this repository. 
 
-The vast majority of the software in this repository is written in Matlab.  We are currently developing methods so that people without Matlab licenses can also use the software, using modern containers such as docker.  The vistasoft tools also integrate with work from other open-source projects, including SPM, FSL, FreeSurfer, and mrTrix.
+The software in this repository is based on Matlab.  We are developing methods to enable people without Matlab licenses to use the algorithms (using modern containers such as docker).  The tools here also integrate with work from other open-source projects, including SPM, FSL, FreeSurfer, and mrTrix.
 
-# Plans
-Most of the vistasoft information is still at [Vistalab wiki site](http://vistalab.stanford.edu/wiki).  Additional and often more up-to-date information can be found at other sites, such as
+# Status
+Most vistasoft information is still at [Vistalab wiki site](http://vistalab.stanford.edu/wiki). We are porting that information here. Additional and often more up-to-date information can be found at other sites, such as
 * [Winawer Lab](https://wikis.nyu.edu/pages/viewpage.action?pageId=53865692)
 * [Mezer lab](http://elsc.huji.ac.il/mezer/pages/resources)
 * [Yeatman lab](http://depts.washington.edu/bdelab/software/)
 * [Dumoulin lab](http://www.fss.uu.nl/psn/web/people/personal/dumoulin/Software.html)
-
-We plan to integrate the information at this github wiki site over the next few months.
+We plan to integrate the information from these various sites into this wiki site over the next few months.
 
 # Tools
 * [Vistasoft](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
