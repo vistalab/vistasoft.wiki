@@ -8,6 +8,7 @@ We will be transitioning to this github wiki site over the next few months.
 
 * [Vistasoft overview](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
+  + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray)
 * [Alignment](mrAlign)
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
   + [Visual field maps](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Retinotopy_Tutorial)
@@ -16,12 +17,16 @@ We will be transitioning to this github wiki site over the next few months.
   + [Automated Fiber Quantification](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/AFQ)
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
   + [LiFE](https://github.com/francopestilli/life)
+  + [Contrack](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack)
 * [Quantitative MR](mrQuant)
-* [Tutorials](tutorials)
+  + mrQ
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
-  + [Mesh](mrMesh)
+  + [Mesh](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#mrMesh)
+  + [Quench](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH)
+  + [DTIQuery](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTIQUERY)
   + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh)
 * Reproducible research and data management
-  + Unit testing
+* [Tutorials](tutorials)
+* Unit testing
   + [Project on scientific transparency] (http://post.stanford.edu)
   + [A commercial venture to support reproducible research] (https://flywheel.io/)
