@@ -6,7 +6,7 @@ The vast majority of the software in this repository is written in Matlab.  We a
 At this time, most of the information is still at [Vistalab wiki site](http://vistalab.stanford.edu/wiki). 
 We will be transitioning to this github wiki site over the next few months.
 
-* [Vistasoft verview](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
+* [Vistasoft overview](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
 * [Alignment](mrAlign)
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
