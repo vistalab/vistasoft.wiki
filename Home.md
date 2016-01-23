@@ -17,6 +17,6 @@ We will be transitioning to this github wiki site over the next few months.
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
   + [Mesh](mrMesh)
   + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh)
-* [Data management]
+* Reproducible research and data management
   + Project on scientific transparency (http://post.stanford.edu)
   + A commercial venture to support reproducible research (https://flywheel.io/)
