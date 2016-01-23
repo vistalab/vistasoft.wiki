@@ -13,8 +13,8 @@ Most of the vistasoft information is still at [Vistalab wiki site](http://vistal
 We plan to integrate the information at this github wiki site over the next few months.
 
 # Tools
-* [Vistasoft overview](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
-* [General Tutorials](tutorials)
+* [Vistasoft](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
+* [Tutorials](tutorials)
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray)
 * [Alignment](mrAlign)
@@ -28,6 +28,7 @@ We plan to integrate the information at this github wiki site over the next few 
   + [Contrack](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack)
 * [Quantitative MR](mrQuant)
   + mrQ
+  + Quantitative PD
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
   + [Mesh](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#mrMesh)
   + [Quench](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH)
