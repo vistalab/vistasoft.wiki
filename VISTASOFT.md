@@ -7,6 +7,7 @@ At this time, most of the information is still at [Vistalab wiki site](http://vi
 We will be transitioning to this github wiki site over the next few months.
 
 * [Vistasoft overview](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
+* [General Tutorials](tutorials)
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray)
 * [Alignment](mrAlign)
@@ -26,7 +27,6 @@ We will be transitioning to this github wiki site over the next few months.
   + [DTIQuery](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTIQUERY)
   + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh)
 * Reproducible research and data management
-* [Tutorials](tutorials)
-* Unit testing
+  + Unit testing
   + [Project on scientific transparency] (http://post.stanford.edu)
   + [A commercial venture to support reproducible research] (https://flywheel.io/)
