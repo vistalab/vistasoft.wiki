@@ -1,4 +1,4 @@
-# Introduction
+# Vistasoft
 The vistasoft tools are an open-source Magnetic Resonance Imaging (MRI) software written and shared by a group of scientists at various research facilities around the world. Stanford is the common thread linking many of the people who contribute to this repository. 
 
 The vast majority of the software in this repository is written in Matlab.  We are currently developing methods so that people without Matlab licenses can also use the software, using modern containers such as docker.  The vistasoft tools also integrate with work from other open-source projects, including SPM, FSL, FreeSurfer, and mrTrix.
