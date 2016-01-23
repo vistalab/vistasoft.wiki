@@ -3,8 +3,8 @@ At this time, most of the information is still at [Vistalab wiki site](http://vi
 We will be transitioning to this wiki site over the next few months.
 
 * [Vistalab MRI tools](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
-*[Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
-* [Alignment](mrAlign)
++ [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
++ [Alignment](mrAlign)
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
 * [Visual field maps]
 * [Population receptive fields]
