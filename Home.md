@@ -18,6 +18,8 @@ We plan to integrate the information from these various sites into this wiki sit
 There are a number of different tools within vistasoft.  These span analyses of anatomical, functional, and diffusion data. Here is a top-level summary of the tools
 
 * [Vistasoft](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software) - General guidelines and information
+  + Unit testing
+  + [Git usage](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/GIT)
 * [Tutorials](tutorials) - Tutorials for tools that are most widely used
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
@@ -38,6 +40,5 @@ There are a number of different tools within vistasoft.  These span analyses of 
   + [DTIQuery](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTIQUERY) - interactive visualization
   + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh) Cortical flattening
 * Reproducible research and data management
-  + Unit testing
   + [Project on scientific transparency] (http://post.stanford.edu)
   + [A commercial venture to support reproducible research] (https://flywheel.io/)
