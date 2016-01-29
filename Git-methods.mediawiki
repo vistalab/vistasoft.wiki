@@ -1,6 +1,6 @@
-We store [[VISTASOFT]] and [[PDC]] project repositories on [http://github.com/ github]. 
+We store [[VISTASOFT]] on [http://github.com/ github]. 
 
-The [[GIT]] model we have adopted for vistalab and scienstanford is this.
+The [[GIT]] model we have adopted for vistalab is this.
 
 * Obtain a [http://github.com github account].  (They are free.)
 * To use software from a repository, clone it from github to your computer
