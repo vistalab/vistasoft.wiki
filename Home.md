@@ -17,27 +17,26 @@ We plan to integrate the information from these various sites into this wiki sit
 
 There are a number of different tools within vistasoft.  These span analyses of anatomical, functional, and diffusion data. Here is a top-level summary of the tools
 
-* [Vistasoft](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
-* [Tutorials](tutorials)
+* [Vistasoft](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software) - General guidelines and information
+* [Tutorials](tutorials) - Tutorials for tools that are most widely used
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
-  + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray)
-* [Alignment](mrAlign)
+  + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
+  + [Alignment](mrAlign) - Aligning various modalities to T1-anatomical
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
-  + [Visual field maps](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Retinotopy_Tutorial)
-  + [Population receptive fields](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/PRF_Model)
+  + [Visual field maps](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Retinotopy_Tutorial) - Traveling wave
+  + [Population receptive fields](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/PRF_Model) - pRF methods
 * [Diffusion weighted MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrDiffusion)
   + [Automated Fiber Quantification](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/AFQ)
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
   + [LiFE](https://github.com/francopestilli/life)
   + [Contrack](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack)
 * [Quantitative MR](mrQuant)
-  + mrQ
-  + Quantitative PD
+  + mrQ - Quantitative T1 and PD mapping
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
-  + [Mesh](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#mrMesh)
-  + [Quench](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH)
-  + [DTIQuery](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTIQUERY)
-  + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh)
+  + [Mesh](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#mrMesh) - interactive cortical surface and overlay visualization
+  + [Quench](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH) - interactive fascicle visualization
+  + [DTIQuery](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTIQUERY) - interactive visualization
+  + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh) Cortical flattening
 * Reproducible research and data management
   + Unit testing
   + [Project on scientific transparency] (http://post.stanford.edu)
