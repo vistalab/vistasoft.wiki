@@ -1,10 +1,12 @@
 # Vistasoft
-The vistasoft tools are open-source Magnetic Resonance Imaging (MRI) software. The package was written and shared by a group of scientists who are now at various research facilities around the world. Some history with Stanford (Wandell lab) is a common thread linking many of the people who contribute to this repository. 
+Vistasoft is open-source Magnetic Resonance Imaging (MRI) software written in Matlab. The package was written by a group of scientists who are now at various research facilities around the world. A history with Stanford (Wandell lab) is a common thread linking many of the people who contribute to this repository. 
 
-The software in this repository is based on Matlab.  We are developing methods to enable people without Matlab licenses to use the algorithms (using modern containers such as docker).  The tools here also integrate with work from other open-source projects, including SPM, FSL, FreeSurfer, and mrTrix.
+The tools here also integrate with work from other open-source projects, including SPM, FSL, FreeSurfer, and mrTrix.
+
+We are developing methods to enable people without Matlab licenses to use the algorithms (using modern containers such as docker).  
 
 # Status
-Most vistasoft information is still at [Vistalab wiki site](http://vistalab.stanford.edu/wiki). We are porting that information here. Additional and often more up-to-date information can be found at other sites, such as
+Most vistasoft information is presently available at the [Vistalab wiki site](http://vistalab.stanford.edu/wiki). Our intention is to port th information here. Additional - and often more up-to-date information - can be found at other sites, such as
 * [Winawer Lab](https://wikis.nyu.edu/pages/viewpage.action?pageId=53865692)
 * [Mezer lab](http://elsc.huji.ac.il/mezer/pages/resources)
 * [Yeatman lab](http://depts.washington.edu/bdelab/software/)
@@ -12,6 +14,9 @@ Most vistasoft information is still at [Vistalab wiki site](http://vistalab.stan
 We plan to integrate the information from these various sites into this wiki site over the next few months.
 
 # Tools
+
+There are a number of different tools within vistasoft.  These span analyses of anatomical, functional, and diffusion data. Here is a top-level summary of the tools
+
 * [Vistasoft](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
 * [Tutorials](tutorials)
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
