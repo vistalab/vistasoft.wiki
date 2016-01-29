@@ -20,6 +20,7 @@ There are a number of different tools within vistasoft.  These span analyses of 
 * [Vistasoft](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software) - General guidelines and information
   + Unit testing
   + [Git usage](Git usage)  OLD PAGE:  (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/GIT)
+  + [Git methods](Git methods)  TEST
 * [Tutorials](tutorials) - Tutorials for tools that are most widely used
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
