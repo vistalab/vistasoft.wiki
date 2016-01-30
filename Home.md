@@ -34,6 +34,7 @@ There are a number of different tools within vistasoft.  These span analyses of 
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
   + [LiFE](https://github.com/francopestilli/life)
   + [Contrack](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack)
+  + [Use MrTrix with vistasoft]
 * [Quantitative MR](mrQuant)
   + mrQ - Quantitative T1 and PD mapping
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
