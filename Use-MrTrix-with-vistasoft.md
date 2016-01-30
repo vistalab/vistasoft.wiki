@@ -24,7 +24,9 @@ See Michael Perry about dockerization.
 
 # Enable Multi-threading
 By default MRtrix will read a configuration file for additional options. Among those options is Multi-Threading. The configuration file (.mrtrix.conf) should be stored in your home directory. Run the following command in your shell to enable the multi-threading option in MRtrix - you can adjust the number of threads as you like.
+
  `echo "NumberOfThreads: 4" > $HOME/.mrtrix.conf`
+
 Setting the number of threads to a large value (e.g., 130) will use all the available cores on the current machine without crashing. See the [MRtrix documentation] (http://jdtournier.github.io/mrtrix-0.2/install/unix.html) for more info.
 
 # Run MRTrix
