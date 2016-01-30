@@ -5,9 +5,11 @@ Elsewhere, we describe how to run MRtrix on local data. We often use MRtrix alon
 
 This page still assumes MRTrix version 2. Now MRTrix team developed the later version of the MRTrix, MRTrix version 3. The functions in vistasoft is only compatible with MRTrix version 2 now.
 
+See [MRTrix Exampmles](MRTrix Examples) for a example usage with vistasoft. 
+
 # Install MRtrix
 
-If you are running Ubuntu, mrtrix is part of the neurodebian command set. You should check to see that the [http://neuro.debian.net/# neurodebian repo] is installed, and then use that to install the mrtrix package. 
+If you are running Ubuntu, mrtrix is part of the neurodebian command set. You should check to see that the neurodebian repo [http://neuro.debian.net/#] is installed, and then use that to install the mrtrix package. 
 
 [MRtrix] can also be downloaded from this site [https://www.nitrc.org/projects/mrtrix/]. 
 
