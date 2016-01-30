@@ -20,7 +20,7 @@ There is a github repository for the developmental version [https://github.com/j
 See Michael Perry about dockerization. 
 
 # Build MRTrix
-
+See the [MRtrix documentation] (http://jdtournier.github.io/mrtrix-0.2/install/unix.html) for information on building, required libraries.
 
 # Enable Multi-threading
 By default MRtrix will read a configuration file for additional options. Among those options is Multi-Threading. The configuration file (.mrtrix.conf) should be stored in your home directory. Run the following command in your shell to enable the multi-threading option in MRtrix - you can adjust the number of threads as you like.
