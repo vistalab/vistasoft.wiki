@@ -27,7 +27,7 @@ See Michael Perry about dockerization.
 # Run MRTrix
 To check that you can run MRtrix (ie that the install went ok) try:
 
-  mrview
+ `mrview `
 
 If you get a window, relax, everything worked out just fine.
 
