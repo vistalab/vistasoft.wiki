@@ -45,7 +45,9 @@ The conversion from mrDiffusion format to mrTrix format has following steps.
 First step is to convert DWI data in nifti format in .mif format. To do that, run
  
 ` dwRawFile = 'dwi_raw_preprocessed.nii.gz' % Raw diffusion data in nifti format, and has been already preprocessed in mrDiffusion tool`
+
  `files.dwi = 'dwi.mif' % File name for dwi file in .mif format`
+
  `mrtrix_mrconvert(dwRawFile, files.dwi)`
 
 in MATLAB window. 
