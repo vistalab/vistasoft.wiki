@@ -15,4 +15,7 @@ ET is an extension of the LiFE [Pestilli et al, 2014 _Nat Methods_](http://www.n
 
 
 # Sample dataset and script 
-Hiromasa Takemura is planning to organize the sample dataset to run example Ensemble Tractography analysis. To be announced. 
+Hiromasa Takemura is planning to organize the sample dataset to run example Ensemble Tractography analysis. To be announced.
+
+# Reference for Ensemble Tracotgraphy
+Takemura H, Caiafa CF, Wandell BA, Pestilli F (2016) Ensemble Tractography. PLoS Comput Biol 12(2): e1004692. doi:10.1371/journal.pcbi.1004692
