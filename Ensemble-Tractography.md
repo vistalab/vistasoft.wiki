@@ -6,7 +6,7 @@ This page is still under construction. Final goal of this wiki is to describe th
 ET is an extension of the LiFE [Pestilli et al, 2014 _Nat Methods_](http://www.nature.com/nmeth/journal/v11/n10/abs/nmeth.3098.html). Recent LiFE release includes specific functions for performing ET analyses. 
 
 ## Required packages
-* MATLAB (2012b or later) 
+* MATLAB (2012b or later; not extensively tested in MATLAB2015b) 
 * [Vistasoft](https://github.com/vistalab/vistasoft/wiki)
 * [LiFE](https://github.com/francopestilli/life)
 
