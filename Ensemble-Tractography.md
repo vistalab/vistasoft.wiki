@@ -13,6 +13,22 @@ ET is an extension of the LiFE [Pestilli et al, 2014 _Nat Methods_](http://www.n
 ## Optional packages
 * [MrTrix](https://github.com/vistalab/vistasoft/wiki/Use%20MrTrix%20with%20vistasoft)
 
+# Before starting
+Make a link to mrDiffusion preprocessing... 
+
+# Performing Tractography using multiple parameter settings
+Write a quick instruction to feTrack...
+
+# Coverting tractography results into vistasoft format
+
+
+# Creating candidate Ensemble Tractography Connectome
+
+
+# Run LiFE 
+
+
+# ET-preselection model
 
 # Sample dataset and script 
 Hiromasa Takemura is planning to organize the sample dataset to run example Ensemble Tractography analysis. To be announced.
