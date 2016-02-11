@@ -12,6 +12,7 @@ ET is an extension of the LiFE [Pestilli et al, 2014 _Nat Methods_](http://www.n
 
 ## Optional packages
 * [MrTrix](https://github.com/vistalab/vistasoft/wiki/Use%20MrTrix%20with%20vistasoft)
+* [Camino] (http://www.camino.org.uk)
 
 # Before starting
 Make a link to mrDiffusion preprocessing... 
