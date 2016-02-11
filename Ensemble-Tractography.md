@@ -1,4 +1,4 @@
-This page describes how to use Ensemble Tractography (ET) for identifying white matter fascicles from diffusion MRI data. ET is an idea proposed by Takemura, Caiafa, Wandell & Pestilli (2016) <http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004692>. 
+This page describes how to use Ensemble Tractography (ET) for identifying white matter fascicles from diffusion MRI data. ET is an idea proposed by (Takemura, Caiafa, Wandell & Pestilli (2016) <http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004692>. 
 
 This page is still under construction. Final goal of this wiki is to describe the detailed instructions with sample dataset and scripts for performing ET analysis. 
 
