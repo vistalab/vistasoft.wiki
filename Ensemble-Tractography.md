@@ -5,6 +5,9 @@ This page is still under construction. Final goal of this wiki is to describe th
 # System Requirements
 ET is an extension of the LiFE [Pestilli et al, 2014 _Nat Methods_](http://www.nature.com/nmeth/journal/v11/n10/abs/nmeth.3098.html). Recent LiFE release includes specific functions for performing ET analyses. 
 
+For ET project, we are mostly developing all codes under Ubuntu 14.04 LTS or Ubuntu 12. 
+We have tested basic LiFE codes worked under Mac OS X and Windows 8, but not extensively tested in many OS environments. 
+
 ## Required packages
 * MATLAB (2012b or later; not extensively tested in MATLAB2015b) 
 * [Vistasoft](https://github.com/vistalab/vistasoft/wiki)
