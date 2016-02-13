@@ -27,7 +27,7 @@ For performing ET, we have to run tractography using different parameter setting
 
 [feTrack] (https://github.com/francopestilli/life/blob/master/track/feTrack.m) includes option to use the different parameters, such as curvature threshold and stopping criterion. 
 
-Example to create five different connectomes using different curvature threshold:
+Example MATLAB script to create five different connectomes using different curvature threshold:
 
       dtFile = '/data/humandata/diffusion/S1/dti64trilin/dt6.mat';
       fibersFolder = '/data/humandata/diffusion/S1/dti64trilin/fibers/ET_candidate;
@@ -42,7 +42,11 @@ Example to create five different connectomes using different curvature threshold
 For controlling other MRTrix tractography parameters, see the instruction in [MRTrix wiki] (http://jdtournier.github.io/mrtrix-0.2/commands/streamtrack.html). 
 
 # Coverting tractography results into vistasoft format
+MRTrix produces streamlines in .tck format. The first step is to convert .tck format to .pdb format used in vistasoft. 
 
+In order to convert .tck file, please use please use [mrtrix_tck2pdb.m](https://github.com/vistalab/vistasoft/blob/master/external/mrtrix/mrtrix_tck2pdb.m) in vistasoft.
+
+    mrtrix_tck2pdb('S1_SDPROB_lmax8_500000.tck', 'S1_SDPROB_lmax8_500000.pdb')
 
 # Creating candidate Ensemble Tractography Connectome
 
