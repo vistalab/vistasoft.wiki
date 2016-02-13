@@ -8,22 +8,27 @@ ET is an extension of the LiFE [Pestilli et al, 2014 _Nat Methods_](http://www.n
 For ET project, we are mostly developing all codes under Ubuntu 14.04 LTS or Ubuntu 12. 
 We have tested basic LiFE codes worked under Mac OS X and Windows 8, but not extensively tested in many OS environments. 
 
-## Required packages
+## Required software packages
 * MATLAB (2012b or later; not extensively tested in MATLAB2015b) 
 * [Vistasoft](https://github.com/vistalab/vistasoft/wiki)
 * [LiFE](https://github.com/francopestilli/life)
 
 ## Optional packages
-* [MrTrix](https://github.com/vistalab/vistasoft/wiki/Use%20MrTrix%20with%20vistasoft)
+* [MRTrix](https://github.com/vistalab/vistasoft/wiki/Use%20MrTrix%20with%20vistasoft)
 * [Camino] (http://www.camino.org.uk)
 
 # Before starting
 The ET analysis requires the preprocessed diffusion MRI dataset in nifti format, with b-value and b-vecs reorientation throughout the correction. Please see [the page] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTI_Preprocessing) describing the preprocessing methods in vistasoft. 
 
-For using MrTrix for tractography, you have to convert nifti files into MrTrix (.mif) format. Please see [this page] (https://github.com/vistalab/vistasoft/wiki/Use%20MrTrix%20with%20vistasoft) for an instruction.
+For using MrTrix for tractography, you have to convert nifti files into MRTrix (.mif) format. Please see [this page] (https://github.com/vistalab/vistasoft/wiki/Use%20MrTrix%20with%20vistasoft) for an instruction.
 
 # Performing Tractography using multiple parameter settings
-Write a quick instruction to feTrack...
+For performing ET, we have to run tractography using different parameter settings. 
+
+[feTrack] (https://github.com/francopestilli/life/blob/master/track/feTrack.m) includes option to use the different parameters, such as curvature threshold and stopping criterion. 
+
+
+For controlling other MRTrix tractography parameters, see the instruction in [MRTrix wiki] (http://jdtournier.github.io/mrtrix-0.2/commands/streamtrack.html). 
 
 # Coverting tractography results into vistasoft format
 
