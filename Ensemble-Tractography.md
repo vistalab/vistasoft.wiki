@@ -18,7 +18,9 @@ We have tested basic LiFE codes worked under Mac OS X and Windows 8, but not ext
 * [Camino] (http://www.camino.org.uk)
 
 # Before starting
-Make a link to mrDiffusion preprocessing... 
+The ET analysis requires the preprocessed diffusion MRI dataset in nifti format, with b-value and b-vecs reorientation throughout the correction. Please see [the page] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTI_Preprocessing) describing the preprocessing methods in vistasoft. 
+
+For using MrTrix for tractography, you have to convert nifti files into MrTrix (.mif) format. Please see [this page] (https://github.com/vistalab/vistasoft/wiki/Use%20MrTrix%20with%20vistasoft) for an instruction.
 
 # Performing Tractography using multiple parameter settings
 Write a quick instruction to feTrack...
