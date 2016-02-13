@@ -28,6 +28,7 @@ For performing ET, we have to run tractography using different parameter setting
 [feTrack] (https://github.com/francopestilli/life/blob/master/track/feTrack.m) includes option to use the different parameters, such as curvature threshold and stopping criterion. 
 
 Example to create five different connectomes using different curvature threshold:
+
       dtFile = '/data/humandata/diffusion/S1/dti64trilin/dt6.mat';
       fibersFolder = '/data/humandata/diffusion/S1/dti64trilin/fibers/ET_candidate;
       lmax = 8; % CSD parameter
