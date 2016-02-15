@@ -1,5 +1,3 @@
-# Remote data
-
 Both tutorials and unit testing require access to specific data sets.  Often the size of the data make it inappropriate for storing in git.  Hence, we are using the cloud to store the data and we are using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) for accessing the data.
 
 The MR data for testing and tutorials are stored on an open server - no permission is required to read the data or download it.  
