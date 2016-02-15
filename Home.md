@@ -21,7 +21,7 @@ There are a number of different tools within vistasoft.  These span analyses of 
   + [Git methods](Git methods)  - Tips for using GIT
   + Unit testing - Vistasoft unit testing (mrvTest)
   + [Database access via SDM](https://flywheel.io) - Our plans for integration with general databases
-  + [Remote Data via RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) - Our integration with remote (static) data
+  + [Remote Data via RemoteDataToolbox](Remote data) - Our integration with remote (static) data
 * [Tutorials](tutorials) - Tutorials for tools that are most widely used
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
