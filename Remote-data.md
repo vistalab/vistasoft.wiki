@@ -4,7 +4,7 @@ At the moment, we are using an Amazon machine running an Archiva server to serve
 
 Data used by Vistasoft and related programs (e.g., AFQ) can be downloaded from the server freely, no permission is required.  You must have permission to upload new data to the server.  Contact Brian if you feel you need permission.
 
-## Initializing the RDT object
+### Initializing the RDT object
 
 To use RDT, create a remote data client object. 
 
@@ -14,7 +14,7 @@ The rd object has a set of methods that interact with the remote data from the M
 
 Creating the object with the 'vistasoft' argument populates the fields of the rd object with the appropriate values.  The values are specified in json files stored in the vistasoft/rdt directory.
 
-## Organization of the remote data
+### Organization of the remote data
 
 ### Folders
 
@@ -27,11 +27,11 @@ The data are called 'artifacts'. Often an artifact will consist of a single file
 ### Multiple files in an artifact
 The RDT typically stores all files with a common base name (but different extensions) together as a single artifact.  Thus, if you have a tif-file and a mat-file with the same name, they will be stored in the same artifact but they will be of two different 'types'.  In this case 'type' of 'tif' and 'mat'.
 
-## Listing the remote data
+### Listing the remote data
 
 `artifacts = rd.listArtifacts`
 
-## Data types
+### Data types
 
 ### Downloading mat-files
 
