@@ -14,7 +14,7 @@ The rd object has a set of methods that interact with the remote data from the M
 
 Creating the object with the 'vistasoft' argument populates the fields of the rd object with the appropriate values.  The values are specified in json files stored in the vistasoft/rdt directory.
 
-### Organization of the remote data
+### Vistasoft data repository
 
 ### Folders
 
