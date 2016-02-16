@@ -1,6 +1,6 @@
 For several reasons, including tutorials and unit testing, it is useful to have access to specific data. The size of the MRI data needed for these purposes can be large, making it inappropriate to store them in the git repository.  To address this problem, we use cloud storage.  We retrieve and store the data using a set of Matlab tools in the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) for accessing the data.
 
-At the moment, we are using an Amazon machine running an Archiva server to serve the data.  You can [browse the vistasoft data](http://52.32.77.154/#browse~vistasoft/validate.fmri).  Scripts illustrating how to use the Remote Data Toolbox (RDT) are in the [vistasoft/rdt directory](https://github.com/vistalab/vistasoft/tree/master/rdt). We are migrating vistasoft related data to the server using scripts in that directory. 
+At the moment, we are using an Amazon machine running an Archiva server to serve the data.  You can [browse the vistasoft data](http://52.32.77.154/#browse\~vistasoft/validate.fmri).  Scripts illustrating how to use the Remote Data Toolbox (RDT) are in the [vistasoft/rdt directory](https://github.com/vistalab/vistasoft/tree/master/rdt). We are migrating vistasoft related data to the server using scripts in that directory. 
 
 Data used by Vistasoft and related programs (e.g., AFQ) can be downloaded from the server freely, no permission is required.  You must have permission to upload new data to the server.  Contact Brian if you feel you need permission.
 
