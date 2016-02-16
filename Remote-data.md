@@ -1,22 +1,18 @@
-Both tutorials and unit testing require access to specific data sets.  Often the size of the data make it inappropriate for storing in git.  Hence, we are using the cloud to store the data and we are using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) for accessing the data.
+For several reasons, including tutorials and unit testing, it is useful to have access to specific data. The size of the MRI data needed for these purposes can be large, making it inappropriate to store them in the git repository.  To address this problem, we use cloud storage.  We retrieve and store the data using a set of Matlab tools in the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) for accessing the data.
 
-The MR data for testing and tutorials are stored on an open server - no permission is required to read the data or download it.  
+At the moment, we are using an Amazon machine running an Archiva server to serve the data.  You can [browse the vistasoft data](http://52.32.77.154/#browse~vistasoft/validate.fmri).  Scripts illustrating how to use the Remote Data Toolbox (RDT) are in the [vistasoft/rdt directory](https://github.com/vistalab/vistasoft/tree/master/rdt). We are migrating vistasoft related data to the server using scripts in that directory. 
 
-The server is an Amazon machine running an Archiva server.  You can [browse the vistasoft data](http://52.32.77.154/#browse~vistasoft/validate.fmri).  We are migrating the data to the Archiva server using the rdtPublish<>.m scripts in the rdt sub-directory. You must have permission to upload new data to the server.  Contact Brian if you feel you need permission.
-
-# Using the RDT
-
-Scripts showing how to use the Remote Data Toolbox (RDT) are in the vistasoft/rdt directory. 
-
-The basic principle of the RDT is this.  You create a remote data client object. This object includes a set of methods that let you interact with the remote data from the Matlab command line.   This section of the wiki provides an overview of the object and how to use it to download data files.
+Data used by Vistasoft and related programs (e.g., AFQ) can be downloaded from the server freely, no permission is required.  You must have permission to upload new data to the server.  Contact Brian if you feel you need permission.
 
 ## Initializing the RDT object
 
-You create an rd object for the vistasoft section of the repository with the command
+To use RDT, create a remote data client object. 
 
 `rd = RdtClient('vistasoft')`
 
-Creating the object this way populates the fields of the rd object with the appropriate values.
+The rd object has a set of methods that interact with the remote data from the Matlab command line.   This section of the wiki provides an overview of the object and how to use it to download data files.
+
+Creating the object with the 'vistasoft' argument populates the fields of the rd object with the appropriate values.  The values are specified in json files stored in the vistasoft/rdt directory.
 
 ## Organization of the remote data
 
@@ -44,4 +40,3 @@ The RDT typically stores all files with a common base name (but different extens
 ### Downloading image files
 
 ### Downloading json files
-
