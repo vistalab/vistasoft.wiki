@@ -8,17 +8,17 @@ Data used by Vistasoft and related programs (e.g., AFQ) can be downloaded from t
 
 Here is a simple way to get started.  Below, I provide more background
 
-`   rd = RdtClient('vistasoft')
+    rd = RdtClient('vistasoft')
     rd.crp('/validate/functional/mrBOLD_01')
-    data = rd.readArtifact('xxx','type','mat')`
+    data = rd.readArtifact('xxx','type','mat')
 
 In this example, the data in the file XXX are returned to the variable data.
 
 Here is another, slightly different example
 
-`   rd = RdtClient('vistasoft')
+    rd = RdtClient('vistasoft')
     rd.crp('/validate/functional/mrBOLD_01')
-    fname = rd.readArtifact('xxx','type','gz','destinationFolder',pwd);`
+    fname = rd.readArtifact('xxx','type','gz','destinationFolder',pwd);
 
 In this example, the file input.nii.gz is placed in the current working directory.
 
