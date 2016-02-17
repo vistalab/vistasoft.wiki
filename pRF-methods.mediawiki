@@ -1,0 +1,13 @@
+[http://white.stanford.edu/~brian/papers/mri/2007-Dumoulin-NI.pdf Dumoulin and Wandell (2008)] developed a model-based method that uses the BOLD time course to estimate models of population receptive fields (pRF).  Here we describe the mrVista implementation of this method.
+
+* There is a [[pRF_Tutorial|'''pRF Tutorial''']] page which walks through a particular [http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip sample pRF data set].
+* There is also a [[Retinotopy_Tutorial|'''Tutorial''' on older "traveling wave" analyses of retinotopy data]].
+
+The pRF method works well in V1/V2.  We have discovered that the assumption of spatial summation fails in much of extrastriate cortex.  We are developing an approach to managing based on a [[CSS model | Compressive spatial summation model ]]. Visit the [[CSS model]] page for more information.
+
+= Introduction = 
+The pRF analysis estimates the parameters of an explicit model of the population of receptive fields within an MR voxel. The simplest pRF model is a two-dimensional circular Gaussian. In addition, we have implemented a difference of circular Gaussian an oval Gaussian model, sum of positive Gaussians, sum of unsigned Gaussians and others. Some of these models are accessible for the graphical interface, but others require evaluation from the command line. We anticipate the list of models will expand over the years.  
+
+In the first part of this tutorial, we describe the procedure for fitting the circular, symmetric pRF.  For this case the field map is defined by the estimated center positions of the Gaussians, (x,y), and the population receptive field size is determined by the Gaussian standard deviation (sigma).  Other pRF summaries, such as the proportion of the receptive field in the contra- and ipsilateral visual field (laterality) can be derived and visualized from the estimated parameters. 
+
+Later in the tutorial we explain how to run the code from the [http://white.stanford.edu/newlm/index.php/PRF_Tutorial#Command_line_pRF_models command line] and write code for more general models.  We describe the procedure using the data set which can be downloaded from [http://white.stanford.edu/software Not Yet Implemented]. This data set measures 3 deg bars moving across visual field, measured and analyzed by Hiroshi Horiguchi. You can follow through this page using the data set.
