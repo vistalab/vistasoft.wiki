@@ -53,7 +53,7 @@ The pRF method uses the experimental stimulus as part of the estimation process.
 
 You can specify these stimuli from: '''Analysis | Retinotopic Model | Set Stimulus Parameters'''. You will get a window like the one shown below. In this example data set, the parameters are already set.  Just view them and click 'OK'.
 
-[[Image:DefineStimParams.jpg|thumb|right|300 px|Set stimulus parameters]]
+[[Image:http://web.stanford.edu/group/vista/wikiupload/e/ed/DefineStimParams.jpg|thumb|right|300 px|Set stimulus parameters]]
 
 For each ''Scan number'' specify a ''stimulus type''. Three predefined stimuli (wedge, ring or bars) are available. For each of these types you are asked to specify the ''stimulus size'', which is the radius of the most peripheral point of the contrast signal (in deg from the fovea). You will be asked for other parameters that may be specific to that stimulus. 
 
