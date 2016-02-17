@@ -1,3 +1,6 @@
+
+[http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/PRF_Model Original page we are migrating]
+
 [http://white.stanford.edu/~brian/papers/mri/2007-Dumoulin-NI.pdf Dumoulin and Wandell (2008)] developed a model-based method that uses the BOLD time course to estimate models of population receptive fields (pRF).  Here we describe the mrVista implementation of this method.
 
 * There is a [[pRF_Tutorial|'''pRF Tutorial''']] page which walks through a particular [http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip sample pRF data set].
