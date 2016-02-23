@@ -50,6 +50,17 @@ In order to convert .tck file, please use please use [mrtrix_tck2pdb.m](https://
 
 # Creating candidate Ensemble Tractography Connectome
 
+Once you converted each .tck file into .pdb file, the next step is concatenating the connectome to create a candidate Ensemble Tractography Connectome. 
+
+To do so, we could use [et_concatenateconnectomes.m] (https://github.com/francopestilli/life/blob/master/utility/ET/et_concatenateconnectomes.m) under LiFE distribution.
+
+Example usage:
+    fginput = {'S1_LH_Occipital_curv0p25SPC_cand.pdb','S1_LH_Occipital_curv0p5SPC_cand.pdb',...
+    'S1_LH_Occipital_curv1SPC_cand.pdb','S1_LH_Occipital_curv2SPC_cand.pdb','S1_LH_Occipital_curv4SPC_cand.pdb'}
+    fname = 'S1_LH_Occipital_ETCrand_cand.mat';
+    et_concatenateconnectomes(fginput, fname) 
+
+This function enables us to combine the connectome filed (.pdb files derived from different tractography parameters) into a single connectome file (in this case .mat format, but this can be .pdb format too). 
 
 # Run LiFE 
 
