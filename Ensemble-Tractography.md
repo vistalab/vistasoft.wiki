@@ -72,8 +72,8 @@ See [life_demo] (https://github.com/francopestilli/life/blob/master/scripts/life
 
 Example usage: 
 
-    dwiFile       = 'S1_DWI_run1_preprocessed.nii.gz'; # Preprocessed DWI file used for tractography
-    dwiFileRepeat = 'S1_DWI_run2_preprocessed.nii.gz'; # Preprocessed DWI file for cross-validation
+    dwiFile       = 'S1_DWI_run1_preprocessed.nii.gz'; # Preprocessed DWI used for tractography
+    dwiFileRepeat = 'S1_DWI_run2_preprocessed.nii.gz'; # Preprocessed DWI for cross-validation
     t1File        = 't1_acpc.nii.gz'; # T1-weighted anatomy (nifti format) 
     fgFileName    = 'S1_ETC_cand.mat'; # Candidate connectome generated in a previous step
     feFileName    = 'S1_ETC_optimized.mat'; # Final connectome file as an output
