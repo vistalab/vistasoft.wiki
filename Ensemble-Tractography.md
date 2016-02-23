@@ -59,13 +59,28 @@ Example usage:
     fginput = {'S1_curv0p25SPC_cand.pdb','S1_curv0p5SPC_cand.pdb',...
     'S1_curv1SPC_cand.pdb','S1_curv2SPC_cand.pdb',...
     'S1_curv4SPC_cand.pdb'}
-    fname = 'S1_ETCrand_cand.mat'; # File name of candidate connectome
+    fname = 'S1_ETC_cand.mat'; # File name of candidate connectome
     et_concatenateconnectomes(fginput, fname) 
 
 This function enables us to combine the connectome filed (.pdb files derived from different tractography parameters) into a single connectome file (in this case .mat format, but this can be .pdb format too). 
 
 # Run LiFE 
 
+Finally, you could run LiFE on candidate ETC file generated in a previous step. 
+
+See [life_demo] (https://github.com/francopestilli/life/blob/master/scripts/life_demo.m) for an example code for running LiFE on the connectome file. 
+
+Example usage: 
+
+    # Build a 
+    dwiFile       = fullfile(lifeDemoDataPath('diffusion'),'life_demo_scan1_subject1_b2000_150dirs_stanford.nii.gz');
+    dwiFileRepeat = fullfile(lifeDemoDataPath('diffusion'),'life_demo_scan2_subject1_b2000_150dirs_stanford.nii.gz');
+    t1File        = fullfile(lifeDemoDataPath('anatomy'),  'life_demo_anatomy_t1w_stanford.nii.gz');
+    fgFileName    = 'S1_ETC_cand.mat'; # Candidate connectome generated in a previous step
+    feFileName    = 'S1_ETC_optimized.mat'; # Final connectome file as an output
+    fe = feConnectomeInit(dwiFile,fgFileName,feFileName,[],dwiFileRepeat,t1File);
+    fe = feSet(fe,'fit',feFitModel(feGet(fe,'mfiber'),feGet(fe,'dsigdemeaned'),'bbnnls'));
+    feConnectomeSave(fe, '-v7.3');
 
 # ET-preselection model
 
