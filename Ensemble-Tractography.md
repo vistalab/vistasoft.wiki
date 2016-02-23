@@ -72,10 +72,9 @@ See [life_demo] (https://github.com/francopestilli/life/blob/master/scripts/life
 
 Example usage: 
 
-    # Build a 
-    dwiFile       = fullfile(lifeDemoDataPath('diffusion'),'life_demo_scan1_subject1_b2000_150dirs_stanford.nii.gz');
-    dwiFileRepeat = fullfile(lifeDemoDataPath('diffusion'),'life_demo_scan2_subject1_b2000_150dirs_stanford.nii.gz');
-    t1File        = fullfile(lifeDemoDataPath('anatomy'),  'life_demo_anatomy_t1w_stanford.nii.gz');
+    dwiFile       = 'S1_DWI_run1_preprocessed.nii.gz'; # Preprocessed DWI file used for tractography
+    dwiFileRepeat = 'S1_DWI_run2_preprocessed.nii.gz'; # Preprocessed DWI file for cross-validation
+    t1File        = 't1_acpc.nii.gz'; # T1-weighted anatomy (nifti format) 
     fgFileName    = 'S1_ETC_cand.mat'; # Candidate connectome generated in a previous step
     feFileName    = 'S1_ETC_optimized.mat'; # Final connectome file as an output
     fe = feConnectomeInit(dwiFile,fgFileName,feFileName,[],dwiFileRepeat,t1File);
