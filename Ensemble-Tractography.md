@@ -2,6 +2,8 @@ This page describes how to use Ensemble Tractography (ET) for identifying white 
 
 This page is still under construction. Final goal of this wiki is to describe the detailed instructions with sample dataset and scripts for performing ET analysis. 
 
+If you had a question, please feel free to contact with [Hiromasa Takemura] (http://researchmap.jp/hiromasatakemura/?lang=english).
+
 # System Requirements
 ET is an extension of the LiFE [Pestilli et al, 2014 _Nat Methods_](http://www.nature.com/nmeth/journal/v11/n10/abs/nmeth.3098.html). Recent LiFE release includes specific functions for performing ET analyses. 
 
