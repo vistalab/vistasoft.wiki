@@ -59,7 +59,7 @@ Example usage:
     fginput = {'S1_curv0p25SPC_cand.pdb','S1_curv0p5SPC_cand.pdb',...
     'S1_curv1SPC_cand.pdb','S1_curv2SPC_cand.pdb',...
     'S1_curv4SPC_cand.pdb'}
-    fname = 'S1_ETCrand_cand.mat';
+    fname = 'S1_ETCrand_cand.mat'; # File name of candidate connectome
     et_concatenateconnectomes(fginput, fname) 
 
 This function enables us to combine the connectome filed (.pdb files derived from different tractography parameters) into a single connectome file (in this case .mat format, but this can be .pdb format too). 
