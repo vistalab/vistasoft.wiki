@@ -5,7 +5,7 @@ Elsewhere, we describe how to run MRtrix on local data. We often use MRtrix alon
 
 This page still assumes MRTrix version 2. Now MRTrix team developed the later version of the MRTrix, MRTrix version 3. The functions in vistasoft is only compatible with MRTrix version 2 now.
 
-See [MRTrix Exampmles](MRTrix Examples) for a example usage with vistasoft. 
+See [MRTrix Examples](MRTrix Examples) for a example usage with vistasoft. 
 
 # Install MRtrix
 
