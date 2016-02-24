@@ -4,7 +4,7 @@ Data are stored on an Amazon machine running an Archiva server.  You can browse 
 
 Data used by vistasoft and related programs (e.g., AFQ) can be downloaded from the server freely.  You must have permission to upload new data to the server.  Contact Brian Wandell if you feel you need permission.
 
-### Quick start
+## Quick start
 
 Here is a simple way to perform downloads.
 
@@ -30,23 +30,32 @@ In this case, you can read the data using
 
     ni = niftiRead(fname);   % niftiRead is the vistasoft nifti reader
 
-## A longer explanation
+## The RDT Explained
 
 ### Initializing the RDT object
 
-The key parameters of the cloud data object are stored in the RDT object.  The RDT object for vistasoft data is created this way
+The RDT object for vistasoft data is created this way
 
 `rd = RdtClient('vistasoft')`
 
-The rd object has a set of methods that interact with the remote data from the Matlab command line.   This section of the wiki provides an overview of the object and how to use it to download data files.
+There are several different repositories on this site in addition to the one for vistasoft. Hence, you need to specify the argument.
 
-Creating the object with the 'vistasoft' argument populates the fields of the rd object with the appropriate values.  The initial values are specified in json files stored in the vistasoft/rdt directory.  These can be changed, but most users will not need to either login or change most of these values.  The one parameter that will need to be changed is the remote directory.  More about this below.
+The rd object that is returned has the variables stored, and as a Matlab object it includes a set of methods that interact with the remote data from the Matlab command line.   Creating the object with the 'vistasoft' argument populates the fields of the rd object with the appropriate values.  
+
+The repository values are specified in a json file stored in the vistasoft/rdt directory.  These can be changed, but most users will not need to either login or change most of these values.  
+
+As you access the remote data, one parameter you will want to change the remote directory.  More about this below.
 
 ### Vistasoft data repository
 
+You can see the files in the vistasoft repository by opening a web-browser and clicking around.  A command to open a browser is
+
+`rd.openBrowser`
+
+
 ### Directories
 
-The files used for vistasoft are stored in a collection of directories.  You can list the directories this way
+The vistasoft files are stored in a collection of directories.  You can list the directories this way
 
 `rd.listDirectory`
 validation are stored in the repository inside the directory 'validate'.  Files for different types of validation are contained in sub-folders, such as 'validate/fmri'.  
