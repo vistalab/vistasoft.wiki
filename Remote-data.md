@@ -10,27 +10,31 @@ Here is a simple way to perform downloads.
 
 To download the data in a matlab file, (the file "mrInit_params.mat" in the directory vistadata/function/mrBOLD_01), use these commands:
 
-    rd = RdtClient('vistasoft')                          % Create RDT object
-    rd.crp('/vistadata/functional/mrBOLD_01');           % Sets the default directory
-    data = rd.readArtifact('mrInit_params','type','mat') % Retrieves the matlab data
+    rd = RdtClient('vistasoft')                           % Create RDT object
+    rd.crp('/vistadata/functional/mrBOLD_01');            % Sets the default directory
+    data = rd.readArtifact('mrInit_params','type','mat'); % Retrieves the matlab data
 
-The variables in the matlab file "mrInit_params" are returned as a struct in the cell, data{1}. 
+The variables in the matlab file "mrInit_params" are returned as a struct, data. 
 
-To download a non-matlb file (the file "t1.nii.gz" in the directory vistadata/diffusion/sampleData/t1) use these commands
+To download a non-matlab file (the file "t1.nii.gz" in the directory vistadata/diffusion/sampleData/t1) use these commands
 
-    rd = RdtClient('vistasoft')
-    rd.crp('/vistadata/diffusion/sampleData/t1')
+    rd = RdtClient('vistasoft');    % If you already ran this, no need to run it again.
+    rd.crp('/vistadata/diffusion/sampleData/t1');
     fname = rd.readArtifact('t1.nii','type','gz','destinationFolder',pwd);
 
 The file t1.nii.gz is placed in the working directory (pwd), but you can specify another directory (e.g., 
 
     fname = rd.readArtifact('t1.nii','type','gz','destinationFolder',tempdir);
 
+In this case, you can read the data using
+
+    ni = niftiRead(fname);   % niftiRead is the vistasoft nifti reader
+
 ## A longer explanation
 
 ### Initializing the RDT object
 
-To use RDT, create a remote data client object. 
+The key parameters of the cloud data object are stored in the RDT object.  The RDT object for vistasoft data is created this way
 
 `rd = RdtClient('vistasoft')`
 
