@@ -10,9 +10,9 @@ Here is a simple way to perform downloads.
 
 To download the data in a matlab file, (the file "mrInit_params.mat" in the directory vistadata/function/mrBOLD_01), use these commands:
 
-    rd = RdtClient('vistasoft')         %  Provides an object for the vistasoft repository
-    rd.crp('/vistadata/functional/mrBOLD_01'); % Sets the default directory
-    data = rd.readArtifact('mrInit_params','type','mat') % Retrieves the data in the matlab file
+    rd = RdtClient('vistasoft')                          % Create RDT object
+    rd.crp('/vistadata/functional/mrBOLD_01');           % Sets the default directory
+    data = rd.readArtifact('mrInit_params','type','mat') % Retrieves the matlab data
 
 The variables in the matlab file "mrInit_params" are returned as a struct in the cell, data{1}. 
 
