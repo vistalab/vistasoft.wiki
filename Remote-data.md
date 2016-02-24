@@ -1,26 +1,32 @@
-For several reasons, including tutorials and unit testing, it is useful to have access to specific data. The size of the MRI data needed for these purposes can be large, making it inappropriate to store them in the git repository.  To address this problem, we use cloud storage.  We retrieve and store the data using a set of Matlab tools in the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) for accessing the data.
+For several reasons, including tutorials and unit testing, it is useful to have access to specific data sets. The size of the MRI data needed for these purposes can be too large to store in a git repository.  We use cloud storage, instead. And we interact with the data using the Matlab [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox).
 
-At the moment, we are using an Amazon machine running an Archiva server to serve the data.  You can [browse the vistasoft data](http://52.32.77.154/#browse~vistasoft/validate.fmri) *** HOW DO I PROTECT THE ~ IN THE URL? ***.  Scripts illustrating how to use the Remote Data Toolbox (RDT) are in the [vistasoft/rdt directory](https://github.com/vistalab/vistasoft/tree/master/rdt). We are migrating vistasoft related data to the server using scripts in that directory. 
+Data are stored on an Amazon machine running an Archiva server.  You can browse the [vistasoft repository](http://52.32.77.154/#browse~vistasoft). Scripts illustrating how to use the Remote Data Toolbox (RDT) are in the [vistasoft/rdt directory](https://github.com/vistalab/vistasoft/tree/master/rdt). 
 
-Data used by Vistasoft and related programs (e.g., AFQ) can be downloaded from the server freely, no permission is required.  You must have permission to upload new data to the server.  Contact Brian if you feel you need permission.
+Data used by vistasoft and related programs (e.g., AFQ) can be downloaded from the server freely.  You must have permission to upload new data to the server.  Contact Brian Wandell if you feel you need permission.
 
-### Get started quick
+### Quick start
 
-Here is a simple way to get started.  Below, I provide more background
+Here is a simple way to perform downloads.
+
+To download the data in a matlab file, (the file "mrInit_params.mat" in the directory vistadata/function/mrBOLD_01), use these commands:
+
+    rd = RdtClient('vistasoft')         %  Provides an object for the vistasoft repository
+    rd.crp('/vistadata/functional/mrBOLD_01'); % Sets the default directory
+    data = rd.readArtifact('mrInit_params','type','mat') % Retrieves the data in the matlab file
+
+The variables in the matlab file "mrInit_params" are returned as a struct in the cell, data{1}. 
+
+To download a non-matlb file (the file "t1.nii.gz" in the directory vistadata/diffusion/sampleData/t1) use these commands
 
     rd = RdtClient('vistasoft')
-    rd.crp('/validate/functional/mrBOLD_01')
-    data = rd.readArtifact('xxx','type','mat')
+    rd.crp('/vistadata/diffusion/sampleData/t1')
+    fname = rd.readArtifact('t1.nii','type','gz','destinationFolder',pwd);
 
-In this example, the data in the file XXX are returned to the variable data.
+The file t1.nii.gz is placed in the working directory (pwd), but you can specify another directory (e.g., 
 
-Here is another, slightly different example
+    fname = rd.readArtifact('t1.nii','type','gz','destinationFolder',tempdir);
 
-    rd = RdtClient('vistasoft')
-    rd.crp('/validate/functional/mrBOLD_01')
-    fname = rd.readArtifact('xxx','type','gz','destinationFolder',pwd);
-
-In this example, the file input.nii.gz is placed in the current working directory.
+## A longer explanation
 
 ### Initializing the RDT object
 
