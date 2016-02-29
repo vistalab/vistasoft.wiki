@@ -112,7 +112,11 @@ First idea is to reduce the number of voxels. If you were interested in particul
 We are working on some upgraded codes which make the LiFE computation faster than current version of release. We will notice the new version of the code once it becomes ready to be open to the public. 
 
 # Sample dataset and script 
-Hiromasa Takemura is planning to organize the sample dataset to run example Ensemble Tractography analysis. To be announced.
+Hiromasa Takemura is planning to prepare the sample dataset to run example Ensemble Tractography analysis. 
+
+The Stanford Digital Repository hosts [the webpage] (https://searchworks.stanford.edu/view/qw092zb0881) to make one sample STN96 dataset available for public. 
+
+Once it becomes ready, Hiromasa to make a public GitHub repository hosting the example scripts to reproduce ET analysis on this dataset.  To be announced.
 
 # Reference for Ensemble Tractography
 Takemura H, Caiafa CF, Wandell BA, Pestilli F (2016) Ensemble Tractography. PLoS Comput Biol 12(2): e1004692. doi:10.1371/journal.pcbi.1004692
