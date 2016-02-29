@@ -95,12 +95,21 @@ Example Usage:
     fginput = {'S1_curv0p25SPC_cand.pdb','S1_curv0p5SPC_cand.pdb',...
     'S1_curv1SPC_cand.pdb','S1_curv2SPC_cand.pdb',...
     'S1_curv4SPC_cand.pdb'}
-    numconcatenate = [50000 50000 50000 50000 50000]; % Select top 50000 streamlines from each SPCs
+    numconcatenate = [50000 50000 50000 50000 50000];
     fname = 'S1_ETCpreselect_cand.mat'; # File name of candidate connectome
     et_createETprecandidateconnectome(feinput, numconcatenate, fname)     
 
 # Computational load on ET
+   
+Computational load of ET depends on various factors, such as computing environment, and matrix size in LiFE model. The matrix size of LiFE model depends on number of voxels, diffusion directions, and candidate streamlines in the model. In principle, the most computational load in ET is associated with the computational load in LiFE. 
 
+For example, using LiFE, the processing of one whole-brain connectome model (STN96 dataset; 2 mm isotropic, 96 directions) with 2 million streamlines requires 28.4 hours on a computer with 16 processing core with 32GB Random Access Memory. 
+
+There are several ways to reduce the computational demand in LiFE model. 
+
+First idea is to reduce the number of voxels. If you were interested in particular tract of interest, it will be helpful to exclude the voxels outside from white matter regions of interest. We sometimes select the voxels in occipital white matter in order to ask the questions in relation to visual cortex. The second idea is to use ET-preselection (See above). 
+
+We are working on some upgraded codes which make the LiFE computation faster than current version of release. We will notice the new version of the code once it becomes ready to be open to the public. 
 
 # Sample dataset and script 
 Hiromasa Takemura is planning to organize the sample dataset to run example Ensemble Tractography analysis. To be announced.
