@@ -84,7 +84,20 @@ Example usage:
     feConnectomeSave(fe, '-v7.3');
 
 # ET-preselection model
+Depending on the computing environment and matrix size in LiFE model, ET-preselection method has an advantage. Briefly, ET-preselection method initially chose streamlines contributing diffusion signal prediction in each individual Single Parameter Connectome. Then we combine preselected streamlines to make new candidate connectome. Finally, we run LiFE on candidate connectome. 
 
+The advantage is that we can reduce the size of LiFE matrix. For example, if we are going to add 5 connectomes, each of which include 2 million streamlines, resulting connectome includes 10 million streamlines. In some computational environment, the large matrix size may cause memory swap. In that case, ET-preselection model will work better because we can select fewer number of streamlines from original connectome model, and keep the matrix size of ET candidate connectome smaller.
+
+To perform ET-preselection model, we could use [et_createETprecandidateconnectome.m] (https://github.com/francopestilli/life/blob/master/utility/ET/et_createETprecandidateconnectome.m). In this function, we could set the number of streamlines chosen from individual Single Parameter Connectome by variable "numconcatenate". 
+
+Example Usage: 
+
+    fginput = {'S1_curv0p25SPC_cand.pdb','S1_curv0p5SPC_cand.pdb',...
+    'S1_curv1SPC_cand.pdb','S1_curv2SPC_cand.pdb',...
+    'S1_curv4SPC_cand.pdb'}
+    numconcatenate = [50000 50000 50000 50000 50000]; % Select top 50000 streamlines from each SPCs
+    fname = 'S1_ETCpreselect_cand.mat'; # File name of candidate connectome
+    et_createETprecandidateconnectome(feinput, numconcatenate, fname)     
 
 # Computational load on ET
 
