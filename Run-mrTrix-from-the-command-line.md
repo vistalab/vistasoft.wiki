@@ -2,8 +2,8 @@ The documentation for mrTrix tractography is here: [version 2](http://jdtournier
 
 **These notes here refer to version 2**. Details for version 3 may be slightly different, those notes will follow. 
 
-The mrtrix 'streamtrack' function is used perform tractography. 
-**syntax:**     'streamtrack [ options ] type source tracks'
+The mrtrix `streamtrack` function is used perform tractography. 
+**syntax:**     `streamtrack [ options ] type source tracks`
 
 **Necessary arguments**
 * **type** The type of streamline tracking to be performed. mrTrix provides three different tractography algorithms (DT_STREAM, SD_STREAM, and SD_PROB). DT stands for diffusion tensor, SD stands for spherical deconvolution, STREAM means the algorithm is deterministic, PROB means the algorithm is probabilistic. 
@@ -19,6 +19,6 @@ The mrtrix 'streamtrack' function is used perform tractography.
 * **-num** The desired number of streamlines produced by tractography. 
 
 Here is an example: 
-'streamtrack SD_PROB dwi_csd.mif -mask t1_class.mif -seed t1_class.mif -curvature 1 S1_SDPROB_500000.tck -num 500000'
+`streamtrack SD_PROB dwi_csd.mif -mask t1_class.mif -seed t1_class.mif -curvature 1 S1_SDPROB_500000.tck -num 500000`
 
 This call uses a CSD file as an input for CSD probabilistic tractography, uses a white-matter mask as both the seed and the mas, specifies S1_SDPROB_500000.tck as the output file and will produce 500000 fibers. 
