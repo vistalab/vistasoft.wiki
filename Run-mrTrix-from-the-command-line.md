@@ -1,6 +1,6 @@
-The documentation of mrTrix tractography is here: [version 2](http://jdtournier.github.io/mrtrix-0.2/), [version 3](https://github.com/MRtrix3/mrtrix3).
+The documentation for mrTrix tractography is here: [version 2](http://jdtournier.github.io/mrtrix-0.2/), [version 3](https://github.com/MRtrix3/mrtrix3).
 
-These notes here refer to **version 2**. Details for version 3 may be slightly different, those notes will follow. 
+**These notes here refer to version 2**. Details for version 3 may be slightly different, those notes will follow. 
 
 The mrtrix 'streamtrack' function is used perform tractography. 
 **syntax:**     'streamtrack [ options ] type source tracks'
