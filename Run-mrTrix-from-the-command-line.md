@@ -23,4 +23,4 @@ Here is an example:
 
 `streamtrack SD_PROB dwi_csd.mif -mask t1_class.mif -seed t1_class.mif -curvature 1 S1_SDPROB_500000.tck -num 500000`
 
-This call uses a CSD file as an input for CSD probabilistic tractography, uses a white-matter mask as both the seed and the mas, specifies S1_SDPROB_500000.tck as the output file and will produce 500000 fibers. 
+This call uses a CSD file as an input for CSD probabilistic tractography, uses a white-matter mask as both the seed and the mask, specifies S1_SDPROB_500000.tck as the output file and will produce 500000 fibers. 
