@@ -3,7 +3,7 @@
 The paper introducing the software and the methods can be found [here](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180802/)
 
 Links to code repositories:
-* [The code used in the paper](https://francopestilli.github.io/life/)
+* [Code used in the paper above](https://francopestilli.github.io/life/)
 * [Brain-life](https://github.com/brain-life/life). (Code that runs more quickly)
 
 LiFE can be used to:
