@@ -32,7 +32,7 @@ There are a number of different tools within vistasoft.  These span analyses of 
 * [Diffusion weighted MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrDiffusion)
   + [Automated Fiber Quantification](https://github.com/yeatmanlab/AFQ/wiki)
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
-  + [LiFE](https://github.com/francopestilli/life)
+  + [LiFE](LiFE)
   + [Contrack](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack)
   + [Other Diffusion MRI utilities] (Other Diffusion MRI utilities)
 * [Quantitative MR](mrQuant)
