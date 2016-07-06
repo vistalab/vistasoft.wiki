@@ -7,7 +7,7 @@ Links to code repositories:
 * [Brain-life](https://github.com/brain-life/life). (Code that runs more quickly)
 
 LiFE can be used to:
-* refine a candidate connectome to an optimized connectome. Example script [here](Use LiFE to refine a candidate connectome to a optimized connectome)
+* refine a candidate connectome to an optimized connectome. Example script [here](Use LiFE to refine a candidate connectome to a optimized connectome).
 * evaluate the evidence that supports the properties of the connectome
 * compare tractography algorithms
 * test hypotheses about tracts and connections
