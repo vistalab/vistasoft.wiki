@@ -45,7 +45,7 @@ end
 % etc) is then installed in the LiFE-BD structure.
 fe = feSet(fe,'fit',feFitModel(feGet(fe,'model'),feGet(fe,'dsigdemeaned'),'bbnnls'));
 
-%% Get the optimized connectome:
+%% Get the optimized connectome -- fibers with weights < 0
 FG = feGet(fe, 'fibers acpc');
 W = feGet(fe,'fiber weights');
 FG = fgExtract(FG, W > 0, 'keep');
