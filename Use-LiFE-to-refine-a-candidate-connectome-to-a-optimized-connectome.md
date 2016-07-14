@@ -2,7 +2,7 @@ Example Matlab script:
 
 ```{matlab}
 
-%% modify the cell below
+%% modify the cell below -------------------------------------
 
 % path to diffusion data
 dwiPath = '/pathToDWIData/dti_aligned_trilin.nii.gz';
@@ -20,7 +20,7 @@ optimizedName = 'LiFEOptimized_connectome.pdb' ;
 % full directory path of where to save optimized connectome
 saveDir = '/pathToSaveDirectory/';
 
-
+%% Do things ----------------------------------------------------
 %% (1.1) Initialize the LiFE-BD model structure
 % USE MATLAB 2015A IF POSSIBLE
 % This cell takes approximately 3 days on a GLXA64 box using Matlab 2015a
