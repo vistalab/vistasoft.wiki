@@ -17,7 +17,8 @@ Most vistasoft information is presently available at the [Vistalab wiki site](ht
 
 There are a number of different tools within vistasoft.  These span analyses of anatomical, functional, and diffusion data. Here is a top-level summary of the tools
 
-* [Software overview]() - General guidelines and information (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
+* [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview) - General guidelines and information   
+       [Formerly](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
   + [Git methods](Git methods)  - Tips for using GIT
   + Unit testing - Vistasoft unit testing (mrvTest)
   + [Database access via SDM](https://flywheel.io) - Our plans for integration with general databases
