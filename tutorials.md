@@ -3,7 +3,9 @@ Vistasoft tutorials operate on sample data sets. Accessing the sample data sets 
 * bold
 * diffusion
 * mesh
+
 and a few additional directories (which may go away):
+
 * fileFilters
 * sdm
 * xforms
