@@ -30,6 +30,7 @@ There are a number of different tools within vistasoft.  These span analyses of 
   + [Visual field maps](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Retinotopy_Tutorial) - Traveling wave
   + [Population receptive fields](pRF methods)
 * [Diffusion weighted MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrDiffusion)
+  + [Initialization]
   + [Automated Fiber Quantification](https://github.com/yeatmanlab/AFQ/wiki)
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
   + [LiFE](LiFE)
