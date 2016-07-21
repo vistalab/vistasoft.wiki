@@ -98,7 +98,7 @@ You should have a directory structure that looks something like the following.
               ______________ <subdir> ____________
         _____|_____                               |
        |           |                              |   
-    t1.nii.gz      raw                        dti40trilin      
+    t1.nii.gz      raw                        <Directory: dtiNumDirsInterpMethod>      
                    |                  ____________|_____________
                 dwi.nii.gz           |            |             |
                 dwi.bval            bin        dt6.mat      t1pdd.png
@@ -113,7 +113,28 @@ You should have a directory structure that looks something like the following.
                                mdStd.nii.gz
                                pddDispersion.nii.gz
 
-= General Instruction & Legacy Code =
+
+### About the returned files
+
+* tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
+
+* b0.nii.gz - The mean b=0 data that are used for alignment.
+
+* brainMask.nii.gz - 
+
+* wmMask - White matter mask represented in the DWI data coordinate frame.
+
+* vectorRGB - Principal diffusion direction data as a color map
+
+* wmProb.nii.gz - 
+
+* faStd - Fractional anisotropy calculation
+
+* mdStd - Mean diffusivity
+
+* pddDispersion - 
+
+# Below here likely to be deleted
 
 ### Converting DICOM data to NIFTI format
 
