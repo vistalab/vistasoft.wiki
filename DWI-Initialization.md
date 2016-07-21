@@ -108,32 +108,34 @@ You should have a directory structure that looks something like the following.
 
 = General Instruction & Legacy Code =
 
-==== Converting DICOM data to NIFTI format ====
+### Converting DICOM data to NIFTI format
+
+LMP to update with dcm2niix comments.  Gears.  
 
 If you cannot use 'niftify', and neither of the sections above worked for you, here are many other ways to convert DICOM files to NIFTI. For DTI data, it's especially important that your DICOM to NIFTI converter set the NIFTI qform correctly using the volume orientation information in the DICOM header, since this rigid-body transform is used to reorient your gradient directions from the scanner coordinate space to image space. 
 Currently, we have a robust but slow Matlab script ('''niftiFromDicom''') that works reliably for our GE data. But for Siemens or Philips data, Chris Rorden's [http://www.sph.sc.edu/comd/rorden/mricron/dcm2nii.html dcm2nii] works much better and generates proper bvecs/bvals files for you.)
-  >> niftiFromDicom(dicomDir, [outDir=dicomDir/..], [studyId=''], [sortByFilenameFlag=false], [makeAxialFlag=true])
+
+    niftiFromDicom(dicomDir, [outDir=dicomDir/..], [studyId=''], [sortByFilenameFlag=false], [makeAxialFlag=true])
 
 If you acquired your dti in separate series, put both directories inside another directory and give that directory as input to niftiFromDicom. It will recursively search the directory tree and try to use all the files that it finds, correctly ordering them based on dicom header info (filenames are ignored). 
 
 Alternatively, you can generate 2 niftis and then merge them. 
-In matlab, run:
 
- >> ni1 = readFileNifti('first.nii.gz');
- ni2 = readFileNifti('second.nii.gz');
- ni1.data = cat(4, ni1.data, ni2.data);
- ni1.fname = 'merged.nii.gz';
- writeFileNifti(ni1);
+    ni1 = readFileNifti('first.nii.gz');
+    ni2 = readFileNifti('second.nii.gz');
+    ni1.data = cat(4, ni1.data, ni2.data);
+    ni1.fname = 'merged.nii.gz';
+    writeFileNifti(ni1);
 
 Alternatives to our code include [http://lcni.uoregon.edu/~jolinda/MRIConvert MRIConvert] from the University of Oregon, [http://www.cbi.nyu.edu/public/software/dinifti/ dinifti] from the NYU CBI, and [http://www.sph.sc.edu/comd/rorden/mricron/dcm2nii.html dcm2nii] from Chris Rorden at U. South Carolina. All of these have a simple command-line interface that is easy to script and they seem to handle our dti data correctly for the most part (but in some cases come out flipped or with the wrong xForm, so we use niftiFromDicom as our fallback). dinifti doesn't correctly guess the number of slices for DTI data, so you specify that manually. E.g., for a 50-slice dataset:
 
-  $ dinifti -s 50 -g dicomFileDir/ dti_raw
+    $ dinifti -s 50 -g dicomFileDir/ dti_raw
 
 Unlike MRIConvert, dinifti won't build your bvals and reoriented bvecs file for you. This is not a problem with data from Stanford, which will be handled correctly by dtiRawPreprocess.m. The rest of this section concerns data acquired elsewhere.
 
 If you have Siemens data, then dcm2nii should be able to generate the bvecs and bvals for you. Or, you can build these using our dtiRawBuildBvecs.m function (in the 'preprocess' directory of the mrDiffusion package). To use this function, you need to know your b-value. If you don't know your b-value, it should be available in the dicom header. For our GE data using the Hedehus/Bammer DTI sequence, it's in the (0019, 10B0) DICOM slot. You will also need to know the gradient directions. dtiReorientBvecs.m assumes that these are stored in the Hedehus/Bammer dwepi.NN.grads format, where NN is an integer code specifying the particular gradient scheme file. The integer code for the dwepi grads file is also in the DICOM header, in (0019, 10B2). 
 
-'''To get the bval, grads or Phase Encode Direction file code, run this in Matlab: '''
+To get the bval, grads or Phase Encode Direction file code, run this in Matlab:
 
   >> '''info = dicominfo('/path/to/your/dicomFile');'''
   bval = info.Private_0019_10b0;
