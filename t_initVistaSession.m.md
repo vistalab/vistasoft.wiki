@@ -6,7 +6,7 @@
    <!--
 This HTML was auto-generated from MATLAB code.
 To make changes, update the MATLAB code and republish this document.
-      --><title>t_alignInplaneToVolume</title><meta name="generator" content="MATLAB 8.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2016-07-21"><meta name="DC.source" content="t_alignInplaneToVolume.m"><style type="text/css">
+      --><title>t_initVistaSession</title><meta name="generator" content="MATLAB 8.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2016-07-21"><meta name="DC.source" content="t_initVistaSession.m"><style type="text/css">
 html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
 
 html { min-height:100%; margin-bottom:1px; }
@@ -66,88 +66,108 @@ table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px soli
 
 
 
-  </style></head><body><div class="content"><h1>t_alignInplaneToVolume</h1><!--introduction--><p>Illustrates how to align the inplane volume from an fMRI session to the 3D volume anatomy using sample data set <a href="erniePRF">erniePRF</a></p><p>Dependencies:   Remote Data Toolbox</p><p>This tutorial is part of a sequence. Run   t_initAnatomyFromFreesurfer   t_initVistaSession prior to running this tutorial.</p><p>Summary</p><p>- Specify alignment matrix linking inplane anatomy to volume anatomy - Save mrSESSION with alignment matrix</p><p>Tested 07/21/2016 - MATLAB r2015a, Mac OS 10.11.6</p><pre>See also: t_initAnatomyFromFreesurfer t_initVistaSession</pre><p>Winawer lab (NYU)</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#1">Download ernie raw MRI data</a></li><li><a href="#2">Organize functional data</a></li><li><a href="#3">Align inplane to t1 and install Gray/white segmentation</a></li><li><a href="#4">Visualize</a></li><li><a href="#5">Clean up</a></li></ul></div><h2>Download ernie raw MRI data<a name="1"></a></h2><pre class="codeinput"><span class="comment">% Remember where we are</span>
+  </style></head><body><div class="content"><h1>t_initVistaSession</h1><!--introduction--><p>Illustrates how to initialize a mrVista session with functional MRI data using sample data set <a href="erniePRF">erniePRF</a></p><p>Dependencies:   Remote Data Toolbox</p><p>This tutorial is part of a sequence. Run   t_initAnatomyFromFreesurfer prior to running this tutorial.</p><p>Summary</p><p>- Download <a href="erniePRF">erniePRF</a> sample data set - Create new folder, and move EPI and inplane files there - Specify session parameters - Initialize and visualize</p><p>Tested 07/21/2016 - MATLAB r2015a, Mac OS 10.11.6</p><pre>See also: t_initAnatomyFromFreesurfer</pre><p>Winawer lab (NYU)</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#1">Download ernie raw MRI data</a></li><li><a href="#2">Organize functional data</a></li><li><a href="#3">Initialize a vistasoft session</a></li><li><a href="#4">Clean up</a></li></ul></div><h2>Download ernie raw MRI data<a name="1"></a></h2><pre class="codeinput"><span class="comment">% Remember where we are</span>
 curdir = pwd();
+
+<span class="comment">% If we find the directory, do not bother unzipping again</span>
+forceOverwrite = true;
+
+<span class="comment">% Get it</span>
+erniePRFOrig = mrtInstallSampleData(<span class="string">'functional'</span>, <span class="string">'erniePRF'</span>, [], forceOverwrite);
 </pre><h2>Organize functional data<a name="2"></a></h2><pre class="codeinput"><span class="comment">% Create a new directory in 'scratch' for the tutorial</span>
-erniePathTemp      = fullfile(vistaRootPath, <span class="string">'local'</span>, <span class="string">'scratch'</span>, <span class="string">'erniePRF'</span>);
+erniePathTemp = fullfile(vistaRootPath, <span class="string">'local'</span>, <span class="string">'scratch'</span>, <span class="string">'erniePRF'</span>);
 
 <span class="comment">% Navigate and create a directory</span>
 cd(erniePathTemp)
-</pre><h2>Align inplane to t1 and install Gray/white segmentation<a name="3"></a></h2><pre class="codeinput"><span class="comment">% NOTE: THIS IS A PLACE HOLDER. WE WILL REPLACE THIS WITH CODE THAT SHOWS</span>
-<span class="comment">% HOW THE ALIGNMENT IS COMPUTED. FOR NOW WE JUST PROVIDE THE ALIGNMENT</span>
-<span class="comment">% MATRIX.</span>
 
-<span class="comment">% navigate and open vistasession</span>
-erniePathTemp = fullfile(vistaRootPath, <span class="string">'local'</span>, <span class="string">'scratch'</span>, <span class="string">'erniePRF'</span>);
-cd(erniePathTemp)
-vw = initHiddenInplane(); <span class="comment">% to use the GUI: vw = mrVista;</span>
+<span class="comment">% Set up Raw data file directory</span>
+mkdir <span class="string">Raw</span>;
 
-<span class="comment">% aligment matrix (obtained in separate script)</span>
-alignMtrx = <span class="keyword">...</span>
-    1.0e+02 * <span class="keyword">...</span>
-    [<span class="keyword">...</span>
-    -0.009184260815436  -0.000512038859394   0.007845296072164   2.490305591031722
-    0.003943260519177  -0.000392116999562   0.018362671991761   1.307013835970514
-    -0.000316306420987   0.009979180755162   0.001124081482535   0.526943057809918
-    0                   0                   0   0.010000000000000];
+<span class="comment">% These are the EPI and inplane files downloaded with the pRF sample data</span>
+fname{1} = fullfile(erniePRFOrig, <span class="string">'Raw'</span>, <span class="string">'Ernie_EPI01.nii.gz'</span>);
+fname{2} = fullfile(erniePRFOrig, <span class="string">'Raw'</span>, <span class="string">'Ernie_EPI02.nii.gz'</span>);
+fname{3} = fullfile(erniePRFOrig, <span class="string">'Raw'</span>, <span class="string">'Ernie_EPI03.nii.gz'</span>);
+fname{4} = fullfile(erniePRFOrig, <span class="string">'Raw'</span>, <span class="string">'ErnieInplane.nii.gz'</span>);
 
-mrSESSION = sessionSet(mrSESSION, <span class="string">'alignment'</span>, alignMtrx);
-saveSession();
-</pre><pre class="codeoutput">[niftiCheckQto] NIFTI header origin is at or outside the image volume.
+<span class="comment">% Move the files from the downloaded directory to the new, clear directory</span>
+<span class="keyword">for</span> ii = 1:length(fname)
+    copyfile(fname{ii}, fullfile(erniePathTemp, <span class="string">'Raw'</span>));
+<span class="keyword">end</span>
+</pre><pre class="codeoutput">Warning: Directory already exists. 
+</pre><h2>Initialize a vistasoft session<a name="3"></a></h2><pre class="codeinput"><span class="comment">% These files have been copied to the scratch directory. Use local paths.</span>
+epiFile{1}     = fullfile(<span class="string">'Raw'</span>,<span class="string">'Ernie_EPI01.nii.gz'</span>);
+epiFile{2}     = fullfile(<span class="string">'Raw'</span>,<span class="string">'Ernie_EPI02.nii.gz'</span>);
+epiFile{3}     = fullfile(<span class="string">'Raw'</span>,<span class="string">'Ernie_EPI03.nii.gz'</span>);
+inplaneFile    = fullfile(<span class="string">'Raw'</span>,<span class="string">'ErnieInplane.nii.gz'</span>);
+anatFile       = fullfile(<span class="string">'3DAnatomy'</span>, <span class="string">'t1.nii.gz'</span>);
+
+<span class="comment">% Generate the expected generic params structure</span>
+params = mrInitDefaultParams;
+
+<span class="comment">% And insert the required parameters:</span>
+params.inplane      = inplaneFile;
+params.functionals  = epiFile;
+params.sessionDir   = erniePathTemp;
+
+<span class="comment">% Specify some optional parameters</span>
+<span class="comment">%       3D volume anatomy (originally from freesurfer)</span>
+params.vAnatomy     = anatFile;
+<span class="comment">%       Drop the first 8 volumes in each scan, keep remaining volumes</span>
+params.keepFrames   = [8 -1; 8 -1; 8 -1];
+<span class="comment">%       Subject ID. For most labs, it is probably safest to use an</span>
+<span class="comment">%       anonymized coding scheme</span>
+params.subject      = <span class="string">'Ernie'</span>;
+<span class="comment">%       Name for each of the three scans</span>
+params.annotations = {<span class="string">'PRF 1'</span>, <span class="string">'PRF 2'</span>, <span class="string">'PRF 3'</span>};
+
+<span class="comment">% Do the initialization:</span>
+ok = mrInit(params);
+
+<span class="comment">% Open a graphical user interface to ensure that we succeeded</span>
+vw = mrVista(<span class="string">'inplane'</span>);
+</pre><pre class="codeoutput">***** [mrInit] Initializing Session erniePRF ***** (21-Jul-2016 10:06:23)
+[niftiCheckQto] NIFTI header origin is at or outside the image volume.
+[niftiCheckQto] Origin to the image center [52.000,40.000,12.000] pix.
+[niftiCheckQto] NIFTI header origin is at or outside the image volume.
+[niftiCheckQto] Origin to the image center [52.000,40.000,12.000] pix.
+[niftiCheckQto] NIFTI header origin is at or outside the image volume.
+[niftiCheckQto] Origin to the image center [52.000,40.000,12.000] pix.
+[mrInit]: Finished initializing mrVista session. 	(21-Jul-2016 10:06:25)
+[niftiCheckQto] NIFTI header origin is at or outside the image volume.
 [niftiCheckQto] Origin to the image center [80.000,104.000,12.000] pix.
-</pre><h2>Visualize<a name="4"></a></h2><pre class="codeinput"><span class="comment">% open a 3D volume view</span>
-vol = open3ViewWindow(<span class="string">'volume'</span>);
-
-<span class="comment">% Define an ROI that is the entire functional slab</span>
-vw = newROI(vw, <span class="string">'inplane'</span>, true);
-dataSize = viewGet(vw, <span class="string">'anat size'</span>);
-[x, y, z] = ind2sub(dataSize, 1:prod(dataSize));
-vw = viewSet(vw, <span class="string">'ROI coords'</span>, [x; y; z]);
-
-<span class="comment">% Project this ROI to the volume so that we can see the slice selection</span>
-<span class="comment">% within the volume</span>
-vol = ip2volCurROI(vw ,vol);
-vol = refreshScreen(vol, 0);
-</pre><pre class="codeoutput">Initializing Volume view
-freq_dim not set correctly in NIFTI header.
-phase_dim not set correctly in NIFTI header.
-[mrLoad]: mr.voxelSize has length&lt;4: concatenating a "1" to it
-[mrLoad]: mr.dims has length&lt;4: concatenating a "1" to it
-freq_dim not set correctly in NIFTI header.
-phase_dim not set correctly in NIFTI header.
+***** [mrInit] Finished Initializing Session erniePRF (21-Jul-2016 10:06:25)*****
+Initializing Inplane view
 Attaching menus
-Attaching buttons
+[niftiCheckQto] NIFTI header origin is at or outside the image volume.
+[niftiCheckQto] Origin to the image center [80.000,104.000,12.000] pix.
 Attaching popup menus
 Attaching sliders
-Done initializing Volume view
-Could not find /Users/jonathanwinawer/matlab/git/vistasoft/local/scratch/erniePRF/Volume/userPrefs.mat
-freq_dim not set correctly in NIFTI header.
-phase_dim not set correctly in NIFTI header.
-[mrLoad]: mr.voxelSize has length&lt;4: concatenating a "1" to it
-[mrLoad]: mr.dims has length&lt;4: concatenating a "1" to it
-</pre><img vspace="5" hspace="5" src="t_alignInplaneToVolume_01.png" alt=""> <h2>Clean up<a name="5"></a></h2><p>mrvCleanWorkspace cd(curdir)</p><p class="footer"><br><a href="http://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2015a</a><br></p></div><!--
+Could not find /Users/jonathanwinawer/matlab/git/vistasoft/local/scratch/erniePRF/Inplane/userPrefs.mat
+Done initializing Inplane view
+</pre><img vspace="5" hspace="5" src="t_initVistaSession_01.png" alt=""> <h2>Clean up<a name="4"></a></h2><p>close(viewGet(vw, 'figure number'); mrvCleanWorkspace cd(curdir)</p><p class="footer"><br><a href="http://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2015a</a><br></p></div><!--
 ##### SOURCE BEGIN #####
-%% t_alignInplaneToVolume
+%% t_initVistaSession
 %
-% Illustrates how to align the inplane volume from an fMRI session to the
-% 3D volume anatomy using sample data set <erniePRF>
+% Illustrates how to initialize a mrVista session with functional MRI data
+% using sample data set <erniePRF>
 %
 % Dependencies: 
 %   Remote Data Toolbox
 %
 % This tutorial is part of a sequence. Run 
 %   t_initAnatomyFromFreesurfer
-%   t_initVistaSession
 % prior to running this tutorial. 
 %
 % Summary
 %
-% - Specify alignment matrix linking inplane anatomy to volume anatomy
-% - Save mrSESSION with alignment matrix
+% - Download <erniePRF> sample data set
+% - Create new folder, and move EPI and inplane files there
+% - Specify session parameters
+% - Initialize and visualize
 %
 % Tested 07/21/2016 - MATLAB r2015a, Mac OS 10.11.6 
 %
-%  See also: t_initAnatomyFromFreesurfer t_initVistaSession
+%  See also: t_initAnatomyFromFreesurfer
 %
 % Winawer lab (NYU)
 
@@ -157,54 +177,71 @@ phase_dim not set correctly in NIFTI header.
 % Remember where we are
 curdir = pwd();
 
+% If we find the directory, do not bother unzipping again
+forceOverwrite = true; 
+
+% Get it
+erniePRFOrig = mrtInstallSampleData('functional', 'erniePRF', [], forceOverwrite);
+
+
 %% Organize functional data
 
 % Create a new directory in 'scratch' for the tutorial
-erniePathTemp      = fullfile(vistaRootPath, 'local', 'scratch', 'erniePRF');
+erniePathTemp = fullfile(vistaRootPath, 'local', 'scratch', 'erniePRF');
 
 % Navigate and create a directory
 cd(erniePathTemp)
 
-%% Align inplane to t1 and install Gray/white segmentation
+% Set up Raw data file directory
+mkdir Raw;
 
-% NOTE: THIS IS A PLACE HOLDER. WE WILL REPLACE THIS WITH CODE THAT SHOWS
-% HOW THE ALIGNMENT IS COMPUTED. FOR NOW WE JUST PROVIDE THE ALIGNMENT
-% MATRIX.
+% These are the EPI and inplane files downloaded with the pRF sample data
+fname{1} = fullfile(erniePRFOrig, 'Raw', 'Ernie_EPI01.nii.gz');
+fname{2} = fullfile(erniePRFOrig, 'Raw', 'Ernie_EPI02.nii.gz');
+fname{3} = fullfile(erniePRFOrig, 'Raw', 'Ernie_EPI03.nii.gz');
+fname{4} = fullfile(erniePRFOrig, 'Raw', 'ErnieInplane.nii.gz');
 
-% navigate and open vistasession
-erniePathTemp = fullfile(vistaRootPath, 'local', 'scratch', 'erniePRF');
-cd(erniePathTemp)
-vw = initHiddenInplane(); % to use the GUI: vw = mrVista;
+% Move the files from the downloaded directory to the new, clear directory
+for ii = 1:length(fname)
+    copyfile(fname{ii}, fullfile(erniePathTemp, 'Raw'));    
+end
 
-% aligment matrix (obtained in separate script)
-alignMtrx = ...
-    1.0e+02 * ...
-    [...
-    -0.009184260815436  -0.000512038859394   0.007845296072164   2.490305591031722
-    0.003943260519177  -0.000392116999562   0.018362671991761   1.307013835970514
-    -0.000316306420987   0.009979180755162   0.001124081482535   0.526943057809918
-    0                   0                   0   0.010000000000000];
+%% Initialize a vistasoft session
 
-mrSESSION = sessionSet(mrSESSION, 'alignment', alignMtrx);
-saveSession();
+% These files have been copied to the scratch directory. Use local paths.
+epiFile{1}     = fullfile('Raw','Ernie_EPI01.nii.gz');
+epiFile{2}     = fullfile('Raw','Ernie_EPI02.nii.gz');
+epiFile{3}     = fullfile('Raw','Ernie_EPI03.nii.gz');
+inplaneFile    = fullfile('Raw','ErnieInplane.nii.gz'); 
+anatFile       = fullfile('3DAnatomy', 't1.nii.gz');
 
-%% Visualize
+% Generate the expected generic params structure
+params = mrInitDefaultParams;
 
-% open a 3D volume view
-vol = open3ViewWindow('volume');
+% And insert the required parameters: 
+params.inplane      = inplaneFile; 
+params.functionals  = epiFile; 
+params.sessionDir   = erniePathTemp; 
 
-% Define an ROI that is the entire functional slab
-vw = newROI(vw, 'inplane', true);
-dataSize = viewGet(vw, 'anat size');
-[x, y, z] = ind2sub(dataSize, 1:prod(dataSize));
-vw = viewSet(vw, 'ROI coords', [x; y; z]);
+% Specify some optional parameters
+%       3D volume anatomy (originally from freesurfer)
+params.vAnatomy     = anatFile;
+%       Drop the first 8 volumes in each scan, keep remaining volumes
+params.keepFrames   = [8 -1; 8 -1; 8 -1]; 
+%       Subject ID. For most labs, it is probably safest to use an
+%       anonymized coding scheme
+params.subject      = 'Ernie';
+%       Name for each of the three scans
+params.annotations = {'PRF 1', 'PRF 2', 'PRF 3'};
 
-% Project this ROI to the volume so that we can see the slice selection
-% within the volume
-vol = ip2volCurROI(vw ,vol);
-vol = refreshScreen(vol, 0);
+% Do the initialization: 
+ok = mrInit(params); 
+
+% Open a graphical user interface to ensure that we succeeded
+vw = mrVista('inplane');
 
 %% Clean up
+% close(viewGet(vw, 'figure number'); 
 % mrvCleanWorkspace
 % cd(curdir)
 ##### SOURCE END #####
