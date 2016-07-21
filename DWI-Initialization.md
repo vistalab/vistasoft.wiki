@@ -29,7 +29,7 @@ Please arrange your directory tree like this
           <subdir>
         _____|_____
        |           |  
-   t1.nii.gz      raw 
+    t1.nii.gz      raw 
                    |
                 dwi.nii.gz
                 dwi.bval
