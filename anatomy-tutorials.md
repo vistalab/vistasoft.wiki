@@ -1,4 +1,4 @@
 Anatomy tutorials
 
-*t_initAnatomyFromFreesurfer
+* t_initAnatomyFromFreesurfer
 
