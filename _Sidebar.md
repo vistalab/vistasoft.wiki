@@ -1,3 +1,5 @@
 * [Vistasoft](HOME)
 * [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview)
 * [DWI Initialization](https://github.com/vistalab/vistasoft/wiki/DWI-Initialization)
+** [DWI Parameters](https://github.com/vistalab/vistasoft/wiki/dwi-InitParams)
+** [DWI Files]()
