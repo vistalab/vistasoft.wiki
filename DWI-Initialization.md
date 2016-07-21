@@ -1,84 +1,31 @@
-This page describes diffusion weighted imaging (DWI) preprocessing that is carried out by the Matlab function [dtiInit](https://github.com/vistalab/vistasoft/blob/612e113253c184b59551bb712c71659ecfb03cef/mrDiffusion/dtiInit/dtiInit.m)dtiInit.
+This page describes diffusion weighted imaging (DWI) preprocessing that is carried out by the Matlab function [dtiInit](https://github.com/vistalab/vistasoft/blob/612e113253c184b59551bb712c71659ecfb03cef/mrDiffusion/dtiInit/dtiInit.m).
 
 ## Overview
-The VISTASOFT preprocessing pipeline for DWI data is described in detail in the sections below. Breifly, the steps are:
-:*'''Process a high-resolution T1-weighted anatomical image for DWI alignment:''' This step is optional. If you have raw scanner dicoms that you would like to process please visit the [[Anatomical-Processing]] page. If you would like to align your DWI data to the MNI-EPI template you can do so by passing in the string 'MNI' instead of a filename when initializing your DWI data - more on that later.
-# '''Convert raw DWI dicom data to 4-D NIFTI:''' This is the first step for most users. 
-# '''Bvals and Bvecs:''' Many methods exist for doing this, you must assure that whatever method you choose has provided you with two text files (bvals and bvecs) which have information regarding the bvalue and the gradient vectors. Some users will have these files from whomever set up their DWI scan-sequence. 
-# '''Initialize the DWI data:''' This is done with a single call to the function '''dtiInit'''. Many parameters can be set (with a call to '''dtiInitParams''') for particular needs and to call different algorithms for tensor fitting. 
-# '''Wait:''' Depending on your parameters the pipeline can take between ~30 min and ~3 hrs. Relax and be patient....
 
-= Initialization Pipeline =
-At the end of this section you will have a dt6.mat file that you can load into [[mrDiffusion]]. ''Note: This pipeline was written for use with Matlab 2009 and later.''
-== [Step 1] - Conversion of raw dicoms to NIFTI  ==
-The first step in the processing of diffusion data is to go from the raw dicom files that the scanner outputs to a 4-D NIFTI file that can be fed into our pipeline. Depending on your scanner vendor, and your location, this method of going from raw dicoms to NIFTI will differ. Below we have details that will help you get from dicom to NIFTI. 
+The dtiInit begins with the diffusion data in a nifti file, a T1-anatomical in a nifti file, and the bvecs and bvals files.  These are typically provided in the NIMS or Flywheel data system.  We expect the T1-anatomical to be AC-PC aligned.  For more information about how to do that see <>. If you would like to align your DWI data to the MNI-EPI template you can do so by passing in the string 'MNI' instead of a filename when initializing your DWI data - more on that later.
 
-Before you begin: You will want an anatomical image to align to: Skip to the section below if you need help with processing your anatomical data.
-=== VISTA Lab: Data collected at CNI ===
-''The directions in this section are specific to the VISTA LAB computers and data collected at [https://cni.stanford.edu/ CNI]. Please see the sections below for more general directions.''
+In addition to the data, we can set a wide range of parameters for dtiInit.  The collection parameters and their defaults are set in '''dtiInitParams'''.  
 
-<ol>
-'''1. Download the data (.tgz file) from [https://cni.stanford.edu/nims/ NIMS].'''
+Depending on how you set these parameters and the size of your data, the dtiInit can take anywhere from 30 minutes to 3 hours.  Eddy current correction is a particularly time-consuming step.
 
-'''2. Go to the folder in with the NIMS session. '''
-  $ cd /biac2/wandell2/data/diffusion/<subject>/
+dtiInit produces a series of files that we use in other processing programs, such as mrtrix, AFQ, LiFE, and mrDiffusion.
 
-'''3. Unpack the tgz file '''
-  $ tar -xvzf YYYYMMDD_XXXX.tgz
-'''3. Set the folder containing the raw Diffusion files.'''
-  $ mv -v YYYYMMDD_XXXX raw
-'''4. Perform field map correction. (in Matlab, about 2 hours)'''
-  >> cd /biac2/wandell2/data/diffusion/<subject>/YYYMMDD_XXXX/
-  >> preprocessing_script_YYYYMMDD_XXXX.m
+A critical file is the dt6.mat file.  We describe the full set below.
 
+### Data collected at CNI
 
-</ol>
+Using NIMS, you can download an entire Session, which will appear as a zipped tar file. When you unzip the data the session unpacks into a directory tree.  One of the folders contains the DWI data and the relevant bvec and bval file.
 
-=== VISTA Lab: Data collected at the Lucas Center ===
-''The directions in this section are specific to the VISTA LAB computers. Please see the sections below for more general directions.''
+Using Flywheel, the individual files can be downloaded.
 
-If you have collected your diffusion data from the CNI, then you already have the required files available for download from the CNI database. However, if you have downloaded just the dicoms, and you prefer to start from there then you can convert those dicoms to a 4-D NIFTI file in the following way.
-<ol>
-'''1. Zip the DTI directory which contains the RAW data from the scanner.'''
-* This directory is usually something like ''subjectCode/raw/dti_data''. 
-* We like to keep the raw dicom files in a zip archive to save space and keep the large numbers of individual files in one container. If your DTI dicom files are not already zipped up, you can zip the directory with the following command in the terminal (replacing the folder names with yours):
-  $ zip -r dti_data.zip dti_data 
-'''2. 'Nifify' your raw DTI data:
-* The niftify shell-script is installed on all the vision group linux machines (in /usr/local/) and works with a .zip file that contains the images from the scanner.  'niftify' will unzip the raw data to a tmp directory (no need to unzip them yourself) and build the nifti file using dinifti.  
-* This is done in a terminal with the command:
-  $  niftify dti_data.zip dti_data
-* Then gzip the nifti file with the command:
-  $ gzip dti_data.nii
-* This will result in a file named dti_data.nii.gz
-</ol>
+### External data:  GE, Siemens, Phillips Data
 
-### GE, Siemens, Phillips Data
-''This section is for those who have collected diffusion MR data on a Siemens or Phillips scanner, or on a GE scanner using the GE-supplied diffusion sequence (rather than Roland Bammer's DTI sequence at the Stanford Lucas center).''
-: ''Note: For Siemens data, we need to use newer version of micron (newer than 11/11)''
+We are using the Flywheel Gears (based on docker) to upload dicom files from other vendors and convert them to NIfTI files.  The core technology for the conversion is dcm2niix.
 
-<ol>
-'''1. Create a NIFTI from your raw DTI data:
-* Use [http://www.sph.sc.edu/comd/rorden/mricron/dcm2nii.html '''dcm2nii'''] to create the nifti file from the raw data. 
-* This is done in a terminal with the command:
-   $ dcm2nii -g -d fullPath/*.dcm
-: ''Note: the -g creates a .nii.gz file and -d places the date in the name of the nifti file.''
-* The [http://www.sph.sc.edu/comd/rorden/mricron/dcm2nii.html '''dcm2nii'''] places the results in the directory containing your dicom files.
-* This process will return three files: (1) A file with the .nii.gz extension (2) a file with a .bval extension and (3) a file with a .bvec extension.
-*''NOTE: Don't change the file names - this will cause problems.''
+## dtiInit
 
-</ol>
+Please arrange your directory tree like this
 
-== [Step 2] - Bvals and Bvecs ==
-
-The .bval and .bvec files should be created from the raw dicom headers by whichever method you used to create the raw dwi NIFTI file in the previous section. Some methods (e.g., dinifti, dicomToNifti.m) do not create these files for you. If you don't have those files (and you can't create them yourself (no easy task)) you should talk to the person who programmed your DWI sequence and get the files that are specific to your use case. 
-
-* For simplicity place your bvals and bvecs files in your raw data directory where your raw DWI NIFTI file is (hopefully in a folder called 'raw') with the same prefix as your raw DWI NIFTI. 
-
-==  [Step 3] - '''[http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/dtiInit/dtiInit.m dtiInit]''' == 
-dtiInit is our main workhorse initialization code. dtiInit acts as a sophisticated wrapper for the dtiRaw preprocessing pipeline (see the [http://white.stanford.edu/newlm/index.php/DTI_Preprocessing#dtiRaw_Preprocessing_Pipeline dti Raw Preprocessing Pipeline] section below).
-
-=== Prior to Running dtiInit ===
-* Make sure you have your directory structure set up such that you have: 
           <subdir>
         _____|_____
        |           |  
@@ -87,6 +34,7 @@ dtiInit is our main workhorse initialization code. dtiInit acts as a sophisticat
                 dwi.nii.gz
                 dwi.bval
                 dwi.bvec
+
 === Setting parameters: dtiInitParams ===
 Specific parameters can be set using the function ''dtiInitParams''. A call to this function will return the default parameters (as shown below). The user can change these params using 'varargin' or by simply assigning them to a structure and redefining the fields in the structure. For information about what each of these options (and the up to the second defaults) see the help for the function by clicking the function name --> [http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/dtiInit/dtiInitParams.m dtiInitParams.m], or by typing ''help dtiInitParams'' in Matlab. 
 
