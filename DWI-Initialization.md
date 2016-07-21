@@ -22,7 +22,7 @@ Using Flywheel, the individual files can be downloaded.
 
 We are using the Flywheel Gears (based on docker) to upload dicom files from other vendors and convert them to NIfTI files.  The core technology for the conversion is dcm2niix.
 
-## dtiInit
+### dtiInit
 
 Please arrange your directory tree like this
 
@@ -35,12 +35,13 @@ Please arrange your directory tree like this
                 dwi.bval
                 dwi.bvec
 
-=== Setting parameters: dtiInitParams ===
-Specific parameters can be set using the function ''dtiInitParams''. A call to this function will return the default parameters (as shown below). The user can change these params using 'varargin' or by simply assigning them to a structure and redefining the fields in the structure. For information about what each of these options (and the up to the second defaults) see the help for the function by clicking the function name --> [http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/dtiInit/dtiInitParams.m dtiInitParams.m], or by typing ''help dtiInitParams'' in Matlab. 
+#### dtiInitParams
 
-  >> dwParams = dtiInitParams
+Specific parameters can be set using the function ''dtiInitParams''. A call to this function will return the default parameters (as shown below). The user can change these params using 'varargin' or by simply assigning them to a structure and redefining the fields in the structure. For information about what each of these options (and the up to the second defaults) see the help for the function by clicking the function name --> or by typing ''help dtiInitParams'' in Matlab. 
+
+    dwParams = dtiInitParams
      dwParams = 
-                     bvalue: []
+                      bvalue: []
                gradDirsCode: []
                     clobber: 0
                 dt6BaseName: ''
@@ -55,11 +56,22 @@ Specific parameters can be set using the function ''dtiInitParams''. A call to t
                     dwOutMm: [2 2 2]
           rotateBvecsWithRx: 0
     rotateBvecsWithCanXform: 0
+                  bvecsFile: ''
+                  bvalsFile: ''
+            noiseCalcMethod: 'b0'
+                     outDir: ''
 
-: ''Note: For Siemens data, we need to change the parameter as follows:
+Notes about the parameters
+
+* For Siemens data, change the parameter as follows
+
     dwParams.rotateBvecsWithCanXform = 1
 
-=== Running dtiInit ===
+* clobber
+* ....
+
+### Running dtiInit
+
 Running dtiInit is very simple and it can be called from Matlab without any input arguments - provided you wish to use the default parameters during initialization (see the previous heading for details on parameters). If you don't provide inputs dialog boxes will pop and ask you to select the raw DWI NIFTI data as well as the T1 NIFTI. If there is more than one bvecs and/or bvals file in your raw directory another dialog box will pop and ask you to select those you wish to use.
 
 '''Example Usage:''' <br>
