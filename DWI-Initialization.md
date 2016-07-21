@@ -37,6 +37,8 @@ Please arrange your directory tree like this
 
 #### dtiInitParams
 
+We will move these to another page and refer to it here.
+
 Specific parameters can be set using the function ''dtiInitParams''. A call to this function will return the default parameters (as shown below). The user can change these params using 'varargin' or by simply assigning them to a structure and redefining the fields in the structure. For information about what each of these options (and the up to the second defaults) see the help for the function by clicking the function name --> or by typing ''help dtiInitParams'' in Matlab. 
 
     dwParams = dtiInitParams
@@ -63,7 +65,7 @@ Specific parameters can be set using the function ''dtiInitParams''. A call to t
 
 Notes about the parameters
 
-* For Siemens data, change the parameter as follows
+* For Siemens data, we used to change the parameter as follows.  But the Gears may handle this correctly for us already.  Ask LMP.
 
     dwParams.rotateBvecsWithCanXform = 1
 
@@ -72,24 +74,21 @@ Notes about the parameters
 
 ### Running dtiInit
 
-Running dtiInit is very simple and it can be called from Matlab without any input arguments - provided you wish to use the default parameters during initialization (see the previous heading for details on parameters). If you don't provide inputs dialog boxes will pop and ask you to select the raw DWI NIFTI data as well as the T1 NIFTI. If there is more than one bvecs and/or bvals file in your raw directory another dialog box will pop and ask you to select those you wish to use.
+To run dtiInit without any parameters, accepting the defaults, or you can simply specific the raw diffusion data and the T1 anatomical 
 
-Using default params
+    [dt6FileName, outBaseDir] = dtiInit('rawDWI.nii.gz','t1.nii.gz') 
 
-      [dt6FileName, outBaseDir] = dtiInit 
+This is equivalent to
 
-Alternatively
+     dwParams = dtiInitParams;
+     [dt6FileName, outBaseDir] = dtiInit('rawDWI.nii.gz','t1.nii.gz', dwParams) 
 
-    [dt6FileName, outBaseDir] = dtiInit('rawDti.nii.gz','t1.nii.gz') 
-
-Using previously set parameters
-
-      [dt6FileName, outBaseDir] = dtiInit([],[],dwParams);
-
-Using varargin to set specific params (arbitrary example using clobber and phaseEncodeDir):
+You can set parameters using param/value pairs with dtiInitParams, as in this example
 
       [dt6FileName, outBaseDir] = dwParams = dtiInitParams('clobber',1,'phaseEncodeDir',2);
-      [dt6FileName, outBaseDir] = dtiInit('rawDti.nii.gz','t1.nii.gz', dwParams)
+      [dt6FileName, outBaseDir] = dtiInit('rawDWI.nii.gz','t1.nii.gz', dwParams)
+
+Or just set dwParams by hand.
 
 ### You're done!
 
@@ -115,6 +114,8 @@ You should have a directory structure that looks something like the following.
 
 
 ### About the returned files
+
+We will move these to another page and refer to it here.
 
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
 
