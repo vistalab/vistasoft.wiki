@@ -76,7 +76,8 @@ Running dtiInit is very simple and it can be called from Matlab without any inpu
 
     Using default params:
       [dt6FileName, outBaseDir] = dtiInit 
-   <or> 
+
+Or
       [dt6FileName, outBaseDir] = dtiInit('rawDti.nii.gz','t1.nii.gz') 
     Using previously set parameters:
       [dt6FileName, outBaseDir] = dtiInit([],[],dwParams);
