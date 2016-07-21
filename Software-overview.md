@@ -1,45 +1,45 @@
-The code described here involves the work of many people who came through the Wandell lab. We continue to work on revisions, improvements and bug fixes. 
+The Vistalab Software Tools described here involves the work of many people who came through the Wandell lab. We continue to work on revisions, improvements and bug fixes. 
 
 Note that the source code is always included in our downloads. Unless otherwise noted, all our code is released under the [http://www.gnu.org/copyleft/gpl.html GPL.] The authors of the code (usually noted in the comments of each source file) retain all copyrights. By downloading our code, you implicitly agree to be bound by the terms of the GPL. 
 
 We use git to manage the code, as hosted on [http://github.com/vistalab the vistlab repository on github].
 
-We distribute sample data sets using the Remote Data Toolbox by Ben Heasley. These are used in conjunction with the tutorial scripts in [Tutorials](https://github.com/vistalab/vistasoft/tree/master/tutorials) and mrTest(https://github.com/vistalab/vistasoft/tree/master/mrTest).
+We distribute sample data sets using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) by Ben Heasley. These are used in conjunction with the tutorial scripts in [Tutorials](https://github.com/vistalab/vistasoft/tree/master/tutorials) and mrTest(https://github.com/vistalab/vistasoft/tree/master/mrTest).
 
 At this time, in collaboration with the Brainard lab, we are developing an [https://archiva.apache.org/index.cgi Archiva] system for downloading both MRI and Image Systems data from our server using Matlab scripts.
 
-= VISTALAB Tools =
+# VISTALAB Tools
 
 The following sections describe the code repositories developed by the VISTA lab. All repositories are hosted on [http://github.com/vistalab github].  
 
-== VISTASOFT  ==
+## VISTASOFT 
 
 [https://github.com/vistalab/vistasoft VISTASOFT]  is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
 
-*[[MrVista]] - fMRI tools 
-*[[Anatomical Methods|MrAnatomy]] - Anatomical 
-*[[MrDiffusion]] - DTI tools 
-*[[MrScripts]] - Matlab scripts that illustrate the use of VISTASOFT functions
+* [[MrVista]] - fMRI tools 
+* [[Anatomical Methods|MrAnatomy]] - Anatomical 
+* [[MrDiffusion]] - DTI tools 
+* [[MrScripts]] - Matlab scripts that illustrate the use of VISTASOFT functions
 
 We also maintain various additional repositories for experimental control and specialized functions. There are some additional utilities written in C++/VTK. All of the software runs on Windows/XP and on Linux. ''Most'' of the software runs on Apple computers. To run VISTASOFT you will need [[Matlab]] and tools from [[FSL]] and [[SPM]] ([http://white.stanford.edu/newlm/index.php/Software#VISTASOFT_Required_Packages described below]). 
 
 Some of the repositories require external software to run (e.g., Matlab, SPM). Please see the [http://white.stanford.edu/newlm/index.php/Software#VISTASOFT_Required_Packages section below] for information about required software. 
 
-== VISTADISP  ==
+## VISTADISP
 
 [https://github.com/vistalab/vistadisp Vistadisp] is a toolbox of experimental control and display software. A set of Matlab routines for controlling the experiment, particular for calibrating displays for vision experiments and managing the interface with the MR scanner. But also useful for straight psychophysics. This code relies on parts of the [http://www.psychtoolbox.org PsychToolbox].
 
-== mrMesh  ==
+## mrMesh 
 
 The github repository [https://github.com/vistalab/mrMesh mrMesh] contains the source code and compiled versions of [[MrMesh]], related mex files (build mesh, smooth mesh and curvature), and an older version of [[QUENCH]].
 
-== VISTADATA  ==
+## VISTADATA
 
 The [[Vistadata]] repository includes data sets that are used in conjunction with the tutorial and validation scripts in [[MrScripts]]. These scripts run on multiple platforms and the tutorial scripts expect certain data sets to be in the [[Vistadata]] repository. 
 
 '''''NOTE:''''' We recommend that you use the [[Vistadata]] repository to get sample data. The [[Vistadata]] repository contains an array of sample data, which you can [http://white.stanford.edu/trac/vistadata/browser ''browse HERE''] and download the data you require. These data are selected to work with the scripts in [[MrScripts]]. This is a work in progress. We still provide links to some older data sets here. 
 
-'''VISTASOFT''' 
+## VISTASOFT 
 
 *[http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip Example Data set for GLM and Retinotopy Analyses] 
 *[http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip mrDiffusion sample dataset]
@@ -47,13 +47,11 @@ The [[Vistadata]] repository includes data sets that are used in conjunction wit
 *[http://white.stanford.edu/software/downloadsData/mrMesh.zip Example Segmentation and Mesh files with Anatomy] 
 *[http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip Example PRF Session]
 
-'''QUENCH''' 
+## QUENCH
 
 *[http://white.stanford.edu/software/downloadsData/CINCH_sampleData.zip QUENCH sample dataset]
 
-<br>
-
-= VISTA Executables  =
+## VISTA Executables
 
 In addition to the [[Matlab]] code for [[MrVista]], we have a series of executables that help us to segment gray from white ([[ITKGray-Using|ITKGray]]), generate fiber tracks ([[ConTrack]]), and visualize and measure properties of fiber tracks ([[QUENCH]]). 
 
@@ -63,29 +61,29 @@ If you need the source code for these projects, they are stored in the SVN [http
 
 (The program [[CINCH]] has been superceded by [[QUENCH]]. They have similar features and some of the [[CINCH]] pages are still used to describe [[QUENCH]].) 
 
-== '''[[ItkGray|ITKGray]]''' ==
+## [[ItkGray|ITKGray]]
 
 [[Image:ITKGray.jpg|thumb|right|250px]] 
 
-*[[ItkGray|'''ITKGray user's manual''']]
+* [[ItkGray|'''ITKGray user's manual''']]
 
 ITKGray is a new segmentation tool developed by Bob Dougherty. [[ITKGray]] is a branch of the [http://www.itksnap.org/ ITKSnap] project. Bob added functionality from [[MrGray-Retired|mrGray]], including topology checking/fixing and a new flood-fill paintbrush that is similar to the [[MrGray-Retired|mrGray]] auto-segmentation methods, but is run on small sections of an image rather than the entire image at once. 
 
 If you use [[ITKGray]] in published work, please consider citing the ITKSnap folks with the following citation: Paul A. Yushkevich, Joseph Piven, Heather Cody Hazlett, Rachel Gimpel Smith, Sean Ho, James C. Gee, and Guido Gerig. User-guided 3D active contour segmentation of anatomical structures: Significantly improved efficiency and reliability. Neuroimage. 2006 Jul 1; 31(3):1116-28. [http://www.itksnap.org/download/snap/files/py06nimg_bib.txt bibtex] | [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=16545965&query_hl=1&itool=pubmed_docsum pubmed] | [http://dx.doi.org/10.1016/j.neuroimage.2006.01.015 doi:10.1016/j.neuroimage.2006.01.015]. 
 
-== '''[[DTIQUERY]]'''  ==
+## [[DTIQUERY]]
 
 The new version of [[DTIQUERY]] is compiled for Ubuntu only (static library inclusion). 
 
-  sudo apt-get gifti # is necessary for running on Ubuntu.
+   sudo apt-get gifti # is necessary for running on Ubuntu.
 
 We are starting to prepare scripts documenting its usage with Matlab, loading pdb-version 3 fiber data, and modes of operation. The main [[DTIQUERY]] page only has a few comments for mouse and key commands, and some version history. More will be placed there. 
 
-== '''[[QUENCH]]''' == 
+## [[QUENCH]]
 [[Image:Cinch-2.jpg|thumb|right|250px|CINCH Interface]]
 
-*'''[[QUENCH|Installing and Using QUENCH]]''' 
-*'''[[QUENCH Tutorial]]'''
+* [[QUENCH|Installing and Using QUENCH]]
+* [[QUENCH Tutorial]]
 
 [[QUENCH]] is a DTI software visualization tool. It enables the user to visualize fiber tracts, edit them, group them, draw volumes of interest, and show measures of tract properties along the length of the tract. 
 
@@ -93,7 +91,7 @@ Download [[QUENCH]] from the [http://white.stanford.edu/software Software] page.
 
 [[QUENCH]] integrates [[CINCH]] and [http://graphics.stanford.edu/projects/dti/software/ dtiQuery] developed by [http://white.stanford.edu/Sherbondy.php Tony Sherbondy] and David Akers' in collaboration with our team. Visit [http://graphics.stanford.edu/projects/dti/software/ Dave Akers' site] where you will find the official version of [[CINCH]]. 
 
-== '''[[ConTrack]]'''  ==
+## [[ConTrack]]
 
 *Jump to the '''[[ConTrack|ConTrack Page]]'''
 
@@ -111,11 +109,11 @@ The ConTrack executable (included with VISTASOFT) is implemented only for 64-bit
 
 Early papers describing the MicroTrack principles: PUT THEM HERE. MICCAI papers here. 
 
-= External Software  =
+# External Software  
 
 Some external software is used regularly in the VISTA lab. Some are required to run the VISTASOFT code (e.g., Matlab and SPM), while others are optional packages that lab members often rely upon for various things (e.g., Freesurfer for auto-segmetation of anatomical images). 
 
-== VISTASOFT Required Packages  ==
+## VISTASOFT Required Packages
 
 The following software packages are required to use VISTASOFT. 
 
