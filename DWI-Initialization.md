@@ -74,19 +74,25 @@ Notes about the parameters
 
 Running dtiInit is very simple and it can be called from Matlab without any input arguments - provided you wish to use the default parameters during initialization (see the previous heading for details on parameters). If you don't provide inputs dialog boxes will pop and ask you to select the raw DWI NIFTI data as well as the T1 NIFTI. If there is more than one bvecs and/or bvals file in your raw directory another dialog box will pop and ask you to select those you wish to use.
 
-    Using default params:
+Using default params
+
       [dt6FileName, outBaseDir] = dtiInit 
 
-Or
-      [dt6FileName, outBaseDir] = dtiInit('rawDti.nii.gz','t1.nii.gz') 
-    Using previously set parameters:
+Alternatively
+
+    [dt6FileName, outBaseDir] = dtiInit('rawDti.nii.gz','t1.nii.gz') 
+
+Using previously set parameters
+
       [dt6FileName, outBaseDir] = dtiInit([],[],dwParams);
-    Using varargin to set specific params (arbitrary example using clobber and phaseEncodeDir):
+
+Using varargin to set specific params (arbitrary example using clobber and phaseEncodeDir):
+
       [dt6FileName, outBaseDir] = dwParams = dtiInitParams('clobber',1,'phaseEncodeDir',2);
       [dt6FileName, outBaseDir] = dtiInit('rawDti.nii.gz','t1.nii.gz', dwParams)
 
-==  [Step 4] - Wait ==
-... and you're done!
+### You're done!
+
 You should have a directory structure that looks something like the following. 
 
               ______________ <subdir> ____________
