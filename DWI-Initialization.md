@@ -91,7 +91,7 @@ You should have a directory structure that looks something like the following.
               ______________ <subdir> ____________
         _____|_____                               |
        |           |                              |   
-   t1.nii.gz      raw                        dti40trilin      
+    t1.nii.gz      raw                        dti40trilin      
                    |                  ____________|_____________
                 dwi.nii.gz           |            |             |
                 dwi.bval            bin        dt6.mat      t1pdd.png
