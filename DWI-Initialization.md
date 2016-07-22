@@ -103,27 +103,7 @@ You should have a directory structure that looks something like the following.
                                pddDispersion.nii.gz
 
 
-### About the returned files
-
-We will move these to another page and refer to it here.
-
-* tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
-
-* b0.nii.gz - The mean b=0 data that are used for alignment.
-
-* brainMask.nii.gz - 
-
-* wmMask - White matter mask represented in the DWI data coordinate frame.
-
-* vectorRGB - Principal diffusion direction data as a color map
-
-* wmProb.nii.gz - 
-
-* faStd - Fractional anisotropy calculation
-
-* mdStd - Mean diffusivity
-
-* pddDispersion - 
+[This DWI Files page](DWI-Files) describes the files themselves.
 
 # Below here likely to be deleted
 
