@@ -37,9 +37,8 @@ Please arrange your directory tree like this
 
 #### dtiInitParams
 
-We will move these to another page and refer to it here.
 
-Specific parameters can be set using the function ''dtiInitParams''. A call to this function will return the default parameters (as shown below). The user can change these params using 'varargin' or by simply assigning them to a structure and redefining the fields in the structure. For information about what each of these options (and the up to the second defaults) see the help for the function by clicking the function name --> or by typing ''help dtiInitParams'' in Matlab. 
+Specific parameters can be set using the function **dtiInitParams**. A call to this function will return the default parameters (as shown below). For information about the meaning of these parameters and how to set them, go to the [DWI Parameters page](dwi-InitParams) https://github.com/vistalab/vistasoft/wiki/dwi-InitParams)
 
     dwParams = dtiInitParams
      dwParams = 
