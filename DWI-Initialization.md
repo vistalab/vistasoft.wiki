@@ -38,7 +38,7 @@ Please arrange your directory tree like this
 #### dtiInitParams
 
 
-Specific parameters can be set using the function **dtiInitParams**. A call to this function will return the default parameters (as shown below). For information about the meaning of these parameters and how to set them, go to the [DWI Parameters page](dwi-InitParams) https://github.com/vistalab/vistasoft/wiki/dwi-InitParams)
+Specific parameters can be set using the function **dtiInitParams**. A call to this function will return the default parameters (as shown below). For information about the meaning of these parameters and how to set them, go to the [DWI Init Parameters page](dwi-InitParams).
 
     dwParams = dtiInitParams
      dwParams = 
@@ -61,15 +61,6 @@ Specific parameters can be set using the function **dtiInitParams**. A call to t
                   bvalsFile: ''
             noiseCalcMethod: 'b0'
                      outDir: ''
-
-Notes about the parameters
-
-* For Siemens data, we used to change the parameter as follows.  But the Gears may handle this correctly for us already.  Ask LMP.
-
-    dwParams.rotateBvecsWithCanXform = 1
-
-* clobber
-* ....
 
 ### Running dtiInit
 
