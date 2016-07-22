@@ -22,26 +22,17 @@ The following files are produced by the dtiInit analysis.  Below is information 
                                pddDispersion.nii.gz
 
 
-We will move these to another page and refer to it here.
+On the left, the t1.nii.gz and dwi files are the inputs.  The other files are produced by dtiInit.
 
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
-
 * b0.nii.gz - The mean b=0 data that are used for alignment.
-
 * brainMask.nii.gz - 
-
 * wmMask - White matter mask represented in the DWI data coordinate frame.
-
 * vectorRGB - Principal diffusion direction data as a color map
-
 * wmProb.nii.gz - 
-
 * faStd - Fractional anisotropy calculation
-
 * mdStd - Mean diffusivity
-
 * pddDispersion - 
-
 
 ### Background images
 
