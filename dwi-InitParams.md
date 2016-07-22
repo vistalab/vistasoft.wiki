@@ -1,6 +1,6 @@
 ### Diffusion weighted parameters for dtiInit
 
-dwParams = dtiInitParams
+    dwParams = dtiInitParams
      dwParams = 
                       bvalue: []
                gradDirsCode: []
