@@ -1,7 +1,6 @@
-The following table provides some information about the different background images produced by dtiInit. 
-![B0 Image](http://web.stanford.edu/group/vista/wikiupload/thumb/a/a3/Dti_b0.jpg/100px-Dti_b0.jpg)
-The "b0" map is the non-diffusion-weighted image. It is called "b0" because it the image acquired with a b-value (diffusion weighting strength) of 0.''
+The following table provides some information about the different background images produced by dtiInit.
 
+The b0 image is the non-diffusion-weighted image. It is an image acquired with a b-value (diffusion weighting strength) of 0.  ![B0 Image](http://web.stanford.edu/group/vista/wikiupload/thumb/a/a3/Dti_b0.jpg/100px-Dti_b0.jpg)  
 
 |'''MD''' || [[Image:dti_md.jpg|center|100px|'''Mean Diffusivity''']] || Mean diffusivity (MD) is the mean of the eigenvalues of the diffusion tensor or, equivalently, the trace of the diffusion tensor divided by 3. This parameter quantifies the size of the diffusion ellipsoid.<br> ''The MD measure is invariant with respect to the orientation of the diffusion tensor and tends to vary little across brain tissue.''  [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&list_uids=17379499&dopt=Abstract ''(Ref.)'']
 
