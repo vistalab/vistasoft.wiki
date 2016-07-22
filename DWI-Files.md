@@ -1,3 +1,22 @@
+
+              ______________ <subdir> ____________
+        _____|_____                               |
+       |           |                              |   
+    t1.nii.gz      raw                        <Directory: dtiNumDirsInterpMethod>      
+                   |                  ____________|_____________
+                dwi.nii.gz           |            |             |
+                dwi.bval            bin        dt6.mat      t1pdd.png
+                dwi.bvec             |
+                               tensors.nii.gz
+                               b0.nii.gz
+                               brainMask.nii.gz
+                               vectorRGB.nii.gz
+                               wmMask.nii.gz
+                               wmProb.nii.gz
+                               faStd.nii.gz
+                               mdStd.nii.gz
+                               pddDispersion.nii.gz
+
 The following table provides some information about the different background images produced by dtiInit.
 
 ![B0 Image](http://web.stanford.edu/group/vista/wikiupload/thumb/a/a3/Dti_b0.jpg/100px-Dti_b0.jpg)  
