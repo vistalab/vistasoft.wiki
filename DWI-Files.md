@@ -1,3 +1,7 @@
+### Overview
+
+The following files are produced by the dtiInit analysis.  Below is information about the different files and images. 
+
 
               ______________ <subdir> ____________
         _____|_____                               |
@@ -17,7 +21,8 @@
                                mdStd.nii.gz
                                pddDispersion.nii.gz
 
-The following table provides some information about the different background images produced by dtiInit.
+
+### Background images
 
 ![B0 Image](http://web.stanford.edu/group/vista/wikiupload/thumb/a/a3/Dti_b0.jpg/100px-Dti_b0.jpg)  
 
@@ -35,7 +40,6 @@ Fractional anisotropy (FA) is a measure of the degree of anisotropy in a tensor 
 ![PDD RGB](http://web.stanford.edu/group/vista/wikiupload/thumb/4/43/Dti_vrgb.jpg/100px-Dti_vrgb.jpg)
 
 The Vector RGB color map is created from FA values and the three vector elements. The three colors in this map correspond to the direction of the largest eigenvalue of the diffusion tensor (principle diffusion direction) with proportional intensity according to the FA.<br> ''RED = left/right, BLUE = superior/inferior, and GREEN = anterior/posterior.'' [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&list_uids=17379499&dopt=Abstract ''(Ref.)'']
-
 
 ![T1 weighted image](http://web.stanford.edu/group/vista/wikiupload/thumb/c/c4/Dti_t1.jpg/100px-Dti_t1.jpg)
 
