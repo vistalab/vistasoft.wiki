@@ -1,7 +1,7 @@
 ### Diffusion weighted parameters for dtiInit
 
-    dwParams = dtiInitParams
-     dwParams = 
+    dtiInitParams
+     ans = 
                       bvalue: []
                gradDirsCode: []
                     clobber: 0
