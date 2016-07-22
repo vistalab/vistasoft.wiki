@@ -4,7 +4,7 @@ The following table provides some information about the different background ima
 
 The b0 image is the non-diffusion-weighted image. It is an image acquired with a b-value (diffusion weighting strength) of 0.  
 
-![MD](http://web.stanford.edu/group/vista/wikiupload/3/3d/Dti_md.jpg)
+![MD](http://web.stanford.edu/group/vista/wikiupload/thumb/3/3d/Dti_md.jpg/100px-Dti_md.jpg)
 
 Mean diffusivity (MD) is the mean of the eigenvalues of the diffusion tensor or, equivalently, the trace of the diffusion tensor divided by 3. This parameter quantifies the size of the diffusion ellipsoid. The MD measure is invariant with respect to the orientation of the diffusion tensor and tends to vary little across brain tissue.
 
