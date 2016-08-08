@@ -6,7 +6,7 @@ The tools here also integrate with work from other open-source projects, includi
 We are developing methods to enable people without Matlab licenses to use the algorithms (using modern containers such as docker).  
 
 # Status
-Most vistasoft information is presently available at the [Vistalab wiki site](http://vistalab.stanford.edu/wiki). Our intention is to port th information here. Additional - and often more up-to-date information - can be found at other sites. We plan to integrate the information from these various sites into this wiki site over the next few months.
+Most vistasoft information is presently available at the [Vistalab wiki site](http://vistalab.stanford.edu/wiki). Our intention is to port the information here. Additional - and often more up-to-date information - can be found at other sites. We plan to integrate the information from these various sites into this wiki site over the next few months.
 
 * [Winawer Lab](https://wikis.nyu.edu/pages/viewpage.action?pageId=53865692)
 * [Mezer lab](http://elsc.huji.ac.il/mezer/pages/resources)
