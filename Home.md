@@ -19,7 +19,7 @@ There are a number of different tools within vistasoft.  These span analyses of 
 
 * [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview) - General guidelines and information   
        [Formerly](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
-  + [Git methods](Git methods)  - Tips for using GIT
+  + [Git tips](Git-tips)  - Tips for using GIT
   + Unit testing - Vistasoft unit testing (mrvTest)
   + [Database access via SDM](https://flywheel.io) - Our plans for integration with general databases
   + [Remote Data](Remote data) - Using remote (static) data for unit testing and tutorials
