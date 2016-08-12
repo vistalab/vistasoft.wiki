@@ -16,6 +16,9 @@ roiList = {
    '/pathToAnatomyData/ROIs/LV2v.mat'
 };
 
+% Where to save the ROIs
+dirSaveRois = '/pathToDiffusionData/ROIs/';
+
 %% Do it
 dtiXformMrVistaVolROIs(dt6Path, roiList, t1Path, dirSaveRois)
 
