@@ -10,8 +10,8 @@ In addition to vistasoft, the [http://github.com/vistalab vistlab github account
 
 To learn more about git usage
 
- * A clear [http://git-scm.com/book book about git] by Scott Chacon
- * An [https://medium.freecodecamp.com/git-cheat-sheet-and-best-practices-c6ce5321f52?source=emailShare-bd211d29ee56-1470668045 excellent summary of GIT commands] for people who know a little already.
+* A clear [http://git-scm.com/book book about git] by Scott Chacon
+* An [https://medium.freecodecamp.com/git-cheat-sheet-and-best-practices-c6ce5321f52?source=emailShare-bd211d29ee56-1470668045 excellent summary of GIT commands] for people who know a little already.
 
 = Overview =
 
