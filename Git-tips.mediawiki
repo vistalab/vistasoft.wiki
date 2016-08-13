@@ -1,15 +1,17 @@
-We store [[VISTASOFT]] on [http://github.com/ github].  The [[GIT]] model we have adopted for vistalab is this.
+[[VISTASOFT]] is on [https://github.com/vistalab/vistasoft github].  The [[GIT]] model we have adopted for vistalab is this.
 
-* Obtain a [http://github.com github account].  (They are free.)
-* To use software from a repository, clone it from github to your computer
+* Obtain a [http://github.com free github account]
+* Clone the github to your computer
 * Before editing, create a branch. (You can push the branch back to github, if you like).
-* When the edits are done, and if they are useful, issue a pull request at github.  This is an email message asking others to check your edits and agree to merge your edits into the master branch
+    git push -u origin <branchName>
+* If the edits are useful, issue a pull request at github.  This is an email message asking others to check your edits and agree to merge them into the master branch
 
-The [http://github.com/vistalab vistlab github account] includes many public repositories. For example, the [http://github.com/vistalab/vistasoft main visatsoft repository] is there.  Projects under development are also there, but they are not yet public.  These include projects on diffusion, fMRI modeling, and computational modeling.
+In addition to vistasoft, the [http://github.com/vistalab vistlab github account] includesother public repositories. Projects under development are also there, but they are not yet public.  These include projects on diffusion, fMRI modeling, and computational modeling.
 
-This is a very clear [http://git-scm.com/book book about git] by Scott Chacon.  It is worth your time as you get started.
+To learn more about git usage
 
-This is an [https://medium.freecodecamp.com/git-cheat-sheet-and-best-practices-c6ce5321f52?source=emailShare-bd211d29ee56-1470668045 excellent summary of GIT commands] for people who know a little already.
+ * A clear [http://git-scm.com/book book about git] by Scott Chacon
+ * An [https://medium.freecodecamp.com/git-cheat-sheet-and-best-practices-c6ce5321f52?source=emailShare-bd211d29ee56-1470668045 excellent summary of GIT commands] for people who know a little already.
 
 = Overview =
 
