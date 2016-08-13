@@ -30,11 +30,9 @@ The web has ''a lot'' of resources for getting started with git. You should prob
 
 A good cognitive map of that territory is provided by the [http://tom.preston-werner.com/2009/05/19/the-git-parable.html git parable]. Ariel thinks you should go read it. Seriously.
 
-== Git download ==
-
 We recommend learning how to use git command lines to interact with the repository. You can [http://git-scm.com/ download git] for all major platforms.
 
-The [http://Github.com github folks] have visual interfaces to git and to github-hosted repositories for some popular operating systems. [[GIT]] itself is then part of the distribution.
+The [http://Github.com github folks] have grahical interfaces to git and to github-hosted repositories for some popular operating systems. [[GIT]] itself is then part of the distribution.
 
 Download the [http://help.github.com/articles/set-up-git github software].  This will be a form that is specific to your operating system. 
 <ul>
@@ -42,12 +40,6 @@ Download the [http://help.github.com/articles/set-up-git github software].  This
 <li> [http://mac.github.com/ Github for mac]
 <li> [http://git-scm.com/  Linux GUI]. 
 </ul>
-
-== Create a github account ==
-
-We are sharing the [http://github.com/vistalab vistalab repositories] via a github account.  
-
-To work with the vistalab repositories, get a (free) github account for yourself.
 
 = Working on Vistalab repositories = 
 
@@ -107,47 +99,22 @@ To commit these, you can type
 
 starting your default text editor. To get around this, use
 
- git commit -am"Your commit message goes here"
+ git commit -am "Your commit message goes here"
 
 This completes making the local repository on your machine.
 
 Go to your github web site and sign in. Then create a repository on the github, following the instructions provided [http://help.github.com/articles/creating-a-new-repository here]. When you visit the web-page of the newly-created repository, it will contain the complete constructions of adding your branch to github. After you have added it (the first time), you can easily push any new changes that you have committed with the next line.
  git push origin [branch name]
 
-== Converting an [[SVN]] repository to a [[GIT]] repository ==
+= GIT tips =
 
-=== Without history ===
+[http://git.or.cz/course/svn.html Git commands for users of SVN]
 
-First, SVN export versioned items into a directory.
-
-* Create the repository on github.
-* Clone it to your local machine
-* Move the versioned items into the cloned repository
-* git push
-
-Another way is this: Create the local repository and then push up to github.  This is more complex because it forces you to name upstream, and so forth.  I think this works, but I struggled with it.
-
-* Change into the exported directory and run
- git init
-* Then execute
- git remote add origin URL-of-GITHUB-REPOSITORY
- git branch --set-upstream-to=origin/master master
- git pull
- git push
-
-=== With history ===
-
-To save the history, use [http://github.com/nirvdrum/svn2git svn2git].  We don't do this much.
-
-= GIT hints =
-
-Git commands for users of SVN: http://git.or.cz/course/svn.html
-
-Look at [https://help.github.com/articles/set-up-git the bottom of this page] for information about how to avoid typing your password every time you push or pull.
+Look at [https://help.github.com/articles/set-up-git the bottom of this web page] for information about how to avoid typing your password every time you push or pull.
 
 [http://githowto.com/ A good resource]
 
-== Commit and add in a single line ==
+== Commit and add in one command ==
 
 Rather than git add XXX and git commit XXX you can use
 
