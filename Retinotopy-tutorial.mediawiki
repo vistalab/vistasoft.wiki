@@ -1,4 +1,3 @@
-* Back to [[Functional]]
 <br>
 This tutorial guides a user through the steps needed to identify visual field maps using the [[mrVista]] tools. It is intended to provide a broad overview of several stages of the process, from stimulus generation, through analysis, to visualizing maps and selecting ROIs. It also provides specific advice about software features that are relevant to retinotopic analyses.
 
