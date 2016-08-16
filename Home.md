@@ -28,7 +28,7 @@ There are a number of different tools within vistasoft.  These span analyses of 
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
   + [Alignment](mrAlign) - Aligning various modalities to T1-anatomical
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
-  + [Visual field maps](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Retinotopy_Tutorial) - Traveling wave
+  + [Retinotopy tutorial](Retinotopy Tutorial) - Traveling wave
   + [Population receptive fields](pRF methods)
 * [Diffusion weighted MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrDiffusion)
   + [Initialization](https://github.com/vistalab/vistasoft/wiki/DWI-Initialization) - dtiInit, dtiInitParams, ...
