@@ -40,7 +40,7 @@ There are a number of different tools within vistasoft.  These span analyses of 
 * [Quantitative MR](mrQuant)
   + [mrQ](https://github.com/mezera/mrQ) - Quantitative T1 and PD mapping
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
-  + [Mesh](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#mrMesh) - interactive cortical surface and overlay visualization
+  + [Mesh](Mesh) - interactive cortical surface and overlay visualization
   + [Quench](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH) - interactive fascicle visualization
   + [DTIQuery](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTIQUERY) - interactive visualization
   + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh) Cortical flattening
