@@ -1,10 +1,16 @@
 == An end-to-end sequence of tutorials on an example data set==
 === Volume anatomy, classification file, and meshes ===
 * t_initAnatomyFromFreesurfer
-* 
+* t_meshesFromFreesurfer (NYI)
+* t_bensonTemplate (NYI)
+* t_wangAtlasROIs (NYI)
 === MRVISTA Initialization and preprocessing ===
 * t_initVistaSession
 * t_alignInplaneToVolume
 * t_installSegmentation
 * t_sliceTiming
+* t_motionCorrection (NYI)
+* t_averageTSeries (NYI)
 === Population Receptive field modeling ===
+* t_pRF (NYI)
+* t_pRFInplane (NYI)
