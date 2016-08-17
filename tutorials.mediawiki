@@ -1,5 +1,7 @@
 Vistasoft tutorials operate on sample data sets. Accessing the sample data sets is handled through the function mrtInstallSampleData, which depends on the [https://github.com/isetbio/RemoteDataToolbox Remote Data Toolbox]. The tutorial code is organized in the [https://github.com/vistalab/vistasoft/tree/master/tutorials vistasoft/tutorials directory]. 
 
+==An end-to-end sequence of tutorials on an example data set==
+This is a [[Ernie Tutorials|sequence of tutorials]] that goes through several steps of processing on a sample data set. It begins by getting anatomical files from Freesurfer, then initializes a vistasession, then precosseses the data, then runs a pRF model. 
 
 ==Tutorials by category==
 * [[anatomy-tutorials|anatomy]]
@@ -12,4 +14,3 @@ Additional directories (which may go away):
 * sdm
 * xforms
 
-[[Ernie Tutorials|An end-to-end sequence of tutorials on an example data set]]
