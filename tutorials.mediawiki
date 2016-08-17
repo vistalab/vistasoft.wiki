@@ -12,5 +12,5 @@ Additional directories (which may go away):
 * sdm
 * xforms
 
-[[An end-to-end sequence of tutorials on an example data set|Ernie Tutorials]
+[[An end-to-end sequence of tutorials on an example data set|Ernie Tutorials]]
 
