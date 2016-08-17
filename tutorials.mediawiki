@@ -12,7 +12,7 @@ Additional directories (which may go away):
 * sdm
 * xforms
 
-==A sequence of tutorials==
+== An end-to-end sequence of tutorials on an example data set==
 === Volume anatomy, classification file, and meshes ===
 * t_initAnatomyFromFreesurfer
 * 
