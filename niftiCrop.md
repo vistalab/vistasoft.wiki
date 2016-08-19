@@ -1,0 +1,1 @@
+To create a small data set for testing LiFE or mrTrix analyses, we need to make the white matter mask much smaller.  The function niftiAssignZeros puts zeros in the brain mask, so when we run mrTrix or LiFE the data set can be quite small.
