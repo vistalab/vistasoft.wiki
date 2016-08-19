@@ -1,6 +1,6 @@
 [http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#mrMesh Original Mesh page]
 
-[http://github.com/vistalab/vistasoft/wiki/images/MeshVisualize.jpg]
+![](images/MeshVisualize.jpg)
 
 There are many advantages to examining functional data on 3D renderings of the surface of the brain.  Most importantly, these renderings help the scientist understand where the different regions are with respect to one another and with respect to the major features of the brain.
 
