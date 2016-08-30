@@ -31,4 +31,17 @@ Check it:
 more ~/.bashrc
 ```
 
+* MATLAB command
+We store a file called startMatlab.command with the following contents:
+```
+# Source freesurfer
+#	 'freesurfer' is a function defined in ~/.bashrc
+#     This will ensure that freesurfer paths are available to Matlab
+freesurfer
+
+# Start matlab 
+/Applications/MATLAB.app/bin/matlab
+```
+Clicking this file will launch Matlab and preserve freesurfer paths
+
 
