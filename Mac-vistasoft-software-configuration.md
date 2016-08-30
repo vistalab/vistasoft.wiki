@@ -2,9 +2,9 @@ Below are some recommendations. You need not follow them exactly. They work well
 
 * Tell your bash profile to read your .bashrc file each time the terminal is launched. This way the bashrc will be read irrespective of how you launch your terminal. See [http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html this page] for explanation of bashrc v bash_profile.
 The contents of our .bash_profile file are:
-
+```
 [ -a ~/.bashrc ] && source ~/.bashrc
-
+```
 
 * Set Freesurfer paths in your .bashrc file. If you do not have a file, create one in your home directory. We do this as a function with the following contents of the .bashrc file:
 
