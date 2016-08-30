@@ -20,8 +20,11 @@ more ~/.bashrc
 ```
 
 * MATLAB command
-We store a file called startMatlab.command with the following contents:
+We create a text file called startMatlab.command. You can do this from a terminal like this:
+
+
 ```
+cat > ~/Documents/startMatlab.command
 #! /usr/bin/env bash -i
 # Source freesurfer
 #	 'freesurfer' is a function defined in ~/.bashrc
@@ -31,6 +34,11 @@ freesurfer
 # Start matlab 
 /Applications/MATLAB.app/bin/matlab
 ```
-Clicking this file will launch Matlab and preserve freesurfer paths
+
+Make sure this file is executable, for example by typing
+```
+chmod +x ~/Documents/startMatlab.command 
+```
+Clicking this file will then launch Matlab and preserve freesurfer paths
 
 
