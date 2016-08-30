@@ -1,7 +1,7 @@
 Below are some recommendations. You need not follow them exactly. They work well on the Winawer lab machines.
 
-1. Tell your bash profile to read your .bashrc file each time the terminal is launched
-This way the bashrc will be read irrespective of how you launch your terminal. See [http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html this page] for explanation of bashrc v bash_profile.
+* Tell your bash profile to read your .bashrc file each time the terminal is launched. This way the bashrc will be read irrespective of how you launch your terminal. See [http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html this page] for explanation of bashrc v bash_profile.
+
 
 The contents of our .bash_profile file are:
 ```
@@ -12,10 +12,7 @@ To check this, type this command from the terminal window
 more ~/.bash_profile
 ```
 
-2. Set Freesurfer paths in your .bashrc file
-We do this as a function in the following way
-``more ~/.bashrc''
-It says
+* Set Freesurfer paths in your .bashrc file. We do this as a function with the following contents of the .bashrc file:
 
 ```
 # Source freesurfer and fsl paths
@@ -28,3 +25,10 @@ freesurfer()
         PATH=${FSLDIR}/bin:${PATH}; export FSLDIR PATH
 }
 ```
+
+Check it: 
+```
+more ~/.bashrc
+```
+
+
