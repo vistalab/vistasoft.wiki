@@ -177,6 +177,9 @@ The [[Computer Help|Computer Help Page]] provides more general computer advice a
 
 = VISTA Code Center  =
 
+== Configuring your software environment ==
+There are many ways a user can configure their environment for Matlab and related programs and files. Here we make a recommendation for [[Mac vistasoft software configuration|Mac users]].
+
 == [[Code validation|Code validation/testing]]  ==
 
 Vistasoft validation functions exist to ensure that the integrity of the code base. There are three main reasons to use validation functions. First, if you have made changes to the code base and would like to commit your changes to the repository, we ask that you first run all validation functions. This will reduce the likelihood of introducing bugs in the code. Second, if you upgrade your computer environment (OS, Matlab version, etc), you may want to ensure that vistasoft code runs properly. Third, by periodically running the validation code, we hope to root out as many past bugs that slipped into the system as possible.\ 
