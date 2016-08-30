@@ -4,7 +4,7 @@ Note that the source code is always included in our downloads. Unless otherwise 
 
 We use git to manage the code, as hosted on [http://github.com/vistalab the vistlab repository on github].
 
-We distribute sample data sets using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) by Ben Heasley. These are used in conjunction with the tutorial scripts in [Tutorials](https://github.com/vistalab/vistasoft/tree/master/tutorials) and mrTest(https://github.com/vistalab/vistasoft/tree/master/mrTest).
+We distribute sample data sets using the [https://github.com/isetbio/RemoteDataToolbox/wiki Remote Data Toolbox] by Ben Heasley. These are used in conjunction with the tutorial scripts in [https://github.com/vistalab/vistasoft/tree/master/tutorials Tutorials] and [https://github.com/vistalab/vistasoft/tree/master/mrTest mrTest].
 
 At this time, in collaboration with the Brainard lab, we are developing an [https://archiva.apache.org/index.cgi Archiva] system for downloading both MRI and Image Systems data from our server using Matlab scripts.
 
