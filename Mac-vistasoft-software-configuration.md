@@ -30,7 +30,7 @@ We create a text file called startMatlab.command. You can do this from a termina
 
 
 ```
-cat > ~/Documents/startMatlab.command
+cat > ~/Documents/startMatlab.command <<EOF
 #! /usr/bin/env bash -i
 # Source freesurfer
 #	 'freesurfer' is a function defined in ~/.bashrc
@@ -39,7 +39,10 @@ freesurfer
 
 # Start matlab 
 /Applications/MATLAB.app/bin/matlab
+EOF
 ```
+
+Note that this assumes that your Matlab installation has been installed in /Applications/MATLAB.app; usually, this directory is not correct, as Matlab appends a version string between the "MATLAB" and the ".app", for example, "/Applications/MATLAB_R2015A.app". To fix this, you can either edit the startMatlab.command script and replace MATLAB.app with your Matlab installation's directory, or you can make symbolic link from your Matlab's installation directory to /Applications/MATLAB.app. To do the latter from the terminal (assuming your installation is MATLAB_R2015A), type `ln -s /Applications/MATLAB_R2015A.app /Applications/MATLAB.app`.
 
 Make sure this file is executable, for example by typing
 ```
