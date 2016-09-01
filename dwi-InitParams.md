@@ -29,9 +29,9 @@
 ### Parameter descriptions
 
 * clobber:      
- * 0 prompts user for overwriting, 
- * 1 overwrite 
- * -1 use existing files and recompute missing ones
+ - 0 prompts user for overwriting, 
+ - 1 overwrite 
+ - -1 use existing files and recompute missing ones
 * eddyCorrect:  1 do motion correction and eddy correct, 0 do only motion, -1 neither
 * bvalue:       Read from 
 * gradDirsCode: []
