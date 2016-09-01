@@ -71,11 +71,11 @@ To run dtiInit without any parameters, accepting the defaults, or you can simply
 This is equivalent to
 
      dwParams = dtiInitParams;
-     [dt6FileName, outBaseDir] = dtiInit('rawDWI.nii.gz','t1.nii.gz', dwParams) 
+     [dt6FileName, outBaseDir] = dtiInit('raw/dwi.nii.gz','t1.nii.gz', dwParams) 
 
 You can set parameters using param/value pairs with dtiInitParams, as in this example
 
-      dwParams = dtiInitParams('clobber',1,'phaseEncodeDir',2);
+      dwParams = dtiInitParams('clobber',1,'phaseEncodeDir',2,'eddyCorrect',-1);
       [dt6FileName, outBaseDir] = dtiInit('rawDWI.nii.gz','t1.nii.gz', dwParams)
 
 Or just set dwParams by hand.
