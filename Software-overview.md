@@ -29,11 +29,10 @@ We are using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataTool
 
 ## VISTASOFT 
 
-*[Example Data for GLM and Retinotopy Analyses](http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip)
-*[mrDiffusion sample dataset](http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip )
-
-*[Example Anatomical Segmentation and Mesh files](http://white.stanford.edu/software/downloadsData/mrMesh.zip ) 
-*[Example PRF Session](http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip)
+ * [Example Data for GLM and Retinotopy Analyses](http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip)
+ * [mrDiffusion sample dataset](http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip )
+ * [Example Anatomical Segmentation and Mesh files](http://white.stanford.edu/software/downloadsData/mrMesh.zip ) 
+ * [Example PRF Session](http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip)
 
 ## QUENCH
 
