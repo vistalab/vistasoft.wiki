@@ -22,7 +22,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + Unit testing 
   + [Remote Data](Remote data)
 * [Tutorials](tutorials)
-* [[Anatomy]](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
+* [[Anatomy]]
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
   + [Alignment](mrAlign) - Aligning various modalities to T1-anatomical
   + [[Flat]]
