@@ -1,3 +1,5 @@
+(http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
+
 High quality anatomical images (T1-weighted) are important because they images serve as the spatial reference frame in both [[MrVista|functional]] and [[MrDiffusion|diffusion-weighted]] applications. We call the T1-anatomical the '''reference volume'''. The T1-anatomical data for a subject are stored in a compressed NIFTI file named t1.nii.gz. For [[Mesh|visualization]] and flattening we segment the T1 data into gray, white and csf regions. 
 
 This page is a general overview. There are guides for specific tasks (e.g., alignment to the reference volume, segmenting, flattening) on the [[Tutorials]] and [[Programming]] pages. There is also a more detailed page for specific [[Anatomical-Processing|Anatomical Processing ]] methods that explain how to combine dicom files into a NIFTI file and align the data. 
