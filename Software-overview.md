@@ -21,7 +21,7 @@ We also maintain various additional repositories for experimental control and sp
 
 ## mrMesh 
 
-The github repository [https://github.com/vistalab/mrMesh mrMesh] contains the source code and compiled versions of [[MrMesh]], related mex files (build mesh, smooth mesh and curvature), and an older version of [[QUENCH]].
+The github repository [mrMesh](https://github.com/vistalab/mrMesh) contains the source code and compiled versions of [[MrMesh]], related mex files (build mesh, smooth mesh and curvature), and an older version of [[QUENCH]].
 
 ## Sample Data
 
@@ -29,11 +29,11 @@ We are using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataTool
 
 ## VISTASOFT 
 
-*[http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip Example Data set for GLM and Retinotopy Analyses] 
-*[http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip mrDiffusion sample dataset]
+*[Example Data for GLM and Retinotopy Analyses](http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip)
+*[mrDiffusion sample dataset](http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip )
 
-*[http://white.stanford.edu/software/downloadsData/mrMesh.zip Example Segmentation and Mesh files with Anatomy] 
-*[http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip Example PRF Session]
+*[Example Anatomical Segmentation and Mesh files](http://white.stanford.edu/software/downloadsData/mrMesh.zip ) 
+*[Example PRF Session](http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip)
 
 ## QUENCH
 
