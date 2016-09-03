@@ -27,7 +27,7 @@ Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a t
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
   + [Retinotopy tutorial](Retinotopy Tutorial) - Traveling wave
   + [Population receptive fields](pRF methods)
-* [[Diffusion weighted MRI]](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrDiffusion)
+* [[Diffusion weighted MRI]]
   + [Initialization](https://github.com/vistalab/vistasoft/wiki/DWI-Initialization) - dtiInit, dtiInitParams, ...
   + [Automated Fiber Quantification](https://github.com/yeatmanlab/AFQ/wiki)
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
