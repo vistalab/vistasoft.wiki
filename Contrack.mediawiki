@@ -2,7 +2,7 @@
 
 This page describes how to generate fibers using [[ConTrack]], a probabilistic fiber-tracking algorithm that identifies the most likely white matter path between two points in the brain. The method is introduced in [http://www.journalofvision.org/8/9/15/  Sherbondy et al 2008]; there is one  application paper that shows how to find the [http://journalofvision.org/8/10/12/article.aspx optic radiation].
 
-''The [[ConTrack]] executable (included with mrVista) is implemented only for 64-bit linux machines. If you need to build the executables for your system see the [[Build QUENCH]] page and follow the directions there (ConTrack and QUENCH are part of the same package).''
+The [[ConTrack]] executable (included with mrVista) is implemented only for 64-bit linux machines. If you need to build the executables for your system see the [[Build QUENCH]] page and follow the directions there (ConTrack and QUENCH are part of the same package).
 
 
 == '''Usage Overview''' ==
