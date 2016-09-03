@@ -2,9 +2,7 @@ Vistasoft is open-source Magnetic Resonance Imaging (MRI) software written in Ma
 
 The tools here also integrate with work from other open-source projects, including SPM, FSL, FreeSurfer, and mrTrix.
 
-We are developing methods to enable people without Matlab licenses to use some of the algorithms (using modern containers such as docker).  
-
-# Status
+# Resources
 Basic Vistasoft is available at the [Stanford Vistalab wiki site](http://vistalab.stanford.edu/wiki). Additional information is distributed at these different web sites. Our intention is to integrate the information here.
 
 * [Winawer Lab](https://wikis.nyu.edu/pages/viewpage.action?pageId=53865692)
@@ -12,7 +10,7 @@ Basic Vistasoft is available at the [Stanford Vistalab wiki site](http://vistala
 * [Yeatman lab](http://depts.washington.edu/bdelab/software/)
 * [Dumoulin lab](http://www.fss.uu.nl/psn/web/people/personal/dumoulin/Software.html)
 
-# Tools
+# Quick links
 
 Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a top-level summary of the tools
 
