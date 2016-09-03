@@ -6,11 +6,9 @@ Unless otherwise noted, our code is released under the [GPL](http://www.gnu.org/
 
 # VISTALAB Tools
 
-The following sections describe the code repositories developed by the VISTA lab. All repositories are hosted on [http://github.com/vistalab github].  
-
 ## VISTASOFT 
 
-[https://github.com/vistalab/vistasoft VISTASOFT]  is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
+[VISTASOFT](https://github.com/vistalab/vistasoft ) is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
 
 * [[MrVista]] - fMRI tools 
 * [[Anatomical Methods|MrAnatomy]] - Anatomical 
