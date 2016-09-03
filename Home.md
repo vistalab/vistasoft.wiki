@@ -17,12 +17,12 @@ Our intention is to integrate information about Vistasoft here. This project is 
 # Quick links
 
 
-* [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview) - General guidelines and information   
-  + [Git tips](Git-tips)  - Tips for using GIT
-  + Unit testing - Vistasoft unit testing (mrvTest)
-  + [Remote Data](Remote data) - Using remote (static) data for unit testing and tutorials
-* [Tutorials](tutorials) - Tutorials for tools that are most widely used
-* [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
+* [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview)   
+  + [Git tips](Git-tips)
+  + Unit testing 
+  + [Remote Data](Remote data)
+* [Tutorials](tutorials)
+* [[Anatomy]](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
   + [Alignment](mrAlign) - Aligning various modalities to T1-anatomical
   + [[Flat]]
