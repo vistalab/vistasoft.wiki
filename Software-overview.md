@@ -19,7 +19,7 @@ OLD: http://white.stanford.edu/newlm/index.php/Software#VISTASOFT_Required_Packa
 
 ## VISTADISP
 
-[Vistadisp](https://github.com/vistalab/vistadisp) is a toolbox of experimental control and display software. A set of Matlab routines for controlling the experiment, particular for calibrating displays for vision experiments and managing the interface with the MR scanner. But also useful for straight psychophysics. This code relies on parts of the [http://www.psychtoolbox.org PsychToolbox].
+[Vistadisp](https://github.com/vistalab/vistadisp) is a toolbox of experimental control and display software. A set of Matlab routines for controlling the experiment, particular for calibrating displays for vision experiments and managing the interface with the MR scanner. But also useful for straight psychophysics. This code relies on parts of the [PsychToolbox](http://www.psychtoolbox.org).
 
 ## mrMesh 
 
