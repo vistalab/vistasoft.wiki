@@ -221,17 +221,15 @@ Such that for example:
 
 should return true. 
 
-=== [[Advanced|Advanced usage]]  ===
+### Advanced usage
 
 [http://www.agiledata.org/essays/tdd.html Try writing the test for your code before you start writing the actual code]. 
 
-== [[Recent Changes|Code Updates]] &amp; [[Bugs|Bug Reports]]  ==
+## Bug Reports
 
-For more details on specific bug fixes and updates to the code, check out the [[Recent Changes]] page. 
+If you are using mrVista and encounter a bug, please report it on the github Issues page. We keep track of this page, and will do our best to respond in a reasonable amount of time. We do ask that you check the Issues to see if this is an issue with a known fix. 
 
-If you are using mrVista and encounter a bug, please report it on the [[Bugs]] page. We keep track of this page, and will do our best to respond in a reasonable amount of time. We do ask that you check the [[Troubleshooting]] page to see if this is an issue with a known fix; and that you please follow the instructions on the [[Bugs]] page to report the bug. 
-
-##  (Using m2html) 
+##  Documentation using m2html
 
 [[Programming Documentation|Code Documentation]]
 
@@ -263,9 +261,8 @@ Examples of three online manuals generated with m2html (and how to link there) a
 
 The m2html command is kept in the ISET-admin directory. It should probably be somewhere in the VISTASOFT area, too. You can download the package (which is not very large) from [http://www.artefact.tk/software/matlab/m2html/ here.] 
 
-== [[MrVista 1 conventions|Programming Practices]]  ==
+## Programming Practices
 
 [[MrVista]] is open software, so we encourage users to modify the code if they see fit. However, you should first be familiar with all of the [http://tinyurl.com/h4lpm basics of using MATLAB]. 
 
-We are starting to document [[MrVista 1 conventions|some of the programming conventions we've used, including directory structure and data structures]]. 
 
