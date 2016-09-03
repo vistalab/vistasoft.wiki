@@ -15,7 +15,7 @@ Unless otherwise noted, our code is released under the [GPL](http://www.gnu.org/
 * [[MrDiffusion]] - DTI tools 
 * [[MrScripts]] - Matlab scripts that illustrate the use of VISTASOFT functions
 
-We also maintain various additional repositories for experimental control and specialized functions. There are some additional utilities written in C++/VTK. All of the software runs on Windows/XP and on Linux. ''Most'' of the software runs on Apple computers. To run VISTASOFT you will need [[Matlab]] and tools from [[FSL]] and [[SPM]] ([http://white.stanford.edu/newlm/index.php/Software#VISTASOFT_Required_Packages described below]). 
+We also maintain various additional repositories for experimental control and specialized functions. There are some additional utilities written in C++/VTK. All of the software runs on Windows/XP and on Linux. ''Most'' of the software runs on Apple computers. To run VISTASOFT you will need Matlab and tools from [[FSL]] and [[SPM]] [See Required Packages](http://white.stanford.edu/newlm/index.php/Software#VISTASOFT_Required_Packages described below). 
 
 Some of the repositories require external software to run (e.g., Matlab, SPM). Please see the [http://white.stanford.edu/newlm/index.php/Software#VISTASOFT_Required_Packages section below] for information about required software. 
 
