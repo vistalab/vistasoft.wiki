@@ -1,4 +1,4 @@
-* [Vistasoft](Vistasoft)
+* [Vistasoft](HOME)
 * [Software overview](Software-overview)
    * [Git tips](Git-tips)
 * [Tutorials](tutorials)
