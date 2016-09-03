@@ -2,7 +2,11 @@ Original
 
 http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh
 
-[[mrFlatMesh]] is accessible via the '''Segmentation''' menu in a [[Volume]] or Gray window.  [[mrFlatMesh]] begins with a gray/white segmentation data and a mesh, and then flattens cortex within a distance of a starting point.  You specify both the starting point and the distance. (This differs from the approach by most BrainVoyager users, who flatten the entire cortex.  Each has their advantages.)
+We use a flattening tool (by Alex Wade) to create a flattened representation from a mesh.This tool is usually invoked from the [[Volume]] view of [[mrVista]].  In that view, the user selects a point in cortex and a radius for flattening.  The mesh is flattened and the data from the [[Volume]] view are then projected into a [[Flat]] view.
+
+The [[Flat]] page contains information on performing analyses on the flat view, including using the [[Flat#Atlas | 'Atlas' model of retinotopic structure]].
+
+The tool is accessible via the '''Segmentation''' menu in a [[Volume]] or Gray window.  The tool begins with a gray/white segmentation data and a mesh, and then flattens cortex within a distance of a starting point.  You specify both the starting point and the distance. (This differs from the approach by most BrainVoyager users, who flatten the entire cortex.  Each has their advantages.)
 
 To create a [[Flat]] window data type, you must have:
 
