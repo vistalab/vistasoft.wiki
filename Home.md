@@ -37,7 +37,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [[Contrack]]
   + [Other Diffusion MRI utilities] (Other Diffusion MRI utilities)
 * [Quantitative MR](mrQuant)
-  + [mrQ](https://github.com/mezera/mrQ) - Quantitative T1 and PD mapping
+  + [mrQ](https://github.com/mezera/mrQ/wiki) - Quantitative T1 and PD mapping
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
   + [[Mesh]] - interactive cortical surface and overlay visualization
   + [[Quench]] - interactive fascicle visualization
