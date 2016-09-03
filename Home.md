@@ -32,7 +32,7 @@ Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a t
   + [Automated Fiber Quantification](https://github.com/yeatmanlab/AFQ/wiki)
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
   + [LiFE](LiFE)
-  + [Contrack](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack)
+  + [[Contrack]](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack)
   + [Other Diffusion MRI utilities] (Other Diffusion MRI utilities)
 * [Quantitative MR](mrQuant)
   + [mrQ](https://github.com/mezera/mrQ) - Quantitative T1 and PD mapping
