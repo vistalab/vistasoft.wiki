@@ -1,4 +1,3 @@
-# Vistasoft
 Vistasoft is open-source Magnetic Resonance Imaging (MRI) software written in Matlab. The package was written by a group of scientists who are now at various research facilities around the world. A history with Stanford (Wandell lab) is a common thread linking many of the people who contribute to this repository. 
 
 The tools here also integrate with work from other open-source projects, including SPM, FSL, FreeSurfer, and mrTrix.
