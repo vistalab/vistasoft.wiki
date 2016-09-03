@@ -25,7 +25,7 @@ The github repository [https://github.com/vistalab/mrMesh mrMesh] contains the s
 
 ## Sample Data
 
-Describe Remote Data Toolbox here.
+We are using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki/VISTASOFT-downloads) to store and retrieve sample data as well as data used for software validation.
 
 ## VISTASOFT 
 
