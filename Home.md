@@ -18,7 +18,6 @@ Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a t
        [Formerly](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
   + [Git tips](Git-tips)  - Tips for using GIT
   + Unit testing - Vistasoft unit testing (mrvTest)
-  + [Database access via SDM](https://flywheel.io) - Our plans for integration with general databases
   + [Remote Data](Remote data) - Using remote (static) data for unit testing and tutorials
 * [Tutorials](tutorials) - Tutorials for tools that are most widely used
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
@@ -37,7 +36,7 @@ Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a t
 * [Quantitative MR](mrQuant)
   + [mrQ](https://github.com/mezera/mrQ) - Quantitative T1 and PD mapping
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
-  + [Mesh](Mesh) - interactive cortical surface and overlay visualization
+  + [[Mesh]] - interactive cortical surface and overlay visualization
   + [Quench](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH) - interactive fascicle visualization
   + [DTIQuery](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTIQUERY) - interactive visualization
   + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh) Cortical flattening
