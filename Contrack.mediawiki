@@ -5,7 +5,7 @@ This page describes how to generate fibers using [[ConTrack]], a probabilistic f
 The [[ConTrack]] executable (included with mrVista) is implemented only for 64-bit linux machines. If you need to build the executables for your system see the [[Build QUENCH]] page and follow the directions there (ConTrack and QUENCH are part of the same package).
 
 
-== '''Usage Overview''' ==
+== Overview ==
 
 The ConTrack algorithm is used to find the most likely path between two ROIs in the brain. To do this the algorithm needs access to the diffusion data (dt6.mat file) as well as the regions between which you would like it to find a pathway (the ROI pair). Once you have the diffusion data and the ROI pair you are ready to track your pathways using ConTrack's pathway sampling algorithm (contrack_gen.glxa64). This algorithm will generate a sample of candidate pathways. Those "raw" pathway samples can then be scored using a separate scoring algorithm (contrack_score.glxa64).
 
@@ -23,7 +23,7 @@ The ConTrack algorithm is used to find the most likely path between two ROIs in 
 # Visualize your fibers using [[MrDiffusion]] or [[Quench]].
 
 
-== '''Before You Begin''' ==
+== Before You Begin ==
 1. '''Make sure you are running everything on a 64-bit linux machine.''' <br>
 * If you are a Windows user, you should logon to a 64-bit linux machine, like teal, to run [[ConTrack]].
 
@@ -50,7 +50,7 @@ The ConTrack algorithm is used to find the most likely path between two ROIs in 
 **tensors.nii.gz
 **pddDispersion.nii.gz
 
-=='''Use Case: Single Subject Tractography'''==
+== Use Case: Single Subject Tractography ==
 === Setup files with ctrInit ===
 * First, we use the ctrInit GUI to create the necessary files for running the conTrack bash shell script in a terminal window. 
 
@@ -164,7 +164,7 @@ Once you have things setup you should be able to run the code in a few lines:
 </ol>
 
 
-=== '''I.''' Initialize tracking parameters and variables using '''[http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/fiber/tractography/contrack/ctrInitBatchParams.m ctrInitBatchParams.m]''' ===
+=== I. Initialize tracking parameters and variables using '''[http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/fiber/tractography/contrack/ctrInitBatchParams.m ctrInitBatchParams.m]''' ===
 * '''What you put in:'''
 # You will need to initialize the structure and set the fields (see comments section below) to reflect the location of your data, the subjects you wish to run, the ROIs you wish to track between etc.
 * '''What you get out:'''
@@ -274,7 +274,10 @@ The comments from [http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiff
       ctrInitBatchTrack.m , ctrInitBatchScore.m
 </ol>
 
-=== '''II.''' Generating Pathway Samples with '''[http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/fiber/tractography/contrack/ctrInitBatchTrack.m ctrInitBatchTrack.m]''' ===
+=== II. Generating Pathway Samples with ctrInitBatchTrack.m ===
+
+[http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/fiber/tractography/contrack/ctrInitBatchTrack.m ]'''
+
 This section will help you run ctrInitBatchTrack.m. Copied below are the comments for the script, which should be read in detail before you run the script.
 * '''What you put in:'''
 # '''ctrParams''' - this structure, created with ctrInitBatchParams.m (see previous section) contains all the information needed to run this function.
@@ -381,7 +384,9 @@ The comments from [http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiff
       ctrInitBatchParams
 </ol>
 
-=== '''II.''' Scoring Pathways using '''[http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/fiber/tractography/contrack/ctrInitBatchScore.m ctrInitBatchScore.m]''' ===
+=== II. Scoring Pathways using ctrInitBatchScore.m ===
+
+http://white.stanford.edu/trac/vistasoft/browser/trunk/mrDiffusion/fiber/tractography/contrack/ctrInitBatchScore.m 
 
 Once you have run ctrInitBatchTrack.m and have executed the resulting batch shell.sh file you are well on your way to examining your resulting pathways. First, however, you want to score the resulting pathway samples. Doing this is very simple once you have the log.mat file that was created by ctrInitBatchTrack.m 
 
@@ -452,7 +457,7 @@ This section provides instruction for those wishing to use conTrack to create pa
 # ROIs should be located in ''/baseDirectory/subjectDirectory/dti*/ROIs''.
 
 
-=== '''I.''' Generating Pathway Samples (ctrBatchCreateContrackFiles.m) ===
+=== I. Generating Pathway Samples (ctrBatchCreateContrackFiles.m) ===
 This section will help you run ctrBatchCreateContrackFiles.m. Copied below are the comments for the script, which should be read in detail before you run the script.
 
 * '''What you put in:'''
@@ -529,7 +534,7 @@ This section will help you run ctrBatchCreateContrackFiles.m. Copied below are t
 
 
 
-=== '''II.''' Scoring Pathways (ctrBatchScore.m) ===
+=== II. Scoring Pathways (ctrBatchScore.m) ===
 
 Once you have run ctrBatchCreateContrackFiles.m and have executed the resulting batch shell.sh file you are well on your way to examining your resulting pathways. First, however, you want to score the resulting pathway samples. Doing this is very simple once you have the log.mat file that was created by ctrBatchCreateContrackfiles.m. 
 
@@ -540,7 +545,7 @@ Once you have run ctrBatchCreateContrackFiles.m and have executed the resulting 
 # Execute the resulting shell script in your linux terminal. (The command will appear in, and can be copied directly from, your matlab command window.
 [[Image:ctrBatchScore.png|thumb|center|400px|CtrBatchScore Parameters dialog window. Values shown are default values.]] <br>
 
-== '''Loading Fibers Using [[MrDiffusion]] or [[Quench]]''' ==
+== Loading Fibers Using [[MrDiffusion]] or [[Quench]] ==
 
 To quickly view your scored fiber pwathways you can either load them into [[Quench]] or import them using [[MrDiffusion]] in matlab.
 
@@ -552,7 +557,7 @@ To quickly view your scored fiber pwathways you can either load them into [[Quen
 
 
 
-== '''Explanation of Bash Shell Script''' ==
+== Explanation of Bash Shell Script ==
 A super-basic bash shell primer is [http://vpnl.stanford.edu/internal/wiki/index.php/Computer_Help#Bash_shell_primer located here].
 
 You can see what is inside the script by using simple bash commands:
@@ -647,7 +652,7 @@ The '''ctrSampler_''timestamp''.txt''' file has the following fields.
 == [[ConTrack Score | Contrack algorithm scoring in Matlab ]] ==
 Samir Menon has rewritten the ConTrack scoring algorithm in Matlab. Instructions on using his implementation can be found on the [[ConTrack Score]] page. 
 
-== '''Scripting Notes''' ==
+== Scripting Notes ==
 Notes related to script development.
 === To-do: ctrInit ===
 <ul>
