@@ -1,3 +1,5 @@
+http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrDiffusion
+
 [[mrDiffusion]] is a diffusion imaging analysis and visualization package. It is available as part of Stanford VISTA Lab's open-source and freely distributed [[mrVista]] package. To run mrDiffusion you should download the entire [[mrVista]] package from our [http://white.stanford.edu/software software downloads page].
 * Download a mrDiffusion [http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip sample dataset]
 
