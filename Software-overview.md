@@ -88,33 +88,20 @@ A paper describing the probabilistic [[ConTrack]] algorithm: [[Media:Sherbondy20
 
 The ConTrack executable (included with VISTASOFT) is implemented only for 64-bit linux machines. If you need to build the executables for your system see the Build QUENCH page and follow the directions there (ConTrack and QUENCH are part of the same package). 
 
-== '''[[MicroTrack]]'''  ==
+## [[MicroTrack]]
 
-*Jump to the '''[[MicroTrack|MicroTrackPage]]'''
+ * Jump to the '''[[MicroTrack|MicroTrackPage]]'''
 
 [[MicroTrack]] is a method that inverts tractography. It begins with an estimate of fascicles and predicts the diffusion data. Similar calculations are performed by NFG (link to go here). The [[MicroTrack]] algorithm differs in several ways as we explain on the main page. 
 
 Early papers describing the MicroTrack principles: PUT THEM HERE. MICCAI papers here. 
 
 
-= [[Troubleshooting]]  =
+## [[Troubleshooting]]
 
-*Jump to '''[[Troubleshooting|Troubleshooting Page]]'''
+ * Jump to '''[[Troubleshooting|Troubleshooting Page]]'''
 
 The [[Troubleshooting|Troubleshooting Page]] contains helpful information regarding compiling/mex issues, SPM, and dealing with software versions. Please visit the page if you're experiencing problems. If you've solved a problem, or have found a solution elsewhere please tap into your altruistic side and post it in the [[Troubleshooting|Troubleshooting Page]]. 
-
-=== [[Computer Help|Computer Help]]  ===
-
-*Jump to the '''[[Computer Help|Computer Help Page]]'''
-
-The [[Computer Help|Computer Help Page]] provides more general computer advice about accessing linux boxes from other machines and other various tasks that make working with your computer a joy. This page is more specific to the Stanford setup. If you have some tips or have found something that has helped you setup your computer in such a way that you think would bring joy to others please post it on the [[Computer Help|Computer Help Page]]. 
-
-<br> 
-
-= VISTA Code Center  =
-
-== Configuring your software environment ==
-There are many ways a user can configure their environment for Matlab and related programs and files. Here we make a recommendation for [[Mac vistasoft software configuration|Mac users]].
 
 ## [[Code validation|Code validation/testing]]
 
@@ -122,7 +109,7 @@ Vistasoft validation functions exist to ensure that the integrity of the code ba
 
 We use [matlab_xunit](http://www.mathworks.com/matlabcentral/fileexchange/22846) as a [unit testing](http://en.wikipedia.org/wiki/Unit_testing) framework. There are a number of individual validation functions. The simplest way to use them is to call them all via a single master script by issuing: 
 
- mrvTest
+    mrvTest
 
 This calls all the individual validation functions and generates a log file (optional input), which reports how the tests returned. We encourage programmers to add new validation scripts. The more code we validate the better. 
 
@@ -134,42 +121,41 @@ The tests are all concentrated in the '/trunk/mrvTest/tests/' directory. To writ
 
 A simple example is provided in `tests/test_Stats_fisherz.m`. This function tests the implementation of the Fisher Z transform, in mrLoadRet/Analysis/Stats/fisherz.m The first lines generate a set of random test data: 
 
- r = rand(1000);
+    r = rand(1000);
 
 The following lines use the function to calculate the Z transform in two different ways. One uses this implementation of the transform, while the other uses the Matlab built-in `atanh`: 
 
- z = fisherz(r); 
- z_another_way = atanh(r);
+    z = fisherz(r); 
+    z_another_way = atanh(r);
 
 These two should yield identical results, up to floating-point errors. Therefore, we assert their equality, with a tolerance for fp error: 
 
- assertAlmostEqual(z, z_another_way, 1e-10)
+    assertAlmostEqual(z, z_another_way, 1e-10)
 
 If the difference is smaller than 1e-10, this assertion will return true and the test will pass. 
 
 Another kind of test will rely on previous data from the vistadata repository. For example, look at tests/test_tSeries4D.m. This example changes the pwd to a directory in which there is data, so that the calls 
 
- vw = viewSet(vw, 'CurrentDataType', dataType);&nbsp;% Data type
+    vw = viewSet(vw, 'CurrentDataType', dataType);&nbsp;% Data type
 
- %% Get time series from ROI:
- % Format returned is rows x cols x slices x time
- tSeries = tSeries4D(vw, scan, [], 'usedefaults', ~isRawTSeries);
+    %% Get time series from ROI:
+    % Format returned is rows x cols x slices x time
+    tSeries = tSeries4D(vw, scan, [], 'usedefaults', ~isRawTSeries);
  
-
 create a struct with some properties. These can then be compared to a previous calculation: 
 
- vFile = fullfile(mrvDataRootPath,'validate','tSeries4D');
- storedTSeries = load(vFile);
+    vFile = fullfile(mrvDataRootPath,'validate','tSeries4D');
+    storedTSeries = load(vFile);
 
 Such that for example: 
 
- assertEqual(storedTSeries.dim, size(tSeries));
+    assertEqual(storedTSeries.dim, size(tSeries));
 
 should return true. 
 
 ### Advanced usage
 
-[http://www.agiledata.org/essays/tdd.html Try writing the test for your code before you start writing the actual code]. 
+[Try writing the test for your code before you start writing the actual code](http://www.agiledata.org/essays/tdd.html). 
 
 ## Bug Reports
 
@@ -193,22 +179,10 @@ To create a manual, for any major directory branch you can follow these steps:
 
 In this case the theNewManualDirectory directory will contain HTML files describing the yourCleanSVNDirectory directory. 
 
-Once the directory of HTML pages is created, we suggest you place it in 
-
- /u/websk/docs/manual
-
-You may need sudo permission to do this. 
-
 Examples of three online manuals generated with m2html (and how to link there) are 
 
- * [http://white.stanford.edu/manuals/mrDiffusion/mrDiffusion mrDiffusion]
- * [http://white.stanford.edu/manuals/mrLoadRet/mrLoadRet mrLoadRet]
- * [http://white.stanford.edu/manuals/synapse/synapse synapse]
+ * [mrDiffusion](http://white.stanford.edu/manuals/mrDiffusion/mrDiffusion )
+ * [mrLoadRet](http://white.stanford.edu/manuals/mrLoadRet/mrLoadRet )
 
-The m2html command is kept in the ISET-admin directory. It should probably be somewhere in the VISTASOFT area, too. You can download the package (which is not very large) from [http://www.artefact.tk/software/matlab/m2html/ here.] 
-
-## Programming Practices
-
-[[MrVista]] is open software, so we encourage users to modify the code if they see fit. However, you should first be familiar with all of the [http://tinyurl.com/h4lpm basics of using MATLAB]. 
-
+The m2html command is kept in the ISET-admin directory. It should probably be somewhere in the VISTASOFT area, too. You can download the package (which is not very large) from [here](http://www.artefact.tk/software/matlab/m2html/). 
 
