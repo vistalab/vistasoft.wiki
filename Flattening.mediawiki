@@ -1,3 +1,7 @@
+Original
+
+http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh
+
 [[mrFlatMesh]] is accessible via the '''Segmentation''' menu in a [[Volume]] or Gray window.  [[mrFlatMesh]] begins with a gray/white segmentation data and a mesh, and then flattens cortex within a distance of a starting point.  You specify both the starting point and the distance. (This differs from the approach by most BrainVoyager users, who flatten the entire cortex.  Each has their advantages.)
 
 To create a [[Flat]] window data type, you must have:
