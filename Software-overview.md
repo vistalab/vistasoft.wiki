@@ -23,11 +23,9 @@ We also maintain various additional repositories for experimental control and sp
 
 The github repository [https://github.com/vistalab/mrMesh mrMesh] contains the source code and compiled versions of [[MrMesh]], related mex files (build mesh, smooth mesh and curvature), and an older version of [[QUENCH]].
 
-## VISTADATA
+## Sample Data
 
-The [[Vistadata]] repository includes data sets that are used in conjunction with the tutorial and validation scripts in [[MrScripts]]. These scripts run on multiple platforms and the tutorial scripts expect certain data sets to be in the [[Vistadata]] repository. 
-
-'''''NOTE:''''' We recommend that you use the [[Vistadata]] repository to get sample data. The [[Vistadata]] repository contains an array of sample data, which you can [http://white.stanford.edu/trac/vistadata/browser ''browse HERE''] and download the data you require. These data are selected to work with the scripts in [[MrScripts]]. This is a work in progress. We still provide links to some older data sets here. 
+Describe Remote Data Toolbox here.
 
 ## VISTASOFT 
 
