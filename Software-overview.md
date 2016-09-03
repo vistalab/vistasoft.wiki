@@ -4,8 +4,6 @@ In addition to using github to manage and share the code, we distribute sample d
 
 Unless otherwise noted, our code is released under the [GPL](http://www.gnu.org/copyleft/gpl.html). The authors of the code (usually noted in the comments of each source file) retain all copyrights.
 
-# VISTALAB Tools
-
 ## VISTASOFT 
 
 [VISTASOFT](https://github.com/vistalab/vistasoft ) is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
