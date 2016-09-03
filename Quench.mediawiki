@@ -1,5 +1,3 @@
-* '''[[Software | Back to Software]]'''
-
 [[QUENCH]] is a tool for visualizing and interacting with fibers.  We use it to segment fibers into groups and to visualize statistical properties along the fiber bundles.
 
 [[Image:Quench.png|thumb|right|350px|Quench Interface]]
