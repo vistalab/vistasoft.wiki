@@ -1,8 +1,6 @@
 The Vistalab Software Tools are the work of many people who came through the Wandell lab. We continue to work on revisions, improvements and bug fixes. 
 
-Since you are here, you know that we use github to manage and share the code.
-
-We distribute sample data sets using the [https://github.com/isetbio/RemoteDataToolbox/wiki Remote Data Toolbox]. These data are used in conjunction with the tutorial scripts [https://github.com/vistalab/vistasoft/tree/master/tutorials Tutorials] and validation scripts [https://github.com/vistalab/vistasoft/tree/master/mrTest mrTest].
+In addition to using github to manage and share the code, we distribute sample data sets using the [https://github.com/isetbio/RemoteDataToolbox/wiki Remote Data Toolbox]. These data are used in conjunction with the tutorial scripts [https://github.com/vistalab/vistasoft/tree/master/tutorials Tutorials] and validation scripts [https://github.com/vistalab/vistasoft/tree/master/mrTest mrTest].
 
 Unless otherwise noted, our code is released under the [http://www.gnu.org/copyleft/gpl.html GPL.] The authors of the code (usually noted in the comments of each source file) retain all copyrights. By downloading our code, you agree to be bound by the terms of the GPL. 
 
