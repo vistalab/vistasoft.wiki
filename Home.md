@@ -38,7 +38,7 @@ Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a t
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
   + [[Mesh]] - interactive cortical surface and overlay visualization
   + [Quench](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH) - interactive fascicle visualization
-  + [[DTIQuery]](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/DTIQUERY) - interactive visualization
+  + [[DTIQuery]] - interactive visualization
   + [Flattening](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization#Creating_a_Flat_view_from_a_mesh) Cortical flattening
 * Reproducible research and data management
   + [Flywheel: A commercial venture to support reproducible research] (https://flywheel.io/)
