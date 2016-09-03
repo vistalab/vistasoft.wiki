@@ -1,4 +1,4 @@
-Vistasoft is a Matlab toolbox for analyzing Magnetic Resonance Imaging (MRI) data. Vistasoft tools span anatomical, functional, and diffusion analyses. 
+Vistasoft is a Matlab toolbox for analyzing Magnetic Resonance Imaging (MRI) data. Vistasoft tools span anatomical, functional, and diffusion analyses and include some sample data. 
 
 The software was written by a group of scientists who are now at various research facilities around the world. A history with Stanford (Wandell lab) is a common thread linking most of the contributors.
 
