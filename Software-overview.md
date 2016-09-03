@@ -170,21 +170,21 @@ The [[Computer Help|Computer Help Page]] provides more general computer advice a
 == Configuring your software environment ==
 There are many ways a user can configure their environment for Matlab and related programs and files. Here we make a recommendation for [[Mac vistasoft software configuration|Mac users]].
 
-== [[Code validation|Code validation/testing]]  ==
+## [[Code validation|Code validation/testing]]
 
-Vistasoft validation functions exist to ensure that the integrity of the code base. There are three main reasons to use validation functions. First, if you have made changes to the code base and would like to commit your changes to the repository, we ask that you first run all validation functions. This will reduce the likelihood of introducing bugs in the code. Second, if you upgrade your computer environment (OS, Matlab version, etc), you may want to ensure that vistasoft code runs properly. Third, by periodically running the validation code, we hope to root out as many past bugs that slipped into the system as possible.\ 
+Vistasoft validation functions exist to ensure that the integrity of the code base. There are three main reasons to use validation functions. First, if you have made changes to the code base and would like to commit your changes to the repository, we ask that you first run all validation functions. This will reduce the likelihood of introducing bugs in the code. Second, if you upgrade your computer environment (OS, Matlab version, etc), you may want to ensure that vistasoft code runs properly. Third, by periodically running the validation code, we hope to root out as many past bugs that slipped into the system as possible.
 
-We use [http://www.mathworks.com/matlabcentral/fileexchange/22846 matlab_xunit] as a [http://en.wikipedia.org/wiki/Unit_testing unit testing] framework. There are a number of individual validation functions. The simplest way to use them is to call them all via a single master script by issuing: 
+We use [matlab_xunit](http://www.mathworks.com/matlabcentral/fileexchange/22846) as a [unit testing](http://en.wikipedia.org/wiki/Unit_testing) framework. There are a number of individual validation functions. The simplest way to use them is to call them all via a single master script by issuing: 
 
  mrvTest
 
 This calls all the individual validation functions and generates a log file (optional input), which reports how the tests returned. We encourage programmers to add new validation scripts. The more code we validate the better. 
 
-=== [[How to write tests|How to write tests]]  ===
+### [[How to write tests|How to write tests]]
 
 The tests are all concentrated in the '/trunk/mrvTest/tests/' directory. To write tests for this framework, write an m-file, with a file-name that starts with `test`. A validation script should run in a few seconds (or 10s of seconds at most). This file will contain some calls to the function you are interested in testing. In addition to running through the code and making sure that it is syntactically sound, you can verify that the results make sense. This can be done by comparing the current run of the function with some kind of "ground truth" against which you would like to test. This can be data analyzed in a previous version, or on a different platform (sometimes referred to as [http://en.wikipedia.org/wiki/Regression_testing regression testing]). This can also take the form of a simple calculation, which is known to yield a particular result. To compare two results, you can use the various assert* functions. These functions return a failure, unless the assertion they are preforming is true. 
 
-=== [[Examples|Examples]]  ===
+### [[Examples|Examples]]
 
 A simple example is provided in `tests/test_Stats_fisherz.m`. This function tests the implementation of the Fisher Z transform, in mrLoadRet/Analysis/Stats/fisherz.m The first lines generate a set of random test data: 
 
@@ -231,7 +231,9 @@ For more details on specific bug fixes and updates to the code, check out the [[
 
 If you are using mrVista and encounter a bug, please report it on the [[Bugs]] page. We keep track of this page, and will do our best to respond in a reasonable amount of time. We do ask that you check the [[Troubleshooting]] page to see if this is an issue with a known fix; and that you please follow the instructions on the [[Bugs]] page to report the bug. 
 
-== [[Programming Documentation|Code Documentation]] (Using m2html)  ==
+##  (Using m2html) 
+
+[[Programming Documentation|Code Documentation]]
 
 We use '''m2html''' to create web-pages describing the Matlab functions. 
 
@@ -267,6 +269,3 @@ The m2html command is kept in the ISET-admin directory. It should probably be so
 
 We are starting to document [[MrVista 1 conventions|some of the programming conventions we've used, including directory structure and data structures]]. 
 
-== [[MrVista TODO]]  ==
-
-A [[MrVista TODO|list of mrVista cleaning projects]] that we are either doing or should be doing. Nothing interesting goes on this list - just housework.
