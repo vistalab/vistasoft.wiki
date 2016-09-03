@@ -6,7 +6,7 @@ The tools here also integrate with work from other open-source projects, includi
 We are developing methods to enable people without Matlab licenses to use some of the algorithms (using modern containers such as docker).  
 
 # Status
-Most Vistasoft information remains available at the [Vistalab wiki site](http://vistalab.stanford.edu/wiki). Our intention is to port the information here. We plan to port all critical information to this site.  For now, however, some information is distributed at these different web sites.
+Basic Vistasoft is available at the [Stanford Vistalab wiki site](http://vistalab.stanford.edu/wiki). Additional information is distributed at these different web sites. Our intention is to integrate the information here.
 
 * [Winawer Lab](https://wikis.nyu.edu/pages/viewpage.action?pageId=53865692)
 * [Mezer lab](http://elsc.huji.ac.il/mezer/pages/resources)
@@ -15,7 +15,7 @@ Most Vistasoft information remains available at the [Vistalab wiki site](http://
 
 # Tools
 
-Vistasoft tools span analyses of anatomical, functional, and diffusion data. Here is a top-level summary of the tools
+Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a top-level summary of the tools
 
 * [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview) - General guidelines and information   
        [Formerly](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
