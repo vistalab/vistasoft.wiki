@@ -6,7 +6,7 @@ Unless otherwise noted, our code is released under the [GPL](http://www.gnu.org/
 
 ## VISTASOFT 
 
-[VISTASOFT](https://github.com/vistalab/vistasoft ) is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
+[VISTASOFT](https://github.com/vistalab/vistasoft) is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
 
 * [[MrVista]] - fMRI tools 
 * [[Anatomical Methods|MrAnatomy]] - Anatomical 
@@ -17,7 +17,7 @@ We also maintain various additional repositories for experimental control and sp
 
 ## VISTADISP
 
-[https://github.com/vistalab/vistadisp Vistadisp] is a toolbox of experimental control and display software. A set of Matlab routines for controlling the experiment, particular for calibrating displays for vision experiments and managing the interface with the MR scanner. But also useful for straight psychophysics. This code relies on parts of the [http://www.psychtoolbox.org PsychToolbox].
+[Vistadisp](https://github.com/vistalab/vistadisp) is a toolbox of experimental control and display software. A set of Matlab routines for controlling the experiment, particular for calibrating displays for vision experiments and managing the interface with the MR scanner. But also useful for straight psychophysics. This code relies on parts of the [http://www.psychtoolbox.org PsychToolbox].
 
 ## mrMesh 
 
