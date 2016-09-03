@@ -1,3 +1,5 @@
+(http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
+
 The Vistalab Software Tools are the work of many people who came through the Wandell lab. We continue to work on revisions, improvements and bug fixes. 
 
 In addition to using github to manage and share the code, we distribute sample data sets using [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki). These data are used in conjunction with the tutorial scripts [Tutorials](https://github.com/vistalab/vistasoft/tree/master/tutorials) and validation scripts [mrTest](https://github.com/vistalab/vistasoft/tree/master/mrTest).
