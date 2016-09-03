@@ -13,7 +13,7 @@ Unless otherwise noted, our code is released under the [GPL](http://www.gnu.org/
 * [[MrDiffusion]] - DTI tools 
 * [[MrScripts]] - Matlab scripts that illustrate the use of VISTASOFT functions
 
-Certain VISTASOFT functions rely on FSL and SPM functions. See the page on [External packages](https://github.com/vistalab/vistasoft/wiki/External-Packages).
+Certain VISTASOFT functions rely on FSL and SPM functions. See the page on [External Packages].
 
 OLD: http://white.stanford.edu/newlm/index.php/Software#VISTASOFT_Required_Packages. 
 
