@@ -39,7 +39,10 @@ These are older links, which will be deprecated.  We will also place the RDT lin
 
 In addition to the [[Matlab]] code for [[MrVista]], we have a series of executables that help us to segment gray from white ([[ITKGray-Using|ITKGray]]), generate fiber tracks ([[ConTrack]]), and visualize and measure properties of fiber tracks ([[QUENCH]]). 
 
-If you need the source code for these projects, they are stored in the SVN [https://white.stanford.edu/repos/StanfordTools-DWI StanfordTools-DWI] repository. This is a fairly large repository that contains sections for [[QUENCH]], RAPID, and [[Contrack]]. The checkout command is simply 
+The source code for these projects are stored in 
+
+
+the SVN [https://white.stanford.edu/repos/StanfordTools-DWI StanfordTools-DWI] repository. This is a fairly large repository that contains sections for [[QUENCH]], RAPID, and [[Contrack]]. The checkout command is simply 
 
  svn co <nowiki>https://white.stanford.edu/repos/StanfordTools-DWI</nowiki>
 
