@@ -1,10 +1,14 @@
-Vistasoft is open-source Magnetic Resonance Imaging (MRI) software written in Matlab. The package was written by a group of scientists who are now at various research facilities around the world. A history with Stanford (Wandell lab) is a common thread linking many of the people who contribute to this repository. 
+Vistasoft is a Matlab toolbox for analyzing Magnetic Resonance Imaging (MRI) data. Vistasoft tools span anatomical, functional, and diffusion analyses. 
 
-The tools here also integrate with work from other open-source projects, including SPM, FSL, FreeSurfer, and mrTrix.
+The software was written by a group of scientists who are now at various research facilities around the world. A history with Stanford (Wandell lab) is a common thread linking many of the people who contribute to this repository. 
+
+The tools rely on other open-source projects, including SPM, FSL, FreeSurfer, and MRTrix.
 
 # Resources
-Basic Vistasoft is available at the [Stanford Vistalab wiki site](http://vistalab.stanford.edu/wiki). Additional information is distributed at these different web sites. Our intention is to integrate the information here.
 
+Our intention is to integrate information about Vistasoft here. This project is not complete, so that information about Vistasoft is still distributed across several sites. 
+
+* [Stanford Vistalab wiki site](http://vistalab.stanford.edu/wiki). 
 * [Winawer Lab](https://wikis.nyu.edu/pages/viewpage.action?pageId=53865692)
 * [Mezer lab](http://elsc.huji.ac.il/mezer/pages/resources)
 * [Yeatman lab](http://depts.washington.edu/bdelab/software/)
@@ -12,7 +16,6 @@ Basic Vistasoft is available at the [Stanford Vistalab wiki site](http://vistala
 
 # Quick links
 
-Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a top-level summary of the tools
 
 * [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview) - General guidelines and information   
        [Formerly](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
