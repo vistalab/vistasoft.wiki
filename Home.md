@@ -23,6 +23,7 @@ Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a t
 * [Anatomy](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Anatomical_Methods)
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
   + [Alignment](mrAlign) - Aligning various modalities to T1-anatomical
+  + [[Flat]]
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
   + [Retinotopy tutorial](Retinotopy Tutorial) - Traveling wave
   + [Population receptive fields](pRF methods)
