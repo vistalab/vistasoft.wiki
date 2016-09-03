@@ -27,16 +27,13 @@ The github repository [mrMesh](https://github.com/vistalab/mrMesh) contains the 
 
 We are using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki/VISTASOFT-downloads) to store and retrieve sample data as well as data used for software validation.
 
-## VISTASOFT 
+These are older links, which will be deprecated.  We will also place the RDT links here ..
 
  * [Example Data for GLM and Retinotopy Analyses](http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip)
  * [mrDiffusion sample dataset](http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip )
  * [Example Anatomical Segmentation and Mesh files](http://white.stanford.edu/software/downloadsData/mrMesh.zip ) 
  * [Example PRF Session](http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip)
-
-## QUENCH
-
-*[http://white.stanford.edu/software/downloadsData/CINCH_sampleData.zip QUENCH sample dataset]
+ * [QUENCH sample dataset](http://white.stanford.edu/software/downloadsData/CINCH_sampleData.zip)
 
 ## VISTA Executables
 
