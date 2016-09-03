@@ -38,7 +38,7 @@ Vistasoft tools span anatomical, functional, and diffusion analyses. Here is a t
   + [mrQ](https://github.com/mezera/mrQ) - Quantitative T1 and PD mapping
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
   + [[Mesh]] - interactive cortical surface and overlay visualization
-  + [Quench](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH) - interactive fascicle visualization
+  + [[Quench]](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/QUENCH) - interactive fascicle visualization
   + [[DTIQuery]] - interactive visualization
   + [[Flattening]] Cortical flattening
 * Reproducible research and data management
