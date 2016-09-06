@@ -4,17 +4,15 @@ This page describes diffusion weighted imaging (DWI) preprocessing that is carri
 
 The dtiInit begins with the diffusion data in a nifti file, a T1-anatomical in a nifti file, and the bvecs and bvals files.  These are typically provided in the NIMS or Flywheel data system.  We expect the T1-anatomical is assumed to be AC-PC aligned.  For more information about how to do that see [ACPC alignment](ACPC alignment). 
 
-In addition to the data, we can set a wide range of parameters for dtiInit.  The collection parameters and their defaults are set in '''dtiInitParams'''.  
+A wide range of parameters are set in dtiInit.  The collection of parameters, their description, and their defaults are set in '''dtiInitParams'''.  
 
-Depending on how you set these parameters and the size of your data, the dtiInit can take anywhere from 30 minutes to 3 hours.  Eddy current correction is a particularly time-consuming step.
+Depending on how you set these parameters and the size of your data, the dtiInit can take anywhere from 30 minutes to 3 hours. Eddy current correction is a particularly time-consuming step.
 
-dtiInit produces a series of files that we use in other processing programs, such as mrtrix, AFQ, LiFE, and mrDiffusion.
-
-A critical file is the dt6.mat file.  We describe the full set below.
+dtiInit produces a series of files that are used in other software: e.g. mrtrix, AFQ, LiFE, and mrDiffusion. A critical file is the dt6.mat file.  We describe the full set below.
 
 ### Data collected at CNI
 
-Using NIMS, you can download an entire Session, which will appear as a zipped tar file. When you unzip the data the session unpacks into a directory tree.  One of the folders contains the DWI data and the relevant bvec and bval file.
+Using NIMS, you can download an entire Session, which will appear as a zipped tar file. When you unzip the data the session unpacks into a directory tree.  One of the folders contains the DWI data (nii.gz format) and the relevant bvec and bval file.
 
 Using Flywheel, the individual files can be downloaded.
 
