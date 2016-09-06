@@ -82,9 +82,9 @@ Or just set dwParams by hand.
 
 You should have a directory structure that looks something like the following. 
 
-              ______________ <subdir> ____________
-        _____|_____                               |
-       |           |                              |   
+                                                <subdir> 
+        ___________ ______________________________ ______________________________________                             
+       |           |                              |                                      |
     t1.nii.gz      raw                        <Directory: dtiNumDirsInterpMethod>      
                    |                  ____________|_____________
                 dwi.nii.gz           |            |             |
