@@ -11,7 +11,8 @@ The mrAnatAverageAcPcNifti function is used to perform this step. This function:
 A GUI will launch for you to select the landmarks. 
 TODO: add picture
 
-*Example:*
-''mrAnatAverageAcPcNifti(fileNameList, outFileName)''
+**Example:**
+    mrAnatAverageAcPcNifti(fileNameList, outFileName)
+
 where ''fileNameList'' is a cell array of T1w volumes. 
 
