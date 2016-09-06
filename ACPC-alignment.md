@@ -1,0 +1,1 @@
+This page describes how to align a T1-weighted anatomical volume into ACPC space. 
