@@ -24,7 +24,8 @@ Our intention is to integrate information about Vistasoft here. This project is 
 * [Tutorials](tutorials)
 * [[Anatomy]]
   + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
-  + [Alignment](mrAlign) - Aligning various modalities to T1-anatomical
+  + [ACPC alignment](ACPC alignment)
+  + [Alignment of functional to anatomical](mrAlign) - Aligning various modalities to T1-anatomical
   + [[Flat]]
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
   + [Retinotopy tutorial](Retinotopy Tutorial) - Traveling wave
