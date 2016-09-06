@@ -77,7 +77,13 @@ You can set parameters using param/value pairs with dtiInitParams, as in this ex
       dwParams = dtiInitParams('clobber',1,'phaseEncodeDir',2,'eddyCorrect',-1);
       [dt6FileName, outBaseDir] = dtiInit('rawDWI.nii.gz','t1.nii.gz', dwParams)
 
-Or just set dwParams by hand.
+Or just set dwParams by hand. E.g.,
+
+     dwParams = dtiInitParams; 
+     dwParams.clobber = 1; 
+     dwParams.phaseEncodeDir = 2; 
+     dwParams.eddyCorrect = -1; 
+
 
 ### You're done!
 
