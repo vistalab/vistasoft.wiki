@@ -15,5 +15,5 @@ TODO: add picture
     
      mrAnatAverageAcPcNifti(fileNameList, outFileName)
 
-where ''fileNameList'' is a cell array of T1w volumes. 
+where `fileNameList` is a cell array of T1w volumes and `outFileName` is something like 't1.nii.gz'
 
