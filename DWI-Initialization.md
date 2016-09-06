@@ -39,6 +39,7 @@ Please arrange your directory tree like this
 Specific parameters can be set using the function **dtiInitParams**. A call to this function will return the default parameters (as shown below). For information about the meaning of these parameters and how to set them, go to the [DWI Init Parameters page](dwi-InitParams).
 
     dwParams = dtiInitParams
+
      dwParams = 
                       bvalue: []
                gradDirsCode: []
