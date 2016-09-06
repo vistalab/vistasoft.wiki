@@ -2,7 +2,7 @@ This page describes diffusion weighted imaging (DWI) preprocessing that is carri
 
 ## Overview
 
-The dtiInit begins with the diffusion data in a nifti file, a T1-anatomical in a nifti file, and the bvecs and bvals files.  These are typically provided in the NIMS or Flywheel data system.  We expect the T1-anatomical is assumed to be AC-PC aligned.  For more information about how to do that see [ACPC alignment]. 
+The dtiInit begins with the diffusion data in a nifti file, a T1-anatomical in a nifti file, and the bvecs and bvals files.  These are typically provided in the NIMS or Flywheel data system.  We expect the T1-anatomical is assumed to be AC-PC aligned.  For more information about how to do that see [ACPC alignment](ACPC alignment). 
 
 In addition to the data, we can set a wide range of parameters for dtiInit.  The collection parameters and their defaults are set in '''dtiInitParams'''.  
 
