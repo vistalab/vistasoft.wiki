@@ -82,23 +82,23 @@ Or just set dwParams by hand.
 
 You should have a directory structure that looks something like the following. 
 
-                                                <subdir> 
-        ___________ ______________________________ ______________________________________                             
-       |           |                              |                                      |
-    t1.nii.gz      raw                        <Directory: dtiNumDirsInterpMethod>      
-                   |                  ____________|_____________
-                dwi.nii.gz           |            |             |
-                dwi.bval            bin        dt6.mat      t1pdd.png
-                dwi.bvec             |
-                               tensors.nii.gz
-                               b0.nii.gz
-                               brainMask.nii.gz
-                               vectorRGB.nii.gz
-                               wmMask.nii.gz
-                               wmProb.nii.gz
-                               faStd.nii.gz
-                               mdStd.nii.gz
-                               pddDispersion.nii.gz
+                          <subdir> 
+        _____________________|_____________________________                            
+       |                     |                              |                                     
+    t1.nii.gz               raw                        <Directory: dtiNumDirsInterpMethod>      
+    dti_aligned.nii.gz       |                  ____________|_____________
+    dti_aligned.bvecs     dwi.nii.gz           |            |             |
+    dti_aligned.bvals     dwi.bval            bin        dt6.mat      t1pdd.png
+                          dwi.bvec             |
+                                         tensors.nii.gz
+                                         b0.nii.gz
+                                         brainMask.nii.gz
+                                         vectorRGB.nii.gz
+                                         wmMask.nii.gz
+                                         wmProb.nii.gz
+                                         faStd.nii.gz
+                                         mdStd.nii.gz
+                                         pddDispersion.nii.gz
 
 
 [This DWI Files page](DWI-Files) describes the files themselves.
