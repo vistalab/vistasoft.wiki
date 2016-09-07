@@ -23,7 +23,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [Remote Data](Remote data)
 * [Tutorials](tutorials)
 * [[Anatomy]]
-  + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - Gray/white segmentation
+  + [Segmentation](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ItkGray) - itkGray and segmentation
   + [ACPC alignment](ACPC alignment)
   + [Alignment of functional to anatomical](mrAlign) - Aligning various modalities to T1-anatomical
   + [[Flat]]
