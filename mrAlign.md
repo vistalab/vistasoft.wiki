@@ -1,4 +1,4 @@
-</p><p><strong class="selflink">rxAlign</strong> is a script that calls the <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> tool to align inplane anatomicals to a volume. Before doing this it is always worth verifying that your inplanes and your functional images have the same prescription.   This can be done by looking at the mean maps on the inplanes in mrVista.   
+</p><p><strong class="selflink">rxAlign</strong> is a script that calls the <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> tool to align inplane anatomicals to a volume. Before doing this it is always worth verifying that your inplanes and your functional images have the same prescription.     This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 </p>
 <table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
 <ul>
