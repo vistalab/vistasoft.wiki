@@ -74,13 +74,16 @@ than from the header information, select:
 </p>
 ![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Full_Screen.png)
 
-<div class="thumb tright"><div class="thumbinner" style="width:352px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Full_Screen.png" class="image"><img alt="" src="/group/vista/wikiupload/thumb/6/68/RxAlign_Full_Screen.png/350px-RxAlign_Full_Screen.png" width="350" height="280" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Full_Screen.png" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Sample rxAlign Session</div></div></div>
 <p><br />
 The Control figure contains controls for setting a <a href="http://en.wikipedia.org/wiki/Affine_transform" class="external text" rel="nofollow">4x4 affine transformation</a> which can be applied to the volume anatomy (vAnatomy) to produce the inplane prescription. The Rx figure shows where on the vAnatomy the prescription lies. The Prescribed Slice figure shows an an interpolated slice from the vAnatomy, after the transformation has been applied. The Reference Slice figure shows the equivalent slice from the inplane anatomies.
 </p><p>The goal of the alignment is to make the interpolated slice as much like the reference slice as possible.
 </p><p>In addition, if a screen save image is available for the session, a fifth figure opens with the screen save image:
 </p>
- <div class="thumb tright"><div class="thumbinner" style="width:352px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Screen_Save.png" class="image"><img alt="" src="/group/vista/wikiupload/thumb/6/61/RxAlign_Screen_Save.png/350px-RxAlign_Screen_Save.png" width="350" height="280" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Screen_Save.png" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Rx Figure and Screen Save Figure</div></div></div>
+![](https://github.com/vistalab/vistasoft/wiki/images/750px-RxAlign_Screen_Save.png)
+
+![](https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.png)
+
+
 <p><br />
 3)      If you don’t have a screen save available, go ahead to step 4. Otherwise, use the screen save as a guide for an initial alignment:
 </p><p>a)      Use the orientation radio buttons in the Rx figure to match the orientation shown on the screen save.
