@@ -201,16 +201,16 @@ If you just want to save the alignment settings without saving it as the main al
 </li></ul>
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=13" title="Edit section: Fine manual alignment">edit</a>]</span> <span class="mw-headline" id="Fine_manual_alignment">Fine manual alignment</span></h3>
 
-![](https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.png)
+![](https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.jpg)
 
  <p>Result of automatic alignment. These images are misaligned but it is hard to tell<p>
 
-![](https://github.com/vistalab/vistasoft/wiki/images/NesatresAlignmentWithROI.png)
+![](https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentWithROI.jpg)
 
 
 <p>The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job<p>
 
-![](https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.png)
+![](https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.jpg)
 
 <p>After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.</div></div></div>
 <p>This is by far the trickiest and most subjective step. Some people don't appear to  do this step at all, as they can live with the alignment quality that results from automatic alignment. However, other research questions require the better alignment than typically results from automatic alignment alone. In my experience, good manual alignment can buy you an improvement in alignment of anywhere from 1-5mm over an automatic alignment alone, although the price is the time you put into trying to develop an "eye" for alignments, and the uncertainty of knowing that you are relying on a manual, subjective component to your alignment process. --<a href="/group/vista/cgi-bin/wiki/index.php?title=User:Davie&amp;action=edit&amp;redlink=1" class="new" title="User:Davie (page does not exist)">Davie</a> 18:35, 4 February 2009 (PST)
@@ -230,7 +230,10 @@ If you just want to save the alignment settings without saving it as the main al
 After hand-editing, the alignment is much better.
 </p><p><br />
 </p>
-<div class="thumb tright"><div class="thumbinner" style="width:402px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:Possiblesulcalmisalign.png" class="image"><img alt="" src="/group/vista/wikiupload/thumb/c/c5/Possiblesulcalmisalign.png/400px-Possiblesulcalmisalign.png" width="400" height="309" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:Possiblesulcalmisalign.png" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Misalignment could have caused a single blob of activation near the POS to fall on the sulcus and "break up" into three pieces on the mesh</div></div></div>
+
+![](https://github.com/vistalab/vistasoft/wiki/images/400px-Possiblesulcalmisalign.png)
+
+<p>Misalignment could have caused a single blob of activation near the POS to fall on the sulcus and "break up" into three pieces on the mesh</div></div></div>
 <ul><li><ul><li> Often the alignment is difficult to get to be equally good throughout all slices. A work-around is to go for the best alignment possible near the region you're interested in, and just keep notes on how bad the rest of the regions are. For example, if your project is interested in the fusiform gyrus, you should focus on aligning the central slices in that region instead of the most anterior or posterior end. <b>However</b>, what we've noticed is that if the alignment is really good, it's good over the entire range of the prescription.
 </li><li> In mrRx: <b>File -&gt; Load -&gt; mrVista ROI</b>: Lets you load a mrVista ROI which will be shown in the Rx/Ref comparison window. This should be an ROI of interest where you really need the alignment to be good. You can specifically go for the ROIs that show up as single blobs on the Inplane/Volume view, but that straddle a sulcus and break up into small pieces when shown on the mesh. A misalignment could cause a blob of activation that should be on a gyrus to shift over to a sulcus and artifically "break up" on the inflated cortical surface representation, as may be happening around the parietal-occipital fissure in the example image.
 </li><li> In order to see the ROI on the in the Rx/Ref comparison window, even if you toggle (usually they disappear on toggling), add the following code to <b>rxToggle.m</b> (written by JW)
