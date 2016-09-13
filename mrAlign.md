@@ -72,6 +72,8 @@ than from the header information, select:
 </p><p>1)      Type <strong class="selflink">rxAlign</strong> at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
 </p><p>2)      Four figures will open on screen: a CONTROL figure at top, a PRESCRIPTION (Rx) figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
 </p>
+![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Full_Screen.png)
+
 <div class="thumb tright"><div class="thumbinner" style="width:352px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Full_Screen.png" class="image"><img alt="" src="/group/vista/wikiupload/thumb/6/68/RxAlign_Full_Screen.png/350px-RxAlign_Full_Screen.png" width="350" height="280" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Full_Screen.png" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Sample rxAlign Session</div></div></div>
 <p><br />
 The Control figure contains controls for setting a <a href="http://en.wikipedia.org/wiki/Affine_transform" class="external text" rel="nofollow">4x4 affine transformation</a> which can be applied to the volume anatomy (vAnatomy) to produce the inplane prescription. The Rx figure shows where on the vAnatomy the prescription lies. The Prescribed Slice figure shows an an interpolated slice from the vAnatomy, after the transformation has been applied. The Reference Slice figure shows the equivalent slice from the inplane anatomies.
