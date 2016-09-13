@@ -79,9 +79,8 @@ The Control figure contains controls for setting a <a href="http://en.wikipedia.
 </p><p>The goal of the alignment is to make the interpolated slice as much like the reference slice as possible.
 </p><p>In addition, if a screen save image is available for the session, a fifth figure opens with the screen save image:
 </p>
-![](https://github.com/vistalab/vistasoft/wiki/images/750px-RxAlign_Screen_Save.png)
 
-![](https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.png)
+![](https://github.com/vistalab/vistasoft/wiki/images/750px-RxAlign_Screen_Save.png)
 
 
 <p><br />
@@ -98,13 +97,19 @@ The Control figure contains controls for setting a <a href="http://en.wikipedia.
 </p><p>5)      When the same features are visible in each slice, select the menu option ‘Window’ | ‘Open Rx/Ref Comparison Window’. A new figure will open up to the lower left:
 </p><p>This figure allows you to overlay the reference and prescribed slices. Three  visualizations are possible: showing the prescibed slice in red and the reference slice in blue-green, such that high overlap appears gray; showing a color-coded image of the prescribed minus the reference slice; and showing a checkerboard of alternating tiles of prescribed and reference images. These can be selected with the popup at the bottom of the figure. In addition a correlation measure, and root-mean-squared error, are shown between to the two slices. Making the slices similar entails finding a local maximum for the correlation, and a local minimum for the error.
 </p>
- <div class="thumb tright"><div class="thumbinner" style="width:352px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Comparison_Figure.png" class="image"><img alt="" src="/group/vista/wikiupload/thumb/b/bd/RxAlign_Comparison_Figure.png/350px-RxAlign_Comparison_Figure.png" width="350" height="280" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Comparison_Figure.png" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Opening the Comparison Figure</div></div></div>
+
+![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Comparison_Figure.png)
+
+
 <p>You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: <b>Comparison Prefs</b> | <b>Compare all slices (separate GUI)</b>. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
 </p><p>6)      To get a fine manual alignment, you can select corresponding points on the reference and prescribed slices:
 </p><p>a)      Select <b>Edit</b> | <b>Points</b> | <b>Add Points</b>&lt;Ctrl-P&gt;
 </p><p>b)      The Reference figure will turn yellow. Select a point on the reference slice for which you can find the corresponding point in the prescribed slice.
 </p>
-<div class="thumb tleft"><div class="thumbinner" style="width:352px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Select_Point.png" class="image"><img alt="" src="/group/vista/wikiupload/thumb/3/3c/RxAlign_Select_Point.png/350px-RxAlign_Select_Point.png" width="350" height="407" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:RxAlign_Select_Point.png" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Selecting a Point on the Reference Slice</div></div></div>
+
+![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png)
+
+
 <p>c)      Select the corresponding point on the prescribed slice.
 </p><p>d)      Repeat the process for as many points as you want to add. Press the right mouse button to stop adding points.
 </p><p>e)      Switch to another slice, and add more corresponding points (you can do a series of even slices followed by a series of odd slices). It’s a good idea to select points in early, middle, and late slices in the inplanes, to avoid have the alignment be close for one area, but get progressively worse away from that region.
@@ -195,15 +200,25 @@ If you just want to save the alignment settings without saving it as the main al
 </li></ul>
 </li></ul>
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=13" title="Edit section: Fine manual alignment">edit</a>]</span> <span class="mw-headline" id="Fine_manual_alignment">Fine manual alignment</span></h3>
-<div class="thumb tright"><div class="thumbinner" style="width:402px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:NesatresAlignmentNoROI.jpg" class="image"><img alt="" src="/group/vista/wikiupload/thumb/e/e1/NesatresAlignmentNoROI.jpg/400px-NesatresAlignmentNoROI.jpg" width="400" height="179" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:NesatresAlignmentNoROI.jpg" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Result of automatic alignment. These images are misaligned but it is hard to tell</div></div></div>
-<div class="thumb tright"><div class="thumbinner" style="width:402px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:NesatresAlignmentWithROI.jpg" class="image"><img alt="" src="/group/vista/wikiupload/thumb/9/9f/NesatresAlignmentWithROI.jpg/400px-NesatresAlignmentWithROI.jpg" width="400" height="174" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:NesatresAlignmentWithROI.jpg" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job</div></div></div>
-<div class="thumb tright"><div class="thumbinner" style="width:402px;"><a href="/group/vista/cgi-bin/wiki/index.php/File:Hand_adjusted.jpg" class="image"><img alt="" src="/group/vista/wikiupload/thumb/2/2a/Hand_adjusted.jpg/400px-Hand_adjusted.jpg" width="400" height="177" class="thumbimage" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/group/vista/cgi-bin/wiki/index.php/File:Hand_adjusted.jpg" class="internal" title="Enlarge"><img src="https://www.stanford.edu/dept/its/includes/mediawiki-1.16.5/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.</div></div></div>
+
+![](https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.png)
+
+ <p>Result of automatic alignment. These images are misaligned but it is hard to tell<p>
+
+![](https://github.com/vistalab/vistasoft/wiki/images/NesatresAlignmentWithROI.png)
+
+
+<p>The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job<p>
+
+![](https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.png)
+
+<p>After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.</div></div></div>
 <p>This is by far the trickiest and most subjective step. Some people don't appear to  do this step at all, as they can live with the alignment quality that results from automatic alignment. However, other research questions require the better alignment than typically results from automatic alignment alone. In my experience, good manual alignment can buy you an improvement in alignment of anywhere from 1-5mm over an automatic alignment alone, although the price is the time you put into trying to develop an "eye" for alignments, and the uncertainty of knowing that you are relying on a manual, subjective component to your alignment process. --<a href="/group/vista/cgi-bin/wiki/index.php?title=User:Davie&amp;action=edit&amp;redlink=1" class="new" title="User:Davie (page does not exist)">Davie</a> 18:35, 4 February 2009 (PST)
 </p>
 <ul><li> <a href="/group/vista/cgi-bin/wiki/index.php/RxAlign#rxAlign_Walkthrough" title="RxAlign">Point alignment</a> is an option.<b> Point alignment works best when you are pretty close to a good alignment. It should always be your last step.</b>
 <ul><li>It is important to pick clear and reproducible points whenever you are using this feature. <b>T-junctions</b> in the gray matter are usually the most point-like structure in the brain.
 </li><li>Choosing points is also easier and more accurate when you <b>zoom in</b> on a brain section.
-</li><li>It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.  [Also Alina will add extra user-notes on picking good points, and zooming, and point number placement and other choices] [Alina]
+</li><li>It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.  
 </li></ul>
 </li><li> You can make manual adjustments to improve alignment in the <b>Rx/Ref comparison window</b>
 <ul><li> <a href="http://white/newlm/index.php/RxAlign#Before_you_start_your_own_alignments" class="external text" rel="nofollow">See section above</a> on slider, overlay, toggling, and zooming tips.
