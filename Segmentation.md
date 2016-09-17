@@ -1,3 +1,7 @@
+A standard step is to segment our high resolution anatomical images into different types of tissue.  In particular, we are interested in the grey matter as we wish to restrict our data analysis to where the cortical neurons are, and the gray-white boundary which can be used to create the representation of the cortical surface we use for visualizations.  We use [Freesurfer's](http://surfer.nmr.mgh.harvard.edu/fswiki) automated segmentation procedure to create the labels (and other files).  This is usually pretty good, but additional hand editing can be done using ITKSnap (link).
+
+To start you need the path to your T1 anatomies and to have sourced your Freesurfer distribution.  Information about setting up Freesurfer can be found here:
+
 
 
 Instructions from segmenting anatomical images. First, use the Freesurfer reconstruction to register anatomies and label white and gray matter. If needed, edit resulting segmentation with ITK Snap. Finally, install the segmentation in mrVista to allow opening a gray view.
