@@ -1,16 +1,58 @@
 A standard step is to segment our high resolution anatomical images into different types of tissue.  In particular, we are interested in the grey matter as we wish to restrict our data analysis to where the cortical neurons are, and the gray-white boundary which can be used to create the representation of the cortical surface we use for visualizations.  We use [Freesurfer's](http://surfer.nmr.mgh.harvard.edu/fswiki) automated segmentation procedure to create the labels (and other files).  This is usually pretty good, but additional hand editing can be done using [ITKSnap](http://www.itksnap.org/pmwiki/pmwiki.php).
 
-To start you need the path to your T1 anatomies and to have sourced your Freesurfer distribution.  Information about setting up Freesurfer can be found here:
+Information about setting up Freesurfer can be found here:
+
+
+To start you need the path to your T1 anatomies and to have sourced your Freesurfer distribution.  
+
+(todo) Setting up your resource file or using the command line
 
 
 
-Instructions from segmenting anatomical images. First, use the Freesurfer reconstruction to register anatomies and label white and gray matter. If needed, edit resulting segmentation with ITK Snap. Finally, install the segmentation in mrVista to allow opening a gray view.
+%% script that will call freesurfer command and
+%% convert the ribbon file into a nifti class file
 
-    Freesurfer autosegmentation: register multiple anatomies to one another, strip the skull, segment white and gray matter, and label different regions. Depending on the brain resolution and number of anatomies, the autosegmentation takes anywhere from a few hours to a full day. You then need to convert the files to t1_class.nii.gz files.
-    (optional) Manually editing segmentation: in case of major errors, using ITK Snap to edit the automatic segmentation can be useful
-    Install segmentation: Connect the files to mrVista, which allows for opening the Gray view and building 3D meshes, where the bulk of visualizations occur. Installing the segmentation can be done via script or GUI.
+clear all; close all; clc
 
-Freesurfer is used to register multiple T1 anatomies (at NYU CBI, MPRAGEs) and then segmented.
+%% modify here
+
+% last name of the subject
+% assumes that is a directory in the shared anatomy directory of this name
+% assumes that we want the freesurfer ouputs to be in a directory of this name
+lastName = 'Maya';
+
+
+%% define things and run freesurfer
+% path T1 - make sure acpc'd aligned!
+pathT1 = fullfile('/biac4/wandell/data/anatomy', lastName, 't1.nii.gz');
+
+% directory name for freesurfer outputs
+% at the moment, not sure if it accepts full path name
+% TODO: look into this later, and just specify directory name
+dirNameFreesurfer = lastName;
+
+% recon-all -i <PATH_TO_YOUR_T1_NIFTI_FILE> -subjid <SUBJECT_ID> -all
+% <SUBJECT_ID> is the folder name
+
+% subject's anatomy directory
+dirAnat         = fileparts(pathT1);
+
+% what and where we want the class file to be saved (with extension)
+outputClassNii  = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
+
+% where freesurfer will automatically store segmentations
+dirFS           = '/biac4/wandell/data/reading_prf/anatomy/';
+dirFSsubject    = fullfile(dirFS, dirNameFreesurfer);
+
+% input ribbon file
+inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
+
+% run freesurfer
+eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
+
+% fs_ribbon2itk(<subjid>, <outfile>, [], <PATH_TO_YOUR_T1_NIFTI_FILE>)
+fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
+
 
     Set up environment
     Run auto-segmentation
@@ -30,8 +72,7 @@ Freesurfer is used to register multiple T1 anatomies (at NYU CBI, MPRAGEs) and t
 
 Set up environment
 
-Instructions for downloading and installing freesurfer can be found on the New Computer Setup page. If you environment is not set up correctly, Freesurfer will crash or you will lose your files somewhere. Freesurfer will also crash if you don't have the correct license file.
-Run auto-segmentation
+
 
 The autosegmentation is relatively straightforward as all the steps are bundled together in a single function. The only tricky part is making sure the paths are correct.
 (1) Check Freesurfer directory
@@ -40,14 +81,6 @@ Open a terminal window and check where the freesurfer files will wind up. All th
 mesaverde:~ winawerlab$ echo $SUBJECTS_DIR
 /Volumes/server/Freesurfer_subjects
 (2) Find T1 raw files
-
-There should be one or more T1 files in the subject's anatomy directory, named something like "sf_16_t1mprage.nii." You will want to get the absolute path to each T1 anatomy, which will look something like "/Volumes/server/Projects/Anatomy/wl_subjXXX/raw/YY+t1mprage/sf+YY+t1mprage.nii". Or for example:
-#First T1
-/Volumes/server/Projects/Anatomy/wl_subj007/raw/16+t1mprage/sf+16+t1mprage.nii
- 
-#Second T1
-/Volumes/server/Projects/Anatomy/wl_subj007/raw/18+t1mprage/sf+18+t1mprage.nii
-(3) Run it!
 
 In the terminal window, start the freesurfer autosegmentation.
 recon-all -i path_to_T1 -subjid wl_subjXX -all
@@ -127,47 +160,3 @@ Check segmentation in itkSnap
 
 The autosegmentation is frequently used as is. Sometimes, however, it makes mistakes particularly around the occipital pole. You may wish to manually edit the segmentation; this process is time consuming and painful. Instructions and guidelines can be found here.
 
-
-%% script that will call freesurfer command and
-%% convert the ribbon file into a nifti class file
-
-clear all; close all; clc
-
-%% modify here
-
-% last name of the subject
-% assumes that is a directory in the shared anatomy directory of this name
-% assumes that we want the freesurfer ouputs to be in a directory of this name
-lastName = 'Maya';
-
-
-%% define things and run freesurfer
-% path T1 - make sure acpc'd aligned!
-pathT1 = fullfile('/biac4/wandell/data/anatomy', lastName, 't1.nii.gz');
-
-% directory name for freesurfer outputs
-% at the moment, not sure if it accepts full path name
-% TODO: look into this later, and just specify directory name
-dirNameFreesurfer = lastName;
-
-% recon-all -i <PATH_TO_YOUR_T1_NIFTI_FILE> -subjid <SUBJECT_ID> -all
-% <SUBJECT_ID> is the folder name
-
-% subject's anatomy directory
-dirAnat         = fileparts(pathT1);
-
-% what and where we want the class file to be saved (with extension)
-outputClassNii  = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
-
-% where freesurfer will automatically store segmentations
-dirFS           = '/biac4/wandell/data/reading_prf/anatomy/';
-dirFSsubject    = fullfile(dirFS, dirNameFreesurfer);
-
-% input ribbon file
-inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
-
-% run freesurfer
-eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
-
-% fs_ribbon2itk(<subjid>, <outfile>, [], <PATH_TO_YOUR_T1_NIFTI_FILE>)
-fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
