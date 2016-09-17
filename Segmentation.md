@@ -9,49 +9,152 @@ To start you need the path to your T1 anatomies and to have sourced your Freesur
 
 
 
-%% script that will call freesurfer command and
-%% convert the ribbon file into a nifti class file
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>s_fsseg2mrVista</title><meta name="generator" content="MATLAB 8.0"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2016-09-17"><meta name="DC.source" content="s_fsseg2mrVista.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, tt, code { font-size:12px; }
+pre { margin:0px 0px 20px; }
+pre.error { color:red; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h2>Contents</h2><div><ul><li><a href="#1">script that will call freesurfer command and %% convert the ribbon file into a nifti class file</a></li><li><a href="#2">modify here</a></li><li><a href="#3">define things and run freesurfer % path T1 - make sure acpc'd aligned!</a></li></ul></div><h2>script that will call freesurfer command and %% convert the ribbon file into a nifti class file<a name="1"></a></h2><pre class="codeinput">clear <span class="string">all</span>; close <span class="string">all</span>; clc
+</pre><h2>modify here<a name="2"></a></h2><pre class="codeinput"><span class="comment">% last name of the subject % assumes that is a directory in the shared anatomy directory of this name</span>
+<span class="comment">% assumes that we want the freesurfer ouputs to be in a directory of this name</span>
+
+lastName = <span class="string">'Maya'</span>;
+</pre><h2>define things and run freesurfer % path T1 - make sure acpc'd aligned!<a name="3"></a></h2><pre class="codeinput">pathT1 = fullfile(<span class="string">'/biac4/wandell/data/anatomy'</span>, lastName, <span class="string">'t1.nii.gz'</span>);
+
+<span class="comment">% directory name for freesurfer outputs % at the moment, not sure if it accepts full path name % TODO: look into this later, and just specify directory name dirNameFreesurfer = lastName;</span>
+
+<span class="comment">% recon-all -i -subjid -all % is the folder name</span>
+
+<span class="comment">% subject's anatomy directory</span>
+
+dirAnat = fileparts(pathT1);
+
+<span class="comment">% what and where we want the class file to be saved (with extension)</span>
+
+outputClassNii = fullfile(dirAnat, <span class="string">'t1_class_pretouchup.nii.gz'</span>);
+
+<span class="comment">% where freesurfer will automatically store segmentations</span>
+
+dirFS = <span class="string">'/biac4/wandell/data/reading_prf/anatomy/'</span>; dirFSsubject = fullfile(dirFS, dirNameFreesurfer);
+
+<span class="comment">% input ribbon file</span>
+
+inputRibbonFile = fullfile(dirFSsubject, <span class="string">'mri'</span>,<span class="string">'ribbon.mgz'</span>);
+
+<span class="comment">% run freesurfer</span>
+
+eval([<span class="string">'! recon-all -i '</span> pathT1 <span class="string">' -subjid '</span> dirNameFreesurfer <span class="string">' -all'</span>])
+
+<span class="comment">% fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])</span>
+</pre><pre class="codeoutput">Undefined function or variable 'dirNameFreesurfer'.
+
+Error in s_fsseg2mrVista (line 30)
+dirFS = '/biac4/wandell/data/reading_prf/anatomy/'; dirFSsubject = fullfile(dirFS, dirNameFreesurfer);
+</pre><p class="footer"><br><a href="http://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2012b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% script that will call freesurfer command and %% convert the ribbon file into a nifti class file
 
 clear all; close all; clc
 
 %% modify here
 
-% last name of the subject
-% assumes that is a directory in the shared anatomy directory of this name
-% assumes that we want the freesurfer ouputs to be in a directory of this name
+% last name of the subject % assumes that is a directory in the shared anatomy directory of this name 
+% assumes that we want the freesurfer ouputs to be in a directory of this name 
+
 lastName = 'Maya';
 
+%% define things and run freesurfer % path T1 - make sure acpc'd aligned! 
 
-%% define things and run freesurfer
-% path T1 - make sure acpc'd aligned!
 pathT1 = fullfile('/biac4/wandell/data/anatomy', lastName, 't1.nii.gz');
 
-% directory name for freesurfer outputs
-% at the moment, not sure if it accepts full path name
-% TODO: look into this later, and just specify directory name
-dirNameFreesurfer = lastName;
+% directory name for freesurfer outputs % at the moment, not sure if it accepts full path name % TODO: look into this later, and just specify directory name dirNameFreesurfer = lastName;
 
-% recon-all -i <PATH_TO_YOUR_T1_NIFTI_FILE> -subjid <SUBJECT_ID> -all
-% <SUBJECT_ID> is the folder name
+% recon-all -i -subjid -all % is the folder name
 
-% subject's anatomy directory
-dirAnat         = fileparts(pathT1);
+% subject's anatomy directory 
 
-% what and where we want the class file to be saved (with extension)
-outputClassNii  = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
+dirAnat = fileparts(pathT1);
 
-% where freesurfer will automatically store segmentations
-dirFS           = '/biac4/wandell/data/reading_prf/anatomy/';
-dirFSsubject    = fullfile(dirFS, dirNameFreesurfer);
+% what and where we want the class file to be saved (with extension) 
 
-% input ribbon file
+outputClassNii = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
+
+% where freesurfer will automatically store segmentations 
+
+dirFS = '/biac4/wandell/data/reading_prf/anatomy/'; dirFSsubject = fullfile(dirFS, dirNameFreesurfer);
+
+% input ribbon file 
+
 inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
 
-% run freesurfer
+% run freesurfer 
+
 eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
 
-% fs_ribbon2itk(<subjid>, <outfile>, [], <PATH_TO_YOUR_T1_NIFTI_FILE>)
-fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
+% fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
+##### SOURCE END #####
+--></body></html>
 
 
     Set up environment
