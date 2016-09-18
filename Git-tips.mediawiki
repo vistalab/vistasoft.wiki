@@ -6,7 +6,7 @@
     git push -u origin <branchName>
 * If the edits are useful, issue a pull request at github.  This is an email message asking others to check your edits and agree to merge them into the master branch
 
-In addition to vistasoft, the [http://github.com/vistalab vistlab github account] includesother public repositories. Projects under development are also there, but they are not yet public.  These include projects on diffusion, fMRI modeling, and computational modeling.
+In addition to vistasoft, the [http://github.com/vistalab vistlab github account] includes other public repositories. Projects under development are also there, but they are not yet public.  These include projects on diffusion, fMRI modeling, and computational modeling.
 
 To learn more about git usage
 
