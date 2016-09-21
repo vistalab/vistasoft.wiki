@@ -5,7 +5,7 @@ Information about setting up Freesurfer can be found here:
 
 To start you need the path to your T1 anatomies and to have installed and sourced your Freesurfer distribution.  
 
-We do this by having the relevant variables loaded up when we login as a user by adding some lines to our resource file.  So for example the .bashrc file in a user's home directory might contain the following lines which define the directory where Freesurfer segmentations end up as well as the location of our Freesurfer code, and then executes a command to setup Freesurfer in your shell.  In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg source .bashrc).  
+An easy way to have Freesurfer ready to go is to add some lines to your resource file.  So for example the .bashrc file in a user's home directory might contain the following lines which define the directory where Freesurfer segmentations end up as well as the location of our Freesurfer code, and then executes a command to setup Freesurfer in your shell.  In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg source .bashrc).  
 
 
 # For FreeSurfer
