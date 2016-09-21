@@ -3,9 +3,15 @@ A standard step is to segment our high resolution anatomical images into differe
 Information about setting up Freesurfer can be found here:
 
 
-To start you need the path to your T1 anatomies and to have sourced your Freesurfer distribution.  
+To start you need the path to your T1 anatomies and to have installed and sourced your Freesurfer distribution.  
 
-(todo) Setting up your resource file or using the command line
+We do this by having the relevant variables loaded up when we login as a user by adding some lines to our resource file.  So for example the .bashrc file in a user's home directory might contain the following lines which define the directory where Freesurfer segmentations end up as well as the location of our Freesurfer code, and then executes a command to setup Freesurfer in your shell.  In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg source .bashrc).  
+
+
+# For FreeSurfer
+export SUBJECTS_DIR=/biac2/kgs/3Danat/FreesurferSegmentations > /dev/null
+export FREESURFER_HOME=/white/local/freesurfer/v5.1.0 > /dev/null
+source $FREESURFER_HOME/SetUpFreeSurfer.sh > /dev/null
 
 
 
