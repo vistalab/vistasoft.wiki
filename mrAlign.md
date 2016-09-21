@@ -31,42 +31,7 @@
 </li>
 </ul>
 </td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=1" title="Edit section: Getting started">edit</a>]</span> <span class="mw-headline" id="Getting_started"> Getting started </span></h3>
-<p> 
-<p>To start rxAlign, type
-</p>
-<pre>rxAlign
-</pre>
-<p>at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
-</p>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=2" title="Edit section: Background about mrRx">edit</a>]</span> <span class="mw-headline" id="Background_about_mrRx"> Background about mrRx </span></h3>
-<p><a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> (for “mister prescribe”) is a Matlab tool for applying a slice prescription onto an anatomical volume. This slice prescription can be described mathematically as a <a href="http://en.wikipedia.org/wiki/Affine_transformation" class="external text" rel="nofollow">4x4 affine transformation matrix</a>. This matrix maps between coordinates in the original volume matrix, and a new coordinate space, which we call the "prescription".
-</p><p>In general, this tool doesn't require a second volume to make a prescription: you could test a prescription before going to the scanner, for instance (details for things like this are on the main <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> page). However, when you call <b>rxAlign</b>, you are specifically trying to make a prescription that matches the <a href="/group/vista/cgi-bin/wiki/index.php/Inplane" title="Inplane">Inplane</a> anatomies for your <a href="/group/vista/cgi-bin/wiki/index.php/MrVista" title="MrVista">mrVista</a> session.
-</p><p>rxAlign allows you to perform both automatic and manual alignment steps. You can save this 4x4 matrix in a number of formats, including the one used in the mrSESSION.alignment field. It allows you to alter translation and rotation settings (and, when necessary, flipping the volume along one axis or another); shows the ‘interpolated’ inplane slices that result for these settings; and lets you compare those images to a reference image. In this case, the reference images are the inplane images collected during the scanning session. The goal is to make the interpolated inplanes as much like the collected inplanes as possible.
-</p>
-<h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=3" title="Edit section: The math part">edit</a>]</span> <span class="mw-headline" id="The_math_part"> The math part </span></h4>
-<p>Here's a rough guide to how the mapping works: suppose you have a set of coordinates in your inplane anatomy, which you keep in a matrix you call <b>InplaneCoords</b>. <b>InplaneCoords</b> is a matrix with 3 rows and several (<i>N</i>) columns: each column is the (row, column, slice) position of a voxel, respectively, in the inplane anatomy data matrix. What you want to know is, what is the set of coordinates in my reference volume anatomy which match these inplane coordinates? We can name this desired matrix <b>VolumeCoords</b>. The mapping we want would be:
-</p>
-<pre><b>VolumeCoords</b> = <b>Xform</b> * [<b>InplaneCoords</b>; <b>ones vector</b>]
-</pre>
-<p>In this case, <b>Xform</b> is the 4x4 affine matrix that you edit in mrRx, and the <b>ones vector</b> is just a vector of ones, one for each column in <b>VolumeCoords</b>. (We need this vector, to allow <b>Xform</b> to contain a set of translation terms, which don't depend on the particular coordinates in <b>VolumeCoords</b>.) <b>InplaneCoords</b> will be a 4 x <i>N</i> matrix, with each row representing the inplane coordinates for the cooresponding column in <b>VolumeCoords</b>.
-</p><p>(One note about this: The mrSESSION.alignment matrix applies transformations in which the rotations are relative to the point (1,1,1), which is the upper left-hand corner of the first inplane slice. mrRx always rotates about the center of a volume; but again, this is accounted for when the alignment is saved.)
-</p>
-<h2><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=4" title="Edit section: Calling mrAlignMI alignment from mrRx">edit</a>]</span> <span class="mw-headline" id="Calling_mrAlignMI_alignment_from_mrRx"> Calling mrAlignMI alignment from mrRx </span></h2>
-<p>You can run the same alignment steps as in mrAlignMI, by first starting <strong class="selflink">rxAlign</strong> (step 1 below) and selecting
-the menu:
-</p>
-<pre>Alignment &gt;&gt; Coarse &gt;&gt; Mutual Information (mrAlignMI)
-</pre>
-<p>The code that performs this is <b>rxFineMutualInf</b>.  This alignment tool gets an initial coarse alignment
-from the anatomy headers (if available; they're traditionally in Raw/Anatomy/Inplane), and optimizes using the
-spm mutual information code. If you want to use this code, but start from your current settings in mrRx rather
-than from the header information, select:
-</p>
-<pre> Alignment &gt;&gt; Fine &gt;&gt; Mutual Information (mrAlignMI)
-</pre>
-<p>These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex). Also note that by default, the code compensates for intensity gradients. This and other parameters can be adjusted by invoking the command (<b>rxFineMutualInf</b>) from the command line.
-</p>
+
 <h2><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=5" title="Edit section: rxAlign Walkthrough">edit</a>]</span> <span class="mw-headline" id="rxAlign_Walkthrough"> rxAlign Walkthrough </span></h2>
 <p>To start rxAlign:
 </p><p>1)      Type <strong class="selflink">rxAlign</strong> at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
@@ -280,3 +245,41 @@ end
 <li> <b>Retransform Maps</b>: You will need to retransform all the maps in the dataTYPE from the Inplane to the Volume again since they were a casualty of reinstalling the alignment/segmentation.
 <ul><li>From the Volume window and while you are on the GLMs dataTYPE, Xform-&gt; 'Inplane-&gt;Volume'-&gt; All Maps in Data Type-&gt; Trilinear Interpolation</ol>
 </li></ul>
+
+
+<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=1" title="Edit section: Getting started">edit</a>]</span> <span class="mw-headline" id="Getting_started"> Getting started </span></h3>
+<p> 
+<p>To start rxAlign, type
+</p>
+<pre>rxAlign
+</pre>
+<p>at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
+</p>
+<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=2" title="Edit section: Background about mrRx">edit</a>]</span> <span class="mw-headline" id="Background_about_mrRx"> Background about mrRx </span></h3>
+<p><a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> (for “mister prescribe”) is a Matlab tool for applying a slice prescription onto an anatomical volume. This slice prescription can be described mathematically as a <a href="http://en.wikipedia.org/wiki/Affine_transformation" class="external text" rel="nofollow">4x4 affine transformation matrix</a>. This matrix maps between coordinates in the original volume matrix, and a new coordinate space, which we call the "prescription".
+</p><p>In general, this tool doesn't require a second volume to make a prescription: you could test a prescription before going to the scanner, for instance (details for things like this are on the main <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> page). However, when you call <b>rxAlign</b>, you are specifically trying to make a prescription that matches the <a href="/group/vista/cgi-bin/wiki/index.php/Inplane" title="Inplane">Inplane</a> anatomies for your <a href="/group/vista/cgi-bin/wiki/index.php/MrVista" title="MrVista">mrVista</a> session.
+</p><p>rxAlign allows you to perform both automatic and manual alignment steps. You can save this 4x4 matrix in a number of formats, including the one used in the mrSESSION.alignment field. It allows you to alter translation and rotation settings (and, when necessary, flipping the volume along one axis or another); shows the ‘interpolated’ inplane slices that result for these settings; and lets you compare those images to a reference image. In this case, the reference images are the inplane images collected during the scanning session. The goal is to make the interpolated inplanes as much like the collected inplanes as possible.
+</p>
+<h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=3" title="Edit section: The math part">edit</a>]</span> <span class="mw-headline" id="The_math_part"> The math part </span></h4>
+<p>Here's a rough guide to how the mapping works: suppose you have a set of coordinates in your inplane anatomy, which you keep in a matrix you call <b>InplaneCoords</b>. <b>InplaneCoords</b> is a matrix with 3 rows and several (<i>N</i>) columns: each column is the (row, column, slice) position of a voxel, respectively, in the inplane anatomy data matrix. What you want to know is, what is the set of coordinates in my reference volume anatomy which match these inplane coordinates? We can name this desired matrix <b>VolumeCoords</b>. The mapping we want would be:
+</p>
+<pre><b>VolumeCoords</b> = <b>Xform</b> * [<b>InplaneCoords</b>; <b>ones vector</b>]
+</pre>
+<p>In this case, <b>Xform</b> is the 4x4 affine matrix that you edit in mrRx, and the <b>ones vector</b> is just a vector of ones, one for each column in <b>VolumeCoords</b>. (We need this vector, to allow <b>Xform</b> to contain a set of translation terms, which don't depend on the particular coordinates in <b>VolumeCoords</b>.) <b>InplaneCoords</b> will be a 4 x <i>N</i> matrix, with each row representing the inplane coordinates for the cooresponding column in <b>VolumeCoords</b>.
+</p><p>(One note about this: The mrSESSION.alignment matrix applies transformations in which the rotations are relative to the point (1,1,1), which is the upper left-hand corner of the first inplane slice. mrRx always rotates about the center of a volume; but again, this is accounted for when the alignment is saved.)
+</p>
+<h2><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=4" title="Edit section: Calling mrAlignMI alignment from mrRx">edit</a>]</span> <span class="mw-headline" id="Calling_mrAlignMI_alignment_from_mrRx"> Calling mrAlignMI alignment from mrRx </span></h2>
+<p>You can run the same alignment steps as in mrAlignMI, by first starting <strong class="selflink">rxAlign</strong> (step 1 below) and selecting
+the menu:
+</p>
+<pre>Alignment &gt;&gt; Coarse &gt;&gt; Mutual Information (mrAlignMI)
+</pre>
+<p>The code that performs this is <b>rxFineMutualInf</b>.  This alignment tool gets an initial coarse alignment
+from the anatomy headers (if available; they're traditionally in Raw/Anatomy/Inplane), and optimizes using the
+spm mutual information code. If you want to use this code, but start from your current settings in mrRx rather
+than from the header information, select:
+</p>
+<pre> Alignment &gt;&gt; Fine &gt;&gt; Mutual Information (mrAlignMI)
+</pre>
+<p>These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex). Also note that by default, the code compensates for intensity gradients. This and other parameters can be adjusted by invoking the command (<b>rxFineMutualInf</b>) from the command line.
+</p>
