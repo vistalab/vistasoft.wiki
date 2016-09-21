@@ -3,8 +3,8 @@
 <table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
 <ul>
 
-<li class="toclevel-1 tocsection-4"><a href="#Calling_mrAlignMI_alignment_from_mrRx"><span class="tocnumber">3</span> <span class="toctext">Calling mrAlignMI alignment from mrRx</span></a></li>
-<li class="toclevel-1 tocsection-5"><a href="#rxAlign_Walkthrough"><span class="tocnumber">4</span> <span class="toctext">rxAlign Walkthrough</span></a></li>
+
+<li class="toclevel-1 tocsection-1"><a href="#rxAlign_Walkthrough"><span class="tocnumber">4</span> <span class="toctext">rxAlign Walkthrough</span></a></li>
 <li class="toclevel-1 tocsection-6"><a href="#User_tips_on_achieving_a_good_Inplane-.3EVolume_alignment"><span class="tocnumber">5</span> <span class="toctext">User tips on achieving a good Inplane-&gt;Volume alignment</span></a>
 <ul>
 <li class="toclevel-2 tocsection-7"><a href="#Before_you_start_your_own_alignments"><span class="tocnumber">5.1</span> <span class="toctext">Before you start your own alignments</span></a>
@@ -29,6 +29,7 @@
 </ul>
 </li>
 </ul>
+<li class="toclevel-1 tocsection-4"><a href="#Calling_mrAlignMI_alignment_from_mrRx"><span class="tocnumber">3</span> <span class="toctext">Calling mrAlignMI alignment from mrRx</span></a></li>
 </li>
 </ul>
 </td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
