@@ -2,12 +2,7 @@
 </p>
 <table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
 <ul>
-<li class="toclevel-1 tocsection-1"><a href="#Getting_started"><span class="tocnumber">1</span> <span class="toctext">Getting started</span></a></li>
-<li class="toclevel-1 tocsection-2"><a href="#Background_about_mrRx"><span class="tocnumber">2</span> <span class="toctext">Background about mrRx</span></a>
-<ul>
-<li class="toclevel-2 tocsection-3"><a href="#The_math_part"><span class="tocnumber">2.1</span> <span class="toctext">The math part</span></a></li>
-</ul>
-</li>
+
 <li class="toclevel-1 tocsection-4"><a href="#Calling_mrAlignMI_alignment_from_mrRx"><span class="tocnumber">3</span> <span class="toctext">Calling mrAlignMI alignment from mrRx</span></a></li>
 <li class="toclevel-1 tocsection-5"><a href="#rxAlign_Walkthrough"><span class="tocnumber">4</span> <span class="toctext">rxAlign Walkthrough</span></a></li>
 <li class="toclevel-1 tocsection-6"><a href="#User_tips_on_achieving_a_good_Inplane-.3EVolume_alignment"><span class="tocnumber">5</span> <span class="toctext">User tips on achieving a good Inplane-&gt;Volume alignment</span></a>
@@ -27,6 +22,12 @@
 <li class="toclevel-2 tocsection-16"><a href="#Assessing_motion_correction_alignment_quality"><span class="tocnumber">5.7</span> <span class="toctext">Assessing motion correction alignment quality</span></a></li>
 <li class="toclevel-2 tocsection-17"><a href="#Functional-.3EInplane_alignment"><span class="tocnumber">5.8</span> <span class="toctext">Functional-&gt;Inplane alignment</span></a></li>
 <li class="toclevel-2 tocsection-18"><a href="#Reinstalling_Alignment"><span class="tocnumber">5.9</span> <span class="toctext">Reinstalling Alignment</span></a></li>
+<li class="toclevel-1 tocsection-1"><a href="#Getting_started"><span class="tocnumber">1</span> <span class="toctext">Getting started</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Background_about_mrRx"><span class="tocnumber">2</span> <span class="toctext">Background about mrRx</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#The_math_part"><span class="tocnumber">2.1</span> <span class="toctext">The math part</span></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
