@@ -32,7 +32,7 @@
 </ul>
 </td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=1" title="Edit section: Getting started">edit</a>]</span> <span class="mw-headline" id="Getting_started"> Getting started </span></h3>
-<p> This pag
+<p> 
 <p>To start rxAlign, type
 </p>
 <pre>rxAlign
