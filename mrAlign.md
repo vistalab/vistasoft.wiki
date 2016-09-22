@@ -1,8 +1,3 @@
-[LINK ME](# rxAlign_Walkthrough)
-
-
-
-
 </p><p><strong class="selflink">rxAlign</strong> is a script that calls the <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> tool to align inplane anatomicals to a volume. Before doing this it is always worth verifying that your inplanes and your functional images have the same prescription.     This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 </p>
 <table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
@@ -291,3 +286,6 @@ than from the header information, select:
 </pre>
 <p>These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex). Also note that by default, the code compensates for intensity gradients. This and other parameters can be adjusted by invoking the command (<b>rxFineMutualInf</b>) from the command line.
 </p>
+
+
+[LINK ME](# rxAlign_Walkthrough)
