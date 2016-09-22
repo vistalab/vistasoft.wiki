@@ -34,8 +34,8 @@
 </ul>
 </td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
 
-<h2><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=5" title="Edit section: rxAlign Walkthrough">edit</a>]</span> <span class="mw-headline" id="rxAlign_Walkthrough"> rxAlign Walkthrough </span></h2>
-<p> This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
+##rxAlign Walkthrough <a name="rxAlign Walkthrough"></a> 
+This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
 <p>To start rxAlign:
 </p><p>1)      Type <strong class="selflink">rxAlign</strong> at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
 </p><p>2)      Four figures will open on screen: a CONTROL figure at top, a PRESCRIPTION (Rx) figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
