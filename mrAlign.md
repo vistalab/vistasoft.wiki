@@ -32,7 +32,7 @@
 </ul>
 </td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
 
-<a name="rxAlign_Walkthrough"></a>  FOOBAR
+<a name="rxAlign"></a>  FOOBAR
 
 ##rxAlign Walkthrough 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
