@@ -1,10 +1,12 @@
+![](# rxAlign_Walkthrough)
+
+
+
+
 </p><p><strong class="selflink">rxAlign</strong> is a script that calls the <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> tool to align inplane anatomicals to a volume. Before doing this it is always worth verifying that your inplanes and your functional images have the same prescription.     This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 </p>
 <table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
 <ul>
-
-![](# rxAlign_Walkthrough)
-
 <span class="tocnumber">4</span> <span class="toctext">rxAlign Walkthrough</span></a></li>
 <li class="toclevel-1 tocsection-6"><a href="#User_tips_on_achieving_a_good_Inplane-.3EVolume_alignment"><span class="tocnumber">5</span> <span class="toctext">User tips on achieving a good Inplane-&gt;Volume alignment</span></a>
 <ul>
