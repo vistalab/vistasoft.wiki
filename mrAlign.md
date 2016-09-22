@@ -3,7 +3,7 @@
 <table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
 <ul>
 
-[Link to rxAlign Walthrough](#rxAlign_Walkthrough)
+[Link to rxAlign Walthrough](# rxAlign_Walkthrough)
 
 <span class="tocnumber">4</span> <span class="toctext">rxAlign Walkthrough</span></a></li>
 <li class="toclevel-1 tocsection-6"><a href="#User_tips_on_achieving_a_good_Inplane-.3EVolume_alignment"><span class="tocnumber">5</span> <span class="toctext">User tips on achieving a good Inplane-&gt;Volume alignment</span></a>
@@ -35,7 +35,9 @@
 </ul>
 </td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
 
-##rxAlign Walkthrough <a name="rxAlign Walkthrough"></a> 
+<a name="rxAlign_Walkthrough"></a>  FOOBAR
+
+##rxAlign Walkthrough 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
 <p>To start rxAlign:
 </p><p>1)      Type <strong class="selflink">rxAlign</strong> at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
