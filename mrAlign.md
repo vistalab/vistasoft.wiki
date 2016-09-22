@@ -288,4 +288,4 @@ than from the header information, select:
 </p>
 
 
-[LINK ME](# rxAlign_Walkthrough)
+[LINK ME](#rxAlign)
