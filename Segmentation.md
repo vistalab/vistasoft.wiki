@@ -10,10 +10,12 @@ An easy way to have Freesurfer ready to go is to add some lines to your resource
     export FREESURFER_HOME=/white/local/freesurfer/v5.1.0 > /dev/null
     source $FREESURFER_HOME/SetUpFreeSurfer.sh > /dev/null
 
-`rdt = RdtClient('isetbio');`
+`
+ 
+   rdt = RdtClient('isetbio');
+   rdt.crp('/resources/data/istim');
 
-rdt.crp('/resources/data/istim');
-
+`
 % Print out the files in this directory
 rdt.listArtifacts('type', 'mat','print',true);
 
