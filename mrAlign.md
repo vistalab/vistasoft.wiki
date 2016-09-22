@@ -1,4 +1,4 @@
-![LINK ME](# rxAlign_Walkthrough)
+[LINK ME](# rxAlign_Walkthrough)
 
 
 
