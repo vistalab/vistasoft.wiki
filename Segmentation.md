@@ -10,6 +10,15 @@ An easy way to have Freesurfer ready to go is to add some lines to your resource
     export FREESURFER_HOME=/white/local/freesurfer/v5.1.0 > /dev/null
     source $FREESURFER_HOME/SetUpFreeSurfer.sh > /dev/null
 
+`
+rdt = RdtClient('isetbio');
+rdt.crp('/resources/data/istim');
+
+% Print out the files in this directory
+rdt.listArtifacts('type', 'mat','print',true);
+`
+
+
 Script that will call freesurfer command and convert the ribbon file into a nifti class file</a></li><li><a href="#2">modify here define things and run freesurfer % path T1 - make sure acpc'd aligned!</a></li></ul></div><h2>script that will call freesurfer command and %% convert the ribbon file into a nifti class file<a name="1"></a></h2><pre class="codeinput">clear <span class="string">all</span>; close <span class="string">all</span>; clc
 </pre><h2>modify here<a name="2"></a></h2><pre class="codeinput"><span class="comment">% last name of the subject % assumes that is a directory in the shared anatomy directory of this name</span>
 <span class="comment">% assumes that we want the freesurfer ouputs to be in a directory of this name</span>
