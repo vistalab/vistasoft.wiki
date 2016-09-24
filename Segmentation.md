@@ -11,44 +11,6 @@ An easy way to have Freesurfer ready to go is to add some lines to your resource
     source $FREESURFER_HOME/SetUpFreeSurfer.sh > /dev/null
 
 
-Script that will call freesurfer command and convert the ribbon file into a nifti class file</a></li><li><a href="#2">modify here define things and run freesurfer % path T1 - make sure acpc'd aligned!</a></li></ul></div><h2>script that will call freesurfer command and %% convert the ribbon file into a nifti class file<a name="1"></a></h2><pre class="codeinput">clear <span class="string">all</span>; close <span class="string">all</span>; clc
-</pre><h2>modify here<a name="2"></a></h2><pre class="codeinput"><span class="comment">% last name of the subject % assumes that is a directory in the shared anatomy directory of this name</span>
-<span class="comment">% assumes that we want the freesurfer ouputs to be in a directory of this name</span>
-
-lastName = <span class="string">'Maya'</span>;
-</pre><h2>define things and run freesurfer % path T1 - make sure acpc'd aligned!<a name="3"></a></h2><pre class="codeinput">pathT1 = fullfile(<span class="string">'/biac4/wandell/data/anatomy'</span>, lastName, <span class="string">'t1.nii.gz'</span>);
-
-<span class="comment">% directory name for freesurfer outputs % at the moment, not sure if it accepts full path name % TODO: look into this later, and just specify directory name dirNameFreesurfer = lastName;</span>
-
-<span class="comment">% recon-all -i -subjid -all % is the folder name</span>
-
-<span class="comment">% subject's anatomy directory</span>
-
-dirAnat = fileparts(pathT1);
-
-<span class="comment">% what and where we want the class file to be saved (with extension)</span>
-
-outputClassNii = fullfile(dirAnat, <span class="string">'t1_class_pretouchup.nii.gz'</span>);
-
-<span class="comment">% where freesurfer will automatically store segmentations</span>
-
-dirFS = <span class="string">'/biac4/wandell/data/reading_prf/anatomy/'</span>; dirFSsubject = fullfile(dirFS, dirNameFreesurfer);
-
-<span class="comment">% input ribbon file</span>
-
-inputRibbonFile = fullfile(dirFSsubject, <span class="string">'mri'</span>,<span class="string">'ribbon.mgz'</span>);
-
-<span class="comment">% run freesurfer</span>
-
-eval([<span class="string">'! recon-all -i '</span> pathT1 <span class="string">' -subjid '</span> dirNameFreesurfer <span class="string">' -all'</span>])
-
-<span class="comment">% fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])</span>
-</pre><pre class="codeoutput">Undefined function or variable 'dirNameFreesurfer'.
-
-Error in s_fsseg2mrVista (line 30)
-dirFS = '/biac4/wandell/data/reading_prf/anatomy/'; dirFSsubject = fullfile(dirFS, dirNameFreesurfer);
-</pre><p class="footer"><br><a href="http://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2012b</a><br></p></div><!--
-##### SOURCE BEGIN #####
 %% script that will call freesurfer command and %% convert the ribbon file into a nifti class file
 
 clear all; close all; clc
@@ -89,8 +51,11 @@ inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
 eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
 
 % fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
-##### SOURCE END #####
---></body></html>
+
+
+
+
+
 
 
     Set up environment
