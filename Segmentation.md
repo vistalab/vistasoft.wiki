@@ -1,8 +1,8 @@
 A standard step is to segment our high resolution anatomical images into different types of tissue.  In particular, we are interested in the grey matter as we wish to restrict our data analysis to where the cortical neurons are, and the gray-white boundary which can be used to create the representation of the cortical surface we use for visualizations.  We use [Freesurfer's](http://surfer.nmr.mgh.harvard.edu/fswiki) automated segmentation procedure to create the labels (and other files).  This is usually pretty good, but additional hand editing can be done using [ITKSnap](http://www.itksnap.org/pmwiki/pmwiki.php).
 
-Information about setting up Freesurfer can be found here:
+# Setting up Freesurfer
 
-To start you need the path to your T1 anatomies and to have installed and sourced your Freesurfer distribution.  
+Information about setting up Freesurfer can be found here:
 
 An easy way to have Freesurfer ready to go is to add some lines to your resource file.  So for example the .bashrc file in a user's home directory might contain the following lines which define the directory where Freesurfer segmentations end up as well as the location of our Freesurfer code, and then executes a command to setup Freesurfer in your shell.  In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg source .bashrc).  
 
