@@ -4,11 +4,14 @@ A standard step is to segment our high resolution anatomical images into differe
 
 Information about setting up Freesurfer can be found here:
 
-An easy way to have Freesurfer ready to go is to add some lines to your resource file.  So for example the .bashrc file in a user's home directory might contain the following lines which define the directory where Freesurfer segmentations end up as well as the location of our Freesurfer code, and then executes a command to setup Freesurfer in your shell.  In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg source .bashrc).  
+An easy way to have Freesurfer ready to go is to add some lines to your resource file.  So for example the .bashrc file in a user's home directory might contain the following lines which define the directory where Freesurfer segmentations end up as well as the location of our Freesurfer code, and then executes a command to setup Freesurfer in your shell.  
 
     export SUBJECTS_DIR=/biac2/kgs/3Danat/FreesurferSegmentations > /dev/null
     export FREESURFER_HOME=/white/local/freesurfer/v5.1.0 > /dev/null
     source $FREESURFER_HOME/SetUpFreeSurfer.sh > /dev/null
+
+In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg source .bashrc).  
+
 
 # MATLAB script for creating segmentation 
 
@@ -20,13 +23,13 @@ Here are a few lines of code in MATLAB that will create your Freesurfer segmenta
 
 % first we create a subjectID.  
 
-   subjectID = '';
+    subjectID = '';
 
 % Freesurfer will use this to name the directory where it puts its output files.
 % so in this case it will be 
 % it is generally helpful to make the subjectID the same as the name of the mrVista Session
 
-   dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
+    dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
 
 %% then we set the path to the T1.  As a note, Freesurfer seems to like full paths and not relative ones.
 
