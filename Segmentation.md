@@ -10,10 +10,14 @@ An easy way to have Freesurfer ready to go is to add some lines to your resource
     export FREESURFER_HOME=/white/local/freesurfer/v5.1.0 > /dev/null
     source $FREESURFER_HOME/SetUpFreeSurfer.sh > /dev/null
 
+# MATLAB script for creating segmentation 
+
+Here are a few lines of code in MATLAB that will create your Freesurfer segmentation and then transform that into a Vistasoft class file for use in mrVista.  We generally average our T1 anatomies and AC-PC align them before doing this step [AC-PCalignment](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment)
+
+
 
 %% script that will call freesurfer command and %% convert the ribbon file into a nifti class file
 
-clear all; close all; clc
 
 %% modify here
 
