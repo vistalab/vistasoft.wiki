@@ -55,15 +55,18 @@ We generally average our T1 anatomies and AC-PC align them before doing this ste
     outputClassNii = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
 
 
-% run freesurfer 
+% run Freesurfer 
 
-eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
+    eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
 
-% fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
+% once Freesurfer is finished we convert the ribbon file to mrVista class file
+
+    fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
 
 
 
 
+# Checking the Segmentation
 
 
     Check segmentation in itkSnap
