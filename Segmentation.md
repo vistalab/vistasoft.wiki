@@ -15,23 +15,29 @@ In some situations you can log in and the resource file will not execute, you ca
 
 # MATLAB script for creating segmentation 
 
-Here are a few lines of code in MATLAB that will 1. create a Freesurfer segmentation from a T1 nifti, and then transform that segmentation (ribbon.mgz file) into a Vistasoft class file for use in mrVista.  We generally average our T1 anatomies and AC-PC align them before doing this step [AC-PCalignment](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment)
+Here are a few lines of code in MATLAB that will:
+1. create a Freesurfer segmentation (ribbon.mgz file) from a T1 nifti using the Freesurfer command recon-all
+2. transform the ribbon.mgz file into a Vistasoft class file for use in mrVista.  
+We generally average our T1 anatomies and AC-PC align them before doing this step [AC-PCalignment](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment)
 
 
 
 %% script that will call freesurfer command and convert the ribbon file into a nifti class file.  
 
-% first we create a subjectID.  
+% first we create a subjectID.  Freesurfer will use this to name the directory where it puts its output files.
+% so in this case it will be 
 
     subjectID = '';
 
-% Freesurfer will use this to name the directory where it puts its output files.
-% so in this case it will be 
 % it is generally helpful to make the subjectID the same as the name of the mrVista Session
+% next we need the path where freesurfer will put the directory. if you don't know the path you can get it by typing
+%  echo $SUBJECTS_DIR in a terminal window
 
     dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
 
-%% then we set the path to the subject's anatomy directory. This is where the subject's T1 is and where the classFile will be made. As a note, Freesurfer seems to like full paths and not relative ones.   
+
+% then we set the path to the subject's anatomy directory. This is where the subject's T1 is and where the classFile 
+% will be made. As a note, Freesurfer seems to like full paths and not relative ones.   
 
     dirAnat = '';
 
