@@ -10,12 +10,12 @@ An easy way to have Freesurfer ready to go is to add some lines to your resource
     export FREESURFER_HOME=/white/local/freesurfer/v5.1.0 > /dev/null
     source $FREESURFER_HOME/SetUpFreeSurfer.sh > /dev/null
 
-In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg source .bashrc).  
+In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg typing source .bashrc in your terminal window).  
 
 
 # MATLAB script for creating segmentation 
 
-Here are a few lines of code in MATLAB that will create your Freesurfer segmentation and then transform that into a Vistasoft class file for use in mrVista.  We generally average our T1 anatomies and AC-PC align them before doing this step [AC-PCalignment](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment)
+Here are a few lines of code in MATLAB that will 1. create a Freesurfer segmentation from a T1 nifti, and then transform that segmentation (ribbon.mgz file) into a Vistasoft class file for use in mrVista.  We generally average our T1 anatomies and AC-PC align them before doing this step [AC-PCalignment](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment)
 
 
 
@@ -31,29 +31,23 @@ Here are a few lines of code in MATLAB that will create your Freesurfer segmenta
 
     dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
 
-%% then we set the path to the T1.  As a note, Freesurfer seems to like full paths and not relative ones.
+%% then we set the path to the subject's anatomy directory. This is where the subject's T1 is and where the classFile will be made. As a note, Freesurfer seems to like full paths and not relative ones.   
 
-   pathT1 = '';
+    dirAnat = '';
 
-% directory name for freesurfer outputs % at the moment, not sure if it accepts full path name % TODO: look into this later, and just specify directory name dirNameFreesurfer = lastName;
+% then the name of our t1 file
 
-% recon-all -i -subjid -all % is the folder name
+    pathT1 = 't1average.nii.gz';
 
-% subject's anatomy directory 
+% this is the path to the ribbon file that will be made by Freesurfer 
 
-dirAnat = fileparts(pathT1);
+     inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
 
-% what and where we want the class file to be saved (with extension) 
 
-outputClassNii = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
+% then where we will save the class file created from ribbon.mgz
 
-% where freesurfer will automatically store segmentations 
+    outputClassNii = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
 
-dirFS = '/biac4/wandell/data/reading_prf/anatomy/'; dirFSsubject = fullfile(dirFS, dirNameFreesurfer);
-
-% input ribbon file 
-
-inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
 
 % run freesurfer 
 
@@ -66,17 +60,6 @@ eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
 
 
 
-
-    Set up environment
-    Run auto-segmentation
-        (1) Check Freesurfer directory
-        (2) Find T1 raw files
-        (3) Run it!
-    Create nifti files
-        (1) Open Matlab from terminal
-        (2) Set up
-        (3) Convert T1 from .mgz to .nii.gz (compressed nifti)
-        (4) Convert ribbon from .mgz to nifti class file
     Check segmentation in itkSnap
         (1) Open t1 and segmentation in itkSnap
         (2) Inspect each hemisphere 
@@ -87,11 +70,7 @@ Set up environment
 
 
 
-The autosegmentation is relatively straightforward as all the steps are bundled together in a single function. The only tricky part is making sure the paths are correct.
-(1) Check Freesurfer directory
-
-Open a terminal window and check where the freesurfer files will wind up. All the freesurfer files should go to /Volumes/server/Freesurfer_subjects.
-mesaverde:~ winawerlab$ echo $SUBJECTS_DIR
+ echo $SUBJECTS_DIR
 /Volumes/server/Freesurfer_subjects
 (2) Find T1 raw files
 
@@ -104,50 +83,7 @@ recon-all -i /Volumes/server/Projects/Anatomy/wl_subj007/raw/16+t1mprage/sf+16+t
 The terminal window will start spitting stuff out. Periodically check on it in case it crashed. The process can take up to 24 hours depending on number of T1s and resolution.
 Create nifti files
 
-The Freesurfer algorithm creates a number of files which will be located in /Volumes/server/Freesurfer_subjects/wl_subjXXX. The only two that we want are in the mri directory: T1.mgz and ribbon.mgz. The first is the registered T1 anatomy, and the second is the segmentation file. These files need to be converted into nifti format, and the segmentation file needs to be converted in an ITK Gray classification file. A matlab script that automatically does these two steps is located in /Projects/Anatomy/Code.
-(1) Open Matlab from terminal
 
- Converting the files uses Freesurfer functions and as such requires opening Matlab from terminal so that it will have access to Freesurfer.
-#In terminal
-/Applications/MATLAB8.0.app/bin/matlab
-(2) Set up
-
-Move the subject's freesurfer directory to Projects/Anatomy/FreesurferSubjects. You don't really have to do this, but if you do, then you can just automatically run the anatF2Nii.m function in the code directory without changing anything except the subject number. Set paths and create directories if needed.
-
- 
-cd /Volumes/server/Projects/Anatomy;
- 
-% Check if already a subject directory. If not, create one.
-if ~exist('subjid', 'dir')
-    mkdir('subjid');
-end
-
- 
-(3) Convert T1 from .mgz to .nii.gz (compressed nifti)
-
-Create T1 nifti with registered anatomies.
-% Path to T1.mgz file created by FreeSurfer
-T1.mgz = sprintf('FreesurferSubjects/wl_subj%03d/mri/T1.mgz', subj);
- 
-% Path to t1.nii.gz to be output by conversion
-T1.nii = sprintf('wl_subj%03d/nifti/t1.nii.gz', subj);
- 
-% do it
-str = sprintf('mri_convert --resample_type nearest -i %s -o %s', T1.mgz, T1.nii);
-system(str)
-
-Check readout from system(str) to make sure conversion for successful.
-(4) Convert ribbon from .mgz to nifti class file
-
-Create T1 class nifti with anatomical labels
-% Convert the ribbon from .mgz to a nifti class file
-subjID      = sprintf('FreesurferSubjects/wl_subj%03d/mri/ribbon.mgz', subj);
-outfile     = sprintf('wl_subj%03d/nifti/t1_class.nii.gz', subj);
-fillWithCSF = true;
-alignTo     = T1.nii;
-resample_type = [];
- 
-fs_ribbon2itk(subjID, outfile, fillWithCSF, alignTo, resample_type)
 Check segmentation in itkSnap
 (1) Open t1 and segmentation in itkSnap
 
