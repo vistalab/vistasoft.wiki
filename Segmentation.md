@@ -16,19 +16,21 @@ Here are a few lines of code in MATLAB that will create your Freesurfer segmenta
 
 
 
-%% script that will call freesurfer command and %% convert the ribbon file into a nifti class file
+%% script that will call freesurfer command and convert the ribbon file into a nifti class file.  
 
+% first we create a subjectID.  
 
-%% modify here
+subjectID = '';
 
-% last name of the subject % assumes that is a directory in the shared anatomy directory of this name 
-% assumes that we want the freesurfer ouputs to be in a directory of this name 
+% Freesurfer will use this to name the directory where it puts its output files.
+% so in this case it will be 
+% it is generally helpful to make the subjectID the same as the name of the mrVista Session
 
-lastName = 'Maya';
+dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
 
-%% define things and run freesurfer % path T1 - make sure acpc'd aligned! 
+%% then we set the path to the T1.  As a note, Freesurfer seems to like full paths and not relative ones.
 
-pathT1 = fullfile('/biac4/wandell/data/anatomy', lastName, 't1.nii.gz');
+pathT1 = '';
 
 % directory name for freesurfer outputs % at the moment, not sure if it accepts full path name % TODO: look into this later, and just specify directory name dirNameFreesurfer = lastName;
 
