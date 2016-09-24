@@ -18,7 +18,8 @@ In some situations you can log in and the resource file will not execute, you ca
 Here are a few lines of code in MATLAB that will:
 1. create a Freesurfer segmentation (ribbon.mgz file) from a T1 nifti using the Freesurfer command recon-all
 2. transform the ribbon.mgz file into a Vistasoft class file for use in mrVista.  
-We generally average our T1 anatomies and AC-PC align them before doing this step [AC-PCalignment](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment)
+
+We generally average our T1 anatomies and AC-PC align them before doing this step [AC-PCalignment](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment). It is also a good idea (at least for Stanford CNI data) to use the command  niftiApplyCanonicalXform on your average T1.
 
 
 
