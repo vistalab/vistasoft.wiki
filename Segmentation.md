@@ -20,17 +20,17 @@ Here are a few lines of code in MATLAB that will create your Freesurfer segmenta
 
 % first we create a subjectID.  
 
-subjectID = '';
+   subjectID = '';
 
 % Freesurfer will use this to name the directory where it puts its output files.
 % so in this case it will be 
 % it is generally helpful to make the subjectID the same as the name of the mrVista Session
 
-dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
+   dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
 
 %% then we set the path to the T1.  As a note, Freesurfer seems to like full paths and not relative ones.
 
-pathT1 = '';
+   pathT1 = '';
 
 % directory name for freesurfer outputs % at the moment, not sure if it accepts full path name % TODO: look into this later, and just specify directory name dirNameFreesurfer = lastName;
 
