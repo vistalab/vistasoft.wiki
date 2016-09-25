@@ -25,51 +25,35 @@ Here are a few lines of code in MATLAB that will:
 
 We generally average our T1 anatomies and AC-PC align them before doing this step [AC-PCalignment](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment). It is also a good idea (at least for Stanford CNI data) to use the command  niftiApplyCanonicalXform on your average T1.
 
-
-
-%% script that will call freesurfer command and convert the ribbon file into a nifti class file.  
-
-% first we create a subjectID.  Freesurfer will use this to name the directory where it puts its output files.
-% so in this case it will be 
-
+   %% script that will call freesurfer command and convert the ribbon file into a nifti class file.  
+   % first we create a subjectID.  Freesurfer will use this to name the directory where it puts its output files.
+   % so in this case it will be 
     subjectID = '';
 
-% it is generally helpful to make the subjectID the same as the name of the mrVista Session
-% next we need the path where freesurfer will put the directory. if you don't know the path you can get it by typing
-%  echo $SUBJECTS_DIR in a terminal window
-
+    % it is generally helpful to make the subjectID the same as the name of the mrVista Session
+    % next we need the path where freesurfer will put the directory. if you don't know the path you can get it by typing
+    %  echo $SUBJECTS_DIR in a terminal window
     dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
 
-
-% then we set the path to the subject's anatomy directory. This is where the subject's T1 is and where the classFile 
-% will be made. As a note, Freesurfer seems to like full paths and not relative ones.   
+    % then we set the path to the subject's anatomy directory. This is where the subject's T1 is and where the classFile 
+    % will be made. As a note, Freesurfer seems to like full paths and not relative ones.   
 
     dirAnat = '';
 
-% then the name of our t1 file
-
+    % then the name of our t1 file
     pathT1 = 't1average.nii.gz';
 
-% this is the path to the ribbon file that will be made by Freesurfer 
+    % this is the path to the ribbon file that will be made by Freesurfer 
+    inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
 
-     inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
-
-
-% then where we will save the class file created from ribbon.mgz
-
+    % then where we will save the class file created from ribbon.mgz
     outputClassNii = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
 
-
-% run Freesurfer 
-
+    % run Freesurfer 
     eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
 
-% once Freesurfer is finished we convert the ribbon file to mrVista class file
-
+    % once Freesurfer is finished we convert the ribbon file to mrVista class file
     fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
-
-
-
 
 # Checking the Segmentation
 
