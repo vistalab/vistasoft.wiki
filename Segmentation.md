@@ -1,21 +1,25 @@
-A standard step is to segment our high resolution anatomical images into different types of tissue.  In particular, we are interested in the grey matter as we wish to restrict our data analysis to where the cortical neurons are, and the gray-white boundary which can be used to create the representation of the cortical surface we use for visualizations.  We use [Freesurfer's](http://surfer.nmr.mgh.harvard.edu/fswiki) automated segmentation procedure to create the labels (and other files).  This is usually pretty good, but additional hand editing can be done using [ITKSnap](http://www.itksnap.org/pmwiki/pmwiki.php).
+We describe how to segment our anatomical images into different tissue types.  We are frequently interested in identifying the grey matter so that we restrict fMRI analysis.  We are also interested in the gray-white boundary which can be used to create the representation of the cortical surface we use for visualizations. Finally, we are interested in white matter to control the tractography.
+
+We use [Freesurfer's](http://surfer.nmr.mgh.harvard.edu/fswiki) automated segmentation procedure to create the labels (and other files).  This is a useful tool.  In some cases we perform additional hand editing using [ITKSnap](http://www.itksnap.org/pmwiki/pmwiki.php).
 
 # Setting up Freesurfer
 
-Information about setting up Freesurfer can be found here:
-
-An easy way to have Freesurfer ready to go is to add some lines to your resource file.  So for example the .bashrc file in a user's home directory might contain the following lines which define the directory where Freesurfer segmentations end up as well as the location of our Freesurfer code, and then executes a command to setup Freesurfer in your shell.  
+To run Freesurfer routinely it is best to include some lines in your resource file that identify key directories.  For example the .bashrc file, typically in your home directory and executed at login, might contain the following lines
 
     export SUBJECTS_DIR=/biac2/kgs/3Danat/FreesurferSegmentations > /dev/null
     export FREESURFER_HOME=/white/local/freesurfer/v5.1.0 > /dev/null
     source $FREESURFER_HOME/SetUpFreeSurfer.sh > /dev/null
 
-In some situations you can log in and the resource file will not execute, you can always get it to run using the source command (eg typing source .bashrc in your terminal window).  
+These define the directory where Freesurfer segmentations end up as well as the location of our Freesurfer code, and then executes a command to setup Freesurfer in your shell.  
 
+In some situations the resource file is not automatically executed. You can run it from the command line,
+
+    source ~/.bashrc
 
 # MATLAB script for creating segmentation 
 
 Here are a few lines of code in MATLAB that will:
+
 1. create a Freesurfer segmentation (ribbon.mgz file) from a T1 nifti using the Freesurfer command recon-all
 2. transform the ribbon.mgz file into a Vistasoft class file for use in mrVista.  
 
