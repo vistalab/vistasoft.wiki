@@ -2,6 +2,8 @@ We describe how to segment our anatomical images into different tissue types.  W
 
 We use [Freesurfer's](http://surfer.nmr.mgh.harvard.edu/fswiki) automated segmentation procedure to create the labels (and other files).  This is a useful tool.  In some cases we perform additional hand editing using [ITKSnap](http://www.itksnap.org/pmwiki/pmwiki.php).
 
+_Note:  Michael Perry has implemented a docker container that executes Freesurfer.  This will be run automatically when we start to rely on the Flywheel scientific data management tool.  In the mean time, the instructions below will guide the manual approach._
+
 # Setting up Freesurfer
 
 To run Freesurfer routinely it is best to include some lines in your resource file that identify key directories.  For example the .bashrc file, typically in your home directory and executed at login, might contain the following lines
