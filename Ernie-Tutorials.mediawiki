@@ -4,7 +4,7 @@ These tutorials download (a) a freesurfer directory, and (b) a sample data set. 
 === Volume anatomy, classification file, and meshes ===
 These tutorials require that you have freesurfer paths available in Matlab. They generate the volume anatomy, class file, meshes, and ROIs, starting from a sample freesurfer directory, which is downloaded in the first tutorial.
 * t_initAnatomyFromFreesurfer
-* t_meshesFromFreesurfer 
+* t_meshFromFreesurfer 
 * t_bensonTemplate (NYI)
 * t_wangAtlasROIs (NYI)
 === MRVISTA Initialization and preprocessing ===
@@ -17,5 +17,5 @@ These tutorials initialize a vistasession from raw MRI files, and then preproces
 * t_averageTSeries 
 === Population Receptive field modeling ===
 These tutorials set up and solve pRF models.
-* t_pRF (NYI)
-* t_pRFInplane (NYI)
+* t_pRF 
+* t_pRFInplane
