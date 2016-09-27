@@ -11,10 +11,13 @@ The mrAnatAverageAcPcNifti function is used to perform this step. This function:
 A GUI will launch for you to select the landmarks.
 
 
-![](/images/acpcalign/acpcaligngui.png)
+![](images/acpcalign/acpcaligngui.png)
 
 In the GUI:
 - Place cursor on the AC > Click "Set AC"
+
+![](images/acpcalign/acCrosshairs.png)
+
 
 insert ac image here
 - Place cursor on the PC > Click "Set PC"
