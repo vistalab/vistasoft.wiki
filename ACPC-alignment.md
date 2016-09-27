@@ -8,7 +8,12 @@ The mrAnatAverageAcPcNifti function is used to perform this step. This function:
 (c) Averages the scans
 (d) Saves out the averaged resliced acpc'd nifti file. 
 
-A GUI will launch for you to select the landmarks. In the GUI:
+A GUI will launch for you to select the landmarks. 
+
+
+![](/images/acpcalign/acpcaligngui.png)
+
+In the GUI:
 - Place cursor on the AC > Click "Set AC"
 - Place cursor on the PC > Click "Set PC" 
 - Place cursor on the mid-sagittal slice (making sure to choose a superior point on the sagittal slice, this helps the algorithm) > Click "Set MidSag"
