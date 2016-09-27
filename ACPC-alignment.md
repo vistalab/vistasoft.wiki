@@ -16,7 +16,6 @@ In the GUI:
 ![](images/acpcalign/acCrosshairs.png)
 
 
-insert ac image here
 - Place cursor on the PC > Click "Set PC"
 
 insert pc image here
