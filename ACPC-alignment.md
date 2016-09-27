@@ -10,7 +10,7 @@ The mrAnatAverageAcPcNifti function is used to perform this step. This function:
 
 A GUI will launch for you to select the landmarks.
 
-
+![](images/acpcalign/acpcaligngui.png)
 
 In the GUI:
 - Place cursor on the AC > Click "Set AC"
