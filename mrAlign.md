@@ -32,6 +32,11 @@
 </ul>
 </td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
 
+[1. rxAlign Walkthrough](#rxAlign)
+[1. rxAlign Walkthrough](#rxAlign)
+
+
+
 ## <a name="rxAlign"></a> rxAlign Walkthrough 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
 <p>To start rxAlign:
@@ -286,4 +291,4 @@ than from the header information, select:
 </p>
 
 
-[LINK ME](#rxAlign)
+
