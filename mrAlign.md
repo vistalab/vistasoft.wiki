@@ -38,16 +38,19 @@
 
 [1. rxAlign Walkthrough](#rxAlign)
 
-[1. rxAlign Walkthrough](#rxAlign)
+
 
 
 
 ## <a name="rxAlign"></a> rxAlign Walkthrough 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
-<p>To start rxAlign:
-</p><p>1)      Type <strong class="selflink">rxAlign</strong> at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
-</p><p>2)      Four figures will open on screen: a CONTROL figure at top, a PRESCRIPTION (Rx) figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
-</p>
+To start rxAlign type **rxAlign** at the Matlab command prompt or select ##Edit/ViewAlignment## from a mrVista window:
+      
+     rxAlign
+
+
+Four figures will open on screen: a CONTROL figure at top, a PRESCRIPTION (Rx) figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
+
 ![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Full_Screen.png)
 
 <p><br />
