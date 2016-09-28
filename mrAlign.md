@@ -44,7 +44,7 @@
 
 ## <a name="rxAlign"></a> rxAlign Walkthrough 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
-To start rxAlign type **rxAlign** at the Matlab command prompt or select ##Edit/ViewAlignment## from a mrVista window:
+To start rxAlign type **rxAlign** at the Matlab command prompt or select **Edit/ViewAlignment** from a mrVista window:
       
      rxAlign
 
