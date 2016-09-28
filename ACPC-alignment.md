@@ -50,3 +50,10 @@ The posterior commissure is below and posterior to the thalamus and above the mi
 
 
  (making sure to choose a superior point on the sagittal slice, this helps the algorithm)
+
+
+=======
+
+press finish.  
+
+
