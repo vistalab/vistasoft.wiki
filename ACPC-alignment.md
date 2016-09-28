@@ -14,7 +14,7 @@ we use the command
 
 where `fileNameList` is a cell array of T1w volumes and `outFileName` is something like 't1.nii.gz'. For Example
 
-<<<<<<< HEAD
+
      mrAnatAverageAcPcNifti({'t1.1.nii.gz','t1.2.nii.gz'},'t1.ave.nii.gz')
 
 will average the two t1s and then save the averaged ac-pc aligned nifti as t1.ave.nii.gz
@@ -24,7 +24,7 @@ A GUI will launch for you to select the landmarks.
 
 
 =======
->>>>>>> origin/master
+
 In the GUI:
 - Place cursor on the AC > Click "Set AC"
 
@@ -32,14 +32,13 @@ In the GUI:
 
 The anterior commissure is just below the anterior end of the fornix and should be relatively easy to see on the mid-sagittal slice.  In the axial plane you can also see the white matter bundle splitting the basal ganglia on each side (just above the horizontal red line).
 
-<<<<<<< HEAD
 =======
 - Place cursor on the PC > Click "Set PC"
 
 insert pc image here
 - Place cursor on the mid-sagittal slice
  (making sure to choose a superior point on the sagittal slice, this helps the algorithm)
->>>>>>> origin/master
+
 
 - Place cursor on the PC > Click "Set PC"
 
