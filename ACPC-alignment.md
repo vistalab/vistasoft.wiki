@@ -20,7 +20,7 @@ where `fileNameList` is a cell array of T1w volumes and `outFileName` is somethi
 will average the two t1s and then save the averaged ac-pc aligned nifti as t1.ave.nii.gz
 
 
-A GUI will launch for you to select the landmarks.
+When you run the line of code in MATLAB A GUI will launch for you to select the landmarks.
 
 
 =======
@@ -33,11 +33,6 @@ In the GUI:
 The anterior commissure is just below the anterior end of the fornix and should be relatively easy to see on the mid-sagittal slice.  In the axial plane you can also see the white matter bundle splitting the basal ganglia on each side (just above the horizontal red line).
 
 =======
-- Place cursor on the PC > Click "Set PC"
-
-insert pc image here
-- Place cursor on the mid-sagittal slice
- (making sure to choose a superior point on the sagittal slice, this helps the algorithm)
 
 
 - Place cursor on the PC > Click "Set PC"
@@ -45,6 +40,9 @@ insert pc image here
 ![](images/acpcalign/pcCrosshairs.png)
 
 The posterior commissure is below and posterior to the thalamus and above the midbrain.  In this sagittal slice you can easily see the stripe of white matter extending from the cerebellum anteriorly to the third ventricle.  
+
+=======
+
 
 - Place cursor on the mid-sagittal slice
 
