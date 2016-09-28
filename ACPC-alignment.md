@@ -54,6 +54,6 @@ The posterior commissure is below and posterior to the thalamus and above the mi
 
 =======
 
-press finish.  
+press finish.  When the code is done aligning and averaging your anatomies you should get a reference image to look at to see how the averaging went.
 
-
+![](images/acpcalign/averageAligned.png)
