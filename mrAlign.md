@@ -1,34 +1,6 @@
 </p><p><strong class="selflink">rxAlign</strong> is a script that calls the <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> tool to align inplane anatomicals to a volume. Before doing this it is always worth verifying that your inplanes and your functional images have the same prescription.     This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 
 
-== Wiki table markup summary ==
-{|cellpadding="5" cellspacing="0" border="1"
-|
- <code>{|</code>
-|'''table start'''
-|-
-|
- <code>|+</code>
-|table '''caption,''' ''optional;'' only between '''table start''' and first '''table row'''
-|-
-|
- <code>|-</code>
-|'''table row,''' ''optional on first row'' -- wiki engine assumes the first row
-|-
-|
- <code>!</code> 
-|'''table header''' cell, ''optional.'' Consecutive '''table header''' cells may be added on same line separated by double marks (<code>!!</code>) or start on new lines, each with its own single mark (<code>!</code>).
-|- 
-|
- <code>|</code>
-|'''table data''' cell, ''required!'' Consecutive '''table data''' cells may be added on same line separated by double marks (<code><nowiki>||</nowiki></code>) or start on new lines, each with its own single mark (<code><nowiki>|</nowiki></code>).
-|-
-|
- <code>|}</code>
-|'''table end''' 
-|}
-
-
 
 
 </p>
