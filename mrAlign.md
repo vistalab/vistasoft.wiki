@@ -1,4 +1,4 @@
-</p><p><strong class="selflink">rxAlign</strong> is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume. Before doing this it is always worth verifying that your inplanes and your functional images have the same prescription.     This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
+**rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume. Before doing this it is always worth verifying that your inplanes and your functional images have the same prescription.     This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 
 
 
