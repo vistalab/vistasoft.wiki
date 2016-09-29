@@ -19,3 +19,10 @@ These tutorials initialize a vistasession from raw MRI files, and then preproces
 These tutorials set up and solve pRF models.
 * t_pRF 
 * t_pRFInplane
+
+=== TODOs ===
+* Two NYI tutorials above (benson template and wang atlas)
+* More video tutorials?
+* Publish tutorials by code
+* Error in t_pRFInplane
+* Visualization tutorials based on results of pRF models
