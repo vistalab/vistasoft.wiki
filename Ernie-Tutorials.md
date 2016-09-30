@@ -1,7 +1,7 @@
 '''An end-to-end sequence of tutorials on an example data set'''
 These tutorials download (a) a freesurfer directory, and (b) a sample data set. The freesurfer directory will be copied to your local freesurfer subjects directory. The sample data set will be placed in your vistasoft/local directory. The sameple data set contains a fully processed mrVista session, including the mrSESSION file, pre-processed data, meshes and class files, pRF model solutions, and so on. The tutorials below show, step-by-step, how this fully processed session is created. 
 
-# === Volume anatomy, classification file, and meshes ===
+### === Volume anatomy, classification file, and meshes ===
 These tutorials require that you have freesurfer paths available in Matlab. They generate the volume anatomy, class file, meshes, and ROIs, starting from a sample freesurfer directory, which is downloaded in the first tutorial.
 * [t_initAnatomyFromFreesurfer](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_initAnatomyFromFreesurfer.m)
 * t_meshFromFreesurfer 
