@@ -4,7 +4,6 @@ These tutorials download (a) a freesurfer directory, and (b) a sample data set. 
 === Volume anatomy, classification file, and meshes ===
 These tutorials require that you have freesurfer paths available in Matlab. They generate the volume anatomy, class file, meshes, and ROIs, starting from a sample freesurfer directory, which is downloaded in the first tutorial.
 * [t_initAnatomyFromFreesurfer](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_initAnatomyFromFreesurfer.m)
-[t_initAnatomyFromFreeSurfer](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_initAnatomyFromFreesurfer.m)
 * t_meshFromFreesurfer 
 * t_bensonTemplate (NYI)
 * t_wangAtlasROIs (NYI)
