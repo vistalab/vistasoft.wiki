@@ -9,7 +9,7 @@ These tutorials require that you have freesurfer paths available in Matlab. They
 * t_wangAtlasROIs (NYI)
 === MRVISTA Initialization and preprocessing ===
 These tutorials initialize a vistasession from raw MRI files, and then preprocess the data.
-* t_initVistaSession
+* [t_initVistaSession](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_initAnatomyFromFreesurfer.m)
 * t_alignInplaneToVolume
 * t_installSegmentation
 * t_sliceTiming
