@@ -4,6 +4,8 @@ Data are stored on an Amazon machine running an Archiva server.  You can browse 
 
 Data used by vistasoft and related programs (e.g., AFQ) can be downloaded from the server freely.  You must have permission to upload new data to the server.  Contact Brian Wandell if you feel you need permission.
 
+### The remote data toolbox seems to require MATLABr2013b or later to work
+
 ## Quick start
 
 Here is a simple way to perform downloads.
