@@ -57,51 +57,42 @@ We generally average our T1 anatomies and AC-PC align them before doing this ste
     % once Freesurfer is finished we convert the ribbon file to mrVista class file
     fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
 
-# Checking the Segmentation
+# Checking the Segmentation in [itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php)
 
-[itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php)
-    Check segmentation in itkSnap
-        (1) Open t1 and segmentation in itkSnap
-        (2) Inspect each hemisphere 
-        (3) Consider manually editing mesh
-    Using a defaced MRI
-
-Set up environment
-
-
-
- echo $SUBJECTS_DIR
-/Volumes/server/Freesurfer_subjects
-(2) Find T1 raw files
-
-In the terminal window, start the freesurfer autosegmentation.
-recon-all -i path_to_T1 -subjid wl_subjXX -all
-
-If there are multiple T1s, add another -i and list the path. For example, for an example subject with two T1s, we would call:
-recon-all -i /Volumes/server/Projects/Anatomy/wl_subj007/raw/16+t1mprage/sf+16+t1mprage.nii -i /Volumes/server/Projects/Anatomy/wl_subj007/raw/18+t1mprage/sf+18+t1mprage.nii -subjid wl_subj007 -all
-
-The terminal window will start spitting stuff out. Periodically check on it in case it crashed. The process can take up to 24 hours depending on number of T1s and resolution.
-Create nifti files
-
-
-Check segmentation in itkSnap
-(1) Open t1 and segmentation in [itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php)
+(1) Open t1 and segmentation in itkSnap
 
     Open the itkSnap app from the finder window
     In the window that pops up, select "Open Image" and then select the t1.nii.gz file you just created. Click "Next" and then "Finish."
         This will open the itkSnap GUI, made up of four windows: three showing the axial, coronal, and sagittal views, and one showing a 3d mesh
+
+  put background anatomical image here
+
+
+
+
+
     Load the segmentation (class) file: Segmentation --> Open Segmentation. Select the t1_class.nii.gz file you just created
+
+   put segmentation image here
+
 
 (2) Inspect each hemisphere 
 
     First, turn off all the labels except the gray and white matter labels from the hemisphere you are inspecting
+
+go to segmentation/labeleditor
+
         In the toolbox on the left, select the "Label Inspector", which looks like a weird polygon.
         Below, open the Label Editor
         Select labels to turn off, and then check "hide label"
     Scroll through the slices in each of the three windows using either the arrow keys or the mouse wheel. Check that the white matter label generally only covers the white matter, and that the gray matter is of reasonable thickness (couple mm).
-
+ 
 
     Check the 3D mesh. In the 3D window (bottom left), click 'update' to see the 3D mesh. 
+
+
+
+
         Annoyingly, sometimes the labels that you turned off show up here. If that's the case, open the label editor and set the unwanted labels' opacity to 0.
         Inspect mesh for holes, strange protrusions, and areas where white matter pokes through the gray matter
 
