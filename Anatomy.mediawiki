@@ -74,7 +74,7 @@ Detailed instructions for producing a segmentation can be found [here](https://g
 
 = [[Alignment]]  =
 
-There are several methods for aligning [[Functional]] or [[DTI]] data to the anatomical reference volume. The [[Alignment]] page is a gateway to these methods. 
+There are several methods for aligning [[Functional]] or [[DTI]] data to the anatomical reference volume. Current methods for aligning functional and anatomical data can be found [here](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment). 
 
 = [[Mesh|Meshes]]  =
 
