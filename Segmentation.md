@@ -85,7 +85,7 @@ Create nifti files
 
 
 Check segmentation in itkSnap
-(1) Open t1 and segmentation in itkSnap
+(1) Open t1 and segmentation in [itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php)
 
     Open the itkSnap app from the finder window
     In the window that pops up, select "Open Image" and then select the t1.nii.gz file you just created. Click "Next" and then "Finish."
