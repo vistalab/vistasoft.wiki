@@ -98,4 +98,4 @@ Inspect mesh for holes, strange protrusions, and areas where white matter pokes 
 
 (3) Consider manually editing mesh
 
-The autosegmentation is frequently used as is. Sometimes, however, it makes mistakes particularly around the occipital pole. You may wish to manually edit the segmentation; this process is time consuming and painful. Instructions and guidelines can be found here.
+The autosegmentation is frequently used as is. Sometimes, however, it makes mistakes particularly around the occipital pole. You may wish to manually edit the segmentation; this process is time consuming and painful. Instructions and guidelines can be found [here](https://wikis.nyu.edu/display/winawerlab/Manually+editing+segmentation).
