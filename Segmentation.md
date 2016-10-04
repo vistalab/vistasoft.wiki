@@ -59,7 +59,7 @@ We generally average our T1 anatomies and AC-PC align them before doing this ste
 
 # Checking the Segmentation
 
-
+[itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php)
     Check segmentation in itkSnap
         (1) Open t1 and segmentation in itkSnap
         (2) Inspect each hemisphere 
