@@ -33,25 +33,10 @@ Another source of anatomical data sets is the Human Connectome Project Data whic
 
 <code></code> 
 
-<code></code> 
-
-<code></code> 
-
-<code></code>
-
-<code>
   cd &lt;PATH_TO_YOUR_DOWNLOADED_PLUGIN&gt;
  tar -xzf &lt;pluginName&gt;.tar.gz
  sh &lt;pluginName&gt;.sh
-</code>
 
-<code></code> 
-
-<code></code> 
-
-<code></code> 
-
-<code></code> 
 
 Log into your account and accept the data use terms by clicking on the button located near the top right of the page. You can now download any of the subject data by clicking on one of the subject options provided near the top of the page. 
 
@@ -72,13 +57,13 @@ The standard steps we perform to obtain and segment an anatomy are described on 
 Detailed instructions for producing a segmentation can be found [here](https://github.com/vistalab/vistasoft/wiki/Segmentation).
 
 
-= [[Alignment]]  =
+= Alignment  =
 
 There are several methods for aligning [[Functional]] or [[DTI]] data to the anatomical reference volume. Current methods for aligning functional and anatomical data can be found [here](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment). 
 
-= [[Mesh|Meshes]]  =
+= Mesh|Meshes  =
 
-The [[Mesh]] page contains information for creating, smoothing, and displaying 3-dimensional reconstructions of the cortical surface. 
+The [Mesh](https://github.com/vistalab/vistasoft/wiki/Mesh) page contains information for creating, smoothing, and displaying 3-dimensional reconstructions of the cortical surface. 
 
 We use these meshes routinely to interact with data in both [[MrVista]] and [[MrDiffusion]]. 
 
