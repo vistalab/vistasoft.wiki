@@ -18,7 +18,7 @@ In some situations the resource file is not automatically executed. You can run 
 
     source ~/.bashrc
 
-# MATLAB script for creating segmentation 
+# MATLAB script for creating segmentation
 
 Here are a few lines of code in MATLAB that will:
 
@@ -29,7 +29,7 @@ We generally average our T1 anatomies and AC-PC align them before doing this ste
 
    %% script that will call freesurfer command and convert the ribbon file into a nifti class file.  
    % first we create a subjectID.  Freesurfer will use this to name the directory where it puts its output files.
-   % so in this case it will be 
+   % so in this case it will be
     subjectID = '';
 
     % it is generally helpful to make the subjectID the same as the name of the mrVista Session
@@ -37,7 +37,7 @@ We generally average our T1 anatomies and AC-PC align them before doing this ste
     %  echo $SUBJECTS_DIR in a terminal window
     dirFS = '/biac2/kgs/3Danat/FreesurferSegmentations/';
 
-    % then we set the path to the subject's anatomy directory. This is where the subject's T1 is and where the classFile 
+    % then we set the path to the subject's anatomy directory. This is where the subject's T1 is and where the classFile
     % will be made. As a note, Freesurfer seems to like full paths and not relative ones.   
 
     dirAnat = '';
@@ -45,13 +45,13 @@ We generally average our T1 anatomies and AC-PC align them before doing this ste
     % then the name of our t1 file
     pathT1 = 't1average.nii.gz';
 
-    % this is the path to the ribbon file that will be made by Freesurfer 
+    % this is the path to the ribbon file that will be made by Freesurfer
     inputRibbonFile = fullfile(dirFSsubject, 'mri','ribbon.mgz');
 
     % then where we will save the class file created from ribbon.mgz
     outputClassNii = fullfile(dirAnat, 't1_class_pretouchup.nii.gz');
 
-    % run Freesurfer 
+    % run Freesurfer
     eval(['! recon-all -i ' pathT1 ' -subjid ' dirNameFreesurfer ' -all'])
 
     % once Freesurfer is finished we convert the ribbon file to mrVista class file
@@ -59,44 +59,43 @@ We generally average our T1 anatomies and AC-PC align them before doing this ste
 
 # Checking the Segmentation in [itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php)
 
-(1) Open t1 and segmentation in itkSnap
+(1) Open t1 in itkSnap
 
-    Open the itkSnap app from the finder window
-    In the window that pops up, select "Open Image" and then select the t1.nii.gz file you just created. Click "Next" and then "Finish."
-        This will open the itkSnap GUI, made up of four windows: three showing the axial, coronal, and sagittal views, and one showing a 3d mesh
+Open the itkSnap app from the finder window. In the window that pops up, select "Open Image" and then select the t1.nii.gz file you just created. Click "Next" and then "Finish."
 
-  put background anatomical image here
+This will open the itkSnap GUI, made up of four windows: three showing the axial, coronal, and sagittal views.
 
-
-
-
-
-    Load the segmentation (class) file: Segmentation --> Open Segmentation. Select the t1_class.nii.gz file you just created
-
-   put segmentation image here
-
-
-(2) Inspect each hemisphere 
-
-    First, turn off all the labels except the gray and white matter labels from the hemisphere you are inspecting
-
-go to segmentation/labeleditor
-
-        In the toolbox on the left, select the "Label Inspector", which looks like a weird polygon.
-        Below, open the Label Editor
-        Select labels to turn off, and then check "hide label"
-    Scroll through the slices in each of the three windows using either the arrow keys or the mouse wheel. Check that the white matter label generally only covers the white matter, and that the gray matter is of reasonable thickness (couple mm).
- 
-
-    Check the 3D mesh. In the 3D window (bottom left), click 'update' to see the 3D mesh. 
+![](images/segmentation/itkSnapT1Volume.png)
 
 
 
 
-        Annoyingly, sometimes the labels that you turned off show up here. If that's the case, open the label editor and set the unwanted labels' opacity to 0.
-        Inspect mesh for holes, strange protrusions, and areas where white matter pokes through the gray matter
+
+
+(2) Load the segmentation (class) file.
+
+From the menu bar, select Segmentation --> Open Segmentation. Select the t1_class.nii.gz file.  This should overlay the segmentation on your anatomical image.
+
+![](images/segmentation/iTKSnapSegOverlay.png)
+
+
+(2) Inspect each hemisphere
+
+First, turn off all the labels except the gray and white matter labels from the hemisphere you are inspecting.  You can do this by clicking on the icon in the main toolbar (top left) that looks like a painter's pallet. Or alternatively, from the menu bar select
+Segmentation/labeleditor
+
+Scroll through the slices in each of the three windows using either the arrow keys or the mouse wheel. Check that the white matter label generally only covers the white matter, and that the gray matter is of reasonable thickness (couple mm).
+
+
+Check the 3D mesh. In the 3D window (bottom left), click 'update' to see the 3D mesh.
+
+
+
+Annoyingly, sometimes the labels that you turned off show up here. If that's the case, open the label editor and set the unwanted labels' opacity to 0.
+
+
+Inspect mesh for holes, strange protrusions, and areas where white matter pokes through the gray matter
 
 (3) Consider manually editing mesh
 
 The autosegmentation is frequently used as is. Sometimes, however, it makes mistakes particularly around the occipital pole. You may wish to manually edit the segmentation; this process is time consuming and painful. Instructions and guidelines can be found here.
-
