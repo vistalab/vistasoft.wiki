@@ -4,7 +4,7 @@
 <ul>
 
 
-[1. check Inplane to Functional Alignment](##Inplane-Functional Alignment)
+[1. check Inplane to Functional Alignment](#Inplane-Functional Alignment)
 
 <p>2. [rxAlign Walkthrough](#rxAlign)
 
