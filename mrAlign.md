@@ -1,11 +1,13 @@
-**rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume. The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
-
-![](images/rxAlign/checkInplaneFunctionAlign.png)
-
+**rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume.
 </p>
 <table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
 <ul>
-<span class="tocnumber">4</span> <span class="toctext">rxAlign Walkthrough</span></a></li>
+
+
+[1. check Inplane to Functional Alignment](#Inplane-Functional Alignemnt)
+
+<p>[2. rxAlign Walkthrough](#rxAlign)
+
 <li class="toclevel-1 tocsection-6"><a href="#User_tips_on_achieving_a_good_Inplane-.3EVolume_alignment"><span class="tocnumber">5</span> <span class="toctext">User tips on achieving a good Inplane-&gt;Volume alignment</span></a>
 <ul>
 <li class="toclevel-2 tocsection-7"><a href="#Before_you_start_your_own_alignments"><span class="tocnumber">5.1</span> <span class="toctext">Before you start your own alignments</span></a>
@@ -35,9 +37,19 @@
 </ul>
 </td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
 
-[1. rxAlign Walkthrough](#rxAlign)
 
-[1. rxAlign Walkthrough](#rxAlign)
+## <a name="Inplane-Functional Alignemnt">
+</a> Check your inplanes and functionals have the same prescription
+
+
+The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
+
+![](images/rxAlign/checkInplaneFunctionAlign.png)
+
+
+
+
+
 
 
 
