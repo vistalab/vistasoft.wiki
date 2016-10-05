@@ -1,7 +1,6 @@
-**rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume. Before doing this it is always worth verifying that your inplanes and your functional images have the same prescription.     This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
+**rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume. The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 
-
-
+![](images/rxAlign/checkInplaneFunctionAlign.png)
 
 </p>
 <table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
@@ -38,19 +37,16 @@
 
 [1. rxAlign Walkthrough](#rxAlign)
 
+[1. rxAlign Walkthrough](#rxAlign)
 
 
 
-
-## <a name="rxAlign"></a> rxAlign Walkthrough 
+## <a name="rxAlign"></a> rxAlign Walkthrough
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
-To start rxAlign type **rxAlign** at the Matlab command prompt or select **Edit/ViewAlignment** from a mrVista window:
-      
-     rxAlign
-
-
-Four figures will open on screen: a CONTROL figure at top, a PRESCRIPTION (Rx) figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
-
+<p>To start rxAlign:
+</p><p>1)      Type <strong class="selflink">rxAlign</strong> at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
+</p><p>2)      Four figures will open on screen: a CONTROL figure at top, a PRESCRIPTION (Rx) figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
+</p>
 ![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Full_Screen.png)
 
 <p><br />
@@ -262,7 +258,7 @@ end
 
 
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=1" title="Edit section: Getting started">edit</a>]</span> <span class="mw-headline" id="Getting_started"> Getting started </span></h3>
-<p> 
+<p>
 <p>To start rxAlign, type
 </p>
 <pre>rxAlign
@@ -297,6 +293,3 @@ than from the header information, select:
 </pre>
 <p>These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex). Also note that by default, the code compensates for intensity gradients. This and other parameters can be adjusted by invoking the command (<b>rxFineMutualInf</b>) from the command line.
 </p>
-
-
-

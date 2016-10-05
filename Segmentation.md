@@ -68,10 +68,6 @@ This will open the itkSnap GUI, made up of four windows: three showing the axial
 ![](images/segmentation/itkSnapT1Volume.png)
 
 
-
-
-
-
 (2) Load the segmentation (class) file.
 
 From the menu bar, select Segmentation --> Open Segmentation. Select the t1_class.nii.gz file.  This should overlay the segmentation on your anatomical image.
@@ -89,7 +85,7 @@ Scroll through the slices in each of the three windows using either the arrow ke
 
 Check the 3D mesh. In the 3D window (bottom left), click 'update' to see the 3D mesh.
 
-
+add a mesh image here....
 
 Annoyingly, sometimes the labels that you turned off show up here. If that's the case, open the label editor and set the unwanted labels' opacity to 0.
 
