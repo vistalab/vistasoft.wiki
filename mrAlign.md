@@ -1,7 +1,5 @@
 **rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume.
-</p>
-<table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
-<ul>
+
 
 
 [1. check Inplane to Functional Alignment](#Inplane-Functional Alignment)
