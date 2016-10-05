@@ -6,34 +6,7 @@
 
 <p>2. [rxAlign Walkthrough](#rxAlign)
 
-<li class="toclevel-1 tocsection-6"><a href="#User_tips_on_achieving_a_good_Inplane-.3EVolume_alignment"><span class="tocnumber">5</span> <span class="toctext">User tips on achieving a good Inplane-&gt;Volume alignment</span></a>
-<ul>
-<li class="toclevel-2 tocsection-7"><a href="#Before_you_start_your_own_alignments"><span class="tocnumber">5.1</span> <span class="toctext">Before you start your own alignments</span></a>
-<ul>
-<li class="toclevel-3 tocsection-8"><a href="#mrRx_sliders"><span class="tocnumber">5.1.1</span> <span class="toctext">mrRx sliders</span></a></li>
-<li class="toclevel-3 tocsection-9"><a href="#Training_your_eye_to_.22see.22_a_good_alignment"><span class="tocnumber">5.1.2</span> <span class="toctext">Training your eye to "see" a good alignment</span></a></li>
-<li class="toclevel-3 tocsection-10"><a href="#Alignment_Settings"><span class="tocnumber">5.1.3</span> <span class="toctext">Alignment Settings</span></a></li>
-</ul>
-</li>
-<li class="toclevel-2 tocsection-11"><a href="#Initial_coarse_alignment"><span class="tocnumber">5.2</span> <span class="toctext">Initial coarse alignment</span></a></li>
-<li class="toclevel-2 tocsection-12"><a href="#Automatic_Alignment"><span class="tocnumber">5.3</span> <span class="toctext">Automatic Alignment</span></a></li>
-<li class="toclevel-2 tocsection-13"><a href="#Fine_manual_alignment"><span class="tocnumber">5.4</span> <span class="toctext">Fine manual alignment</span></a></li>
-<li class="toclevel-2 tocsection-14"><a href="#Caveat_emptor_.2F_Pay_it_forward"><span class="tocnumber">5.5</span> <span class="toctext">Caveat emptor / Pay it forward</span></a></li>
-<li class="toclevel-2 tocsection-15"><a href="#Alignment_rumors_and_lore"><span class="tocnumber">5.6</span> <span class="toctext">Alignment rumors and lore</span></a></li>
-<li class="toclevel-2 tocsection-16"><a href="#Assessing_motion_correction_alignment_quality"><span class="tocnumber">5.7</span> <span class="toctext">Assessing motion correction alignment quality</span></a></li>
-<li class="toclevel-2 tocsection-17"><a href="#Functional-.3EInplane_alignment"><span class="tocnumber">5.8</span> <span class="toctext">Functional-&gt;Inplane alignment</span></a></li>
-<li class="toclevel-2 tocsection-18"><a href="#Reinstalling_Alignment"><span class="tocnumber">5.9</span> <span class="toctext">Reinstalling Alignment</span></a></li>
-<li class="toclevel-1 tocsection-1"><a href="#Getting_started"><span class="tocnumber">1</span> <span class="toctext">Getting started</span></a></li>
-<li class="toclevel-1 tocsection-2"><a href="#Background_about_mrRx"><span class="tocnumber">2</span> <span class="toctext">Background about mrRx</span></a>
-<ul>
-<li class="toclevel-2 tocsection-3"><a href="#The_math_part"><span class="tocnumber">2.1</span> <span class="toctext">The math part</span></a></li>
-</ul>
-</li>
-</ul>
-<li class="toclevel-1 tocsection-4"><a href="#Calling_mrAlignMI_alignment_from_mrRx"><span class="tocnumber">3</span> <span class="toctext">Calling mrAlignMI alignment from mrRx</span></a></li>
-</li>
-</ul>
-</td></tr></table><script>if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); } </script>
+
 
 
 ## <a name="Inplane-Functional Alignemnt">
