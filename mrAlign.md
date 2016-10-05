@@ -9,8 +9,9 @@
 
 
 
-## <a name="Inplane-Functional Alignment">
-</a> Check your inplanes and functionals have the same prescription
+## <a name="Inplane-Functional Alignment"></a> 
+
+<p>Check your inplanes and functionals have the same prescription
 
 
 The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
