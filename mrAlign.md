@@ -9,7 +9,7 @@
 
 
 
-## <a name="Inplane-Functional Alignemnt">
+## <a name="Inplane-Functional Alignment">
 </a> Check your inplanes and functionals have the same prescription
 
 
