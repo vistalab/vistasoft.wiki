@@ -21,7 +21,8 @@ The assumption is that you have collected images of anatomical slices that have 
 
 
 
-<p><a name="rxAlign"></a> rxAlign Walkthrough
+<p>
+##<a name="rxAlign"></a> rxAlign Walkthrough
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
 <p>To start rxAlign:
 </p><p>1)      Type <strong class="selflink">rxAlign</strong> at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
