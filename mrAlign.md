@@ -6,7 +6,7 @@
 
 [1. check Inplane to Functional Alignment](##Inplane-Functional Alignment)
 
-<p>[2. rxAlign Walkthrough](#rxAlign)
+<p>2. [rxAlign Walkthrough](#rxAlign)
 
 <li class="toclevel-1 tocsection-6"><a href="#User_tips_on_achieving_a_good_Inplane-.3EVolume_alignment"><span class="tocnumber">5</span> <span class="toctext">User tips on achieving a good Inplane-&gt;Volume alignment</span></a>
 <ul>
