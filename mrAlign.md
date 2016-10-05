@@ -7,7 +7,7 @@
 <p>[2.rxAlign Walkthrough](#rxAlign)
 
 <p>
-<a name="Inplane-Functional Alignment"></a> 
+
 <p>Check your inplanes and functionals have the same prescription
 
 
@@ -63,7 +63,7 @@ The Control figure contains controls for setting a <a href="http://en.wikipedia.
 </p>
 
 ![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png)
-
+<a name="Inplane-Functional Alignment"></a> 
 
 <p>c)      Select the corresponding point on the prescribed slice.
 </p><p>d)      Repeat the process for as many points as you want to add. Press the right mouse button to stop adding points.
