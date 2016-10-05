@@ -33,25 +33,10 @@ Another source of anatomical data sets is the Human Connectome Project Data whic
 
 <code></code> 
 
-<code></code> 
-
-<code></code> 
-
-<code></code>
-
-<code>
   cd &lt;PATH_TO_YOUR_DOWNLOADED_PLUGIN&gt;
  tar -xzf &lt;pluginName&gt;.tar.gz
  sh &lt;pluginName&gt;.sh
-</code>
 
-<code></code> 
-
-<code></code> 
-
-<code></code> 
-
-<code></code> 
 
 Log into your account and accept the data use terms by clicking on the button located near the top right of the page. You can now download any of the subject data by clicking on one of the subject options provided near the top of the page. 
 
@@ -65,62 +50,20 @@ The standard steps we perform to obtain and segment an anatomy are described on 
 #'''[[Mesh|Create a 3D Surface Mesh]]''': A beneit of segmenting is that functional and diffusion data can be visualized on a 3D mesh representing the gray matter surface. This visualization can help scientific understanding greatly. This page describes how to use the classification files to produce [[Mesh|3D mesh files]], and how to view the meshes using [[MrVista]] utilities. 
 #'''[[MrFlatMesh|Flattening]]''' (''optional''): This page describes producing flattened cortical patches from the gray matter representations, for use with the [[Flat]] view in analyzing functional data. This is not always used, but can be useful for certain applications, like [[Retinotopy Tutorial|retinotopic mapping]].
 
-We should describe other utilities, most importantly co-registration and atlas-creation, here as well. (BW). <br> We now have example scripts, courtesy of Reno Bowen, illustrating some of these steps. Those should be mentioned here. (BW). 
 
 = Segmentation  =
 
-We first pre-process the T1-anatomical data into a standard format; we then use [[ItkGray]] to identify the gray matter in the T1-anatomical. 
 
-Prior to segmenting with ItkGray, we run an auto-segmentation algorithm to generate an initial segmentation. Starting with an initial estimate is easier than creating a segmentation from scratch. To generate the initial estimate, we use the auto-segmentation tools from either FreeSurfer or FSL. We have found recently that FreeSurfer's auto-segmetnation is better and easier to use than FSL's. If the t1 is sufficiently good quality, then the FreeSurfer segmentation is likely to require very minimal hand editing. 
+Detailed instructions for producing a segmentation can be found [here](https://github.com/vistalab/vistasoft/wiki/Segmentation).
 
-Both procedures are described below. 
 
-=== [[Segementation-FreeSurfer-Pipeline|Preparing for Segmentation with FreeSurfer]]  ===
+= Alignment  =
 
-*From a terminal window, call the FreeSurfer segmentation tool:
+There are several methods for aligning [[Functional]] or [[DTI]] data to the anatomical reference volume. Current methods for aligning functional and anatomical data can be found [here](https://github.com/vistalab/vistasoft/wiki/ACPC%20alignment). 
 
- recon-all -i &lt;PATH_TO_YOUR_T1_NIFTI_FILE&gt; -subjid &lt;subjectID&gt; -all
+= Mesh|Meshes  =
 
-*From Matlab, convert the FreeSurfer segmentation to nifti format using our segmentation conventions, e g.:
-
- fs_ribbon2itk(&lt;subjid&gt;, &lt;outfile&gt;, [], &lt;PATH_TO_YOUR_T1_NIFTI_FILE&gt;)
-
-See our [[FreeSurfer]] page fore details on [[FreeSurfer#FreeSurfer_installation_on_Linux_.3D|installing]] and [[FreeSurfer#Running_FreeSurfer|running]] FreeSurfer and on using our [[FreeSurfer#Extracting_a_white_matter_segmentation_to_use_with_itkGray|FreeSurfer =&gt; ItkGray conversion tool]]. 
-
-=== [[Segementation-FSL-Pipeline|Preparing for Segmentation with FSL]]  ===
-
-Follow the steps on the [[Segementation-FSL-Pipeline|gray/white segmentation pre-processing pipeline ]] prior to segmenting with [[ItkGray]]. This pre-processing pipeline generates an initial segmentation of the white matter, the CSF, and subcortical gray matter, including labels for each of these classifications. 
-
-The pre-processing uses FSL tools; the following tools must be on your (linux) path: 
-
-*[http://www.fmrib.ox.ac.uk/fsl/first/index.html '''FIRST'''] (FMRIB's Integrated Registration and Segmentation Tool) - which uses mesh models trained with a large amount of rich hand-segmented training data to segment subcortical brain structures. 
-*[http://www.fmrib.ox.ac.uk/fsl/bet2/index.html '''BET'''] (Brain Extraction Tool) - segments brain from non-brain in structural and functional data, and models skull and scalp surfaces. 
-*[http://www.fmrib.ox.ac.uk/fsl/fast/index.html '''FAST'''] (FMRIB's Automated Segmentation Tool) - performs the actual brain segmentation into different tissue types and bias field correction.
-
-We also use a Matlab script: 
-
-*'''mrGrayConvertFirstToClass''' - This script generates an initial segmentation from the FIRST and FAST outputs. It also coats the cortex with a layer of CSF and creates a label file (*.lbl) which contains the labels for the tissue types (CSF, right white, etc.).
-
-=== Segmenting with [[ItkGray]]  ===
-
-[[Image:T1 class.jpg|thumb|right|T1 class.jpg]] 
-
-We use [[ItkGray]] for gray/white matter segmentation. This program was developed by Bob Dougherty based on [http://www.itksnap.org/ ITKSnap]. 
-
-*Instructions on [http://white.stanford.edu/newlm/index.php/Software#ITKGray downloading and installing ITKGray for Linux or Windows machines] are in the [[Software|Software page]]. 
-*An overview of ITKGray can be found on the [[ItkGray|ItkGray page]].
-
-=== [[MrGray-Retired|mrGray: (Retired)]]  ===
-
-For many years we used [[MrGray-Retired|mrGray]] to segment gray/white and to visualize 3D brains. That program has been replaced by [[ItkGray]]. <br> 
-
-= [[Alignment]]  =
-
-There are several methods for aligning [[Functional]] or [[DTI]] data to the anatomical reference volume. The [[Alignment]] page is a gateway to these methods. 
-
-= [[Mesh|Meshes]]  =
-
-The [[Mesh]] page contains information for creating, smoothing, and displaying 3-dimensional reconstructions of the cortical surface. 
+The [Mesh](https://github.com/vistalab/vistasoft/wiki/Mesh) page contains information for creating, smoothing, and displaying 3-dimensional reconstructions of the cortical surface. 
 
 We use these meshes routinely to interact with data in both [[MrVista]] and [[MrDiffusion]]. 
 
