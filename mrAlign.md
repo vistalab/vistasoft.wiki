@@ -4,7 +4,7 @@
 
 [1. check Inplane to Functional Alignment](#Inplane-Functional Alignment)
 
-<p>2. [rxAlign Walkthrough](#rxAlign)
+<p>[2.rxAlign Walkthrough](#rxAlign)
 
 
 
@@ -36,8 +36,6 @@ The assumption is that you have collected images of anatomical slices that have 
 
 
 
-
-## <a name="rxAlign"></a> rxAlign Walkthrough
 
 ## <a name="rxAlign"></a> rxAlign Walkthrough
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
