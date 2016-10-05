@@ -1,4 +1,6 @@
-**rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume.
+##**Overview**
+
+**rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume anatomy.
 
 
 
@@ -9,25 +11,26 @@
 
 
 <a name="Inplane-Functional Alignment"></a> 
-<p>Check your inplanes and functionals have the same prescription
+
+##**Check your inplanes and functionals have the same prescription.**  
+
 
 
 The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 
-![](images/rxAlign/checkInplaneFunctionAlign.png)
+[[images/rxAlign/checkInplaneFunctionAlign.png]]
 
 
+ 
+# rxAlign Walkthrough
+<a name="rxAlign"></a> 
+  
+This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file). To start rxAlign, type rxAlign at the matlab command prompt, or select *Edit | Edit/View Alignment* from a mrVista window..
+
+      rxALign
 
 
-
-
-
-<p>
-<a name="rxAlign"></a> rxAlign Walkthrough
-This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file).
-<p>To start rxAlign:
-</p><p>1)      Type <strong class="selflink">rxAlign</strong> at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
-</p><p>2)      Four figures will open on screen: a CONTROL figure at top, a PRESCRIPTION (Rx) figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
+Four figures will open on screen: a *CONTROL* figure at top, a *PRESCRIPTION (Rx)* figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
 </p>
 ![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Full_Screen.png)
 
@@ -167,7 +170,7 @@ If you just want to save the alignment settings without saving it as the main al
 
 <p>The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job<p>
 
-![](https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.jpg)
+[[https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.jpg]]
 
 <p>After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.</div></div></div>
 <p>This is by far the trickiest and most subjective step. Some people don't appear to  do this step at all, as they can live with the alignment quality that results from automatic alignment. However, other research questions require the better alignment than typically results from automatic alignment alone. In my experience, good manual alignment can buy you an improvement in alignment of anywhere from 1-5mm over an automatic alignment alone, although the price is the time you put into trying to develop an "eye" for alignments, and the uncertainty of knowing that you are relying on a manual, subjective component to your alignment process. --<a href="/group/vista/cgi-bin/wiki/index.php?title=User:Davie&amp;action=edit&amp;redlink=1" class="new" title="User:Davie (page does not exist)">Davie</a> 18:35, 4 February 2009 (PST)
