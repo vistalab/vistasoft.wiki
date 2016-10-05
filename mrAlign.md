@@ -8,22 +8,7 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## <a name="Inplane-Functional Alignment"></a> Check Inplanes
-
+## <a name="Inplane-Functional Alignment"></a> 
 <p>Check your inplanes and functionals have the same prescription
 
 
