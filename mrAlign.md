@@ -36,24 +36,32 @@ Four figures will open on screen: a *CONTROL* figure at top, a *PRESCRIPTION (Rx
 
 <p><br />
 The Control figure contains controls for setting a <a href="http://en.wikipedia.org/wiki/Affine_transform" class="external text" rel="nofollow">4x4 affine transformation</a> which can be applied to the volume anatomy (vAnatomy) to produce the inplane prescription. The Rx figure shows where on the vAnatomy the prescription lies. The Prescribed Slice figure shows an an interpolated slice from the vAnatomy, after the transformation has been applied. The Reference Slice figure shows the equivalent slice from the inplane anatomies.
-</p><p>The goal of the alignment is to make the interpolated slice as much like the reference slice as possible.
+
+
+
+
+
 </p><p>In addition, if a screen save image is available for the session, a fifth figure opens with the screen save image:
 </p>
 
 ![](https://github.com/vistalab/vistasoft/wiki/images/750px-RxAlign_Screen_Save.png)
 
 
-<p><br />
-3)      If you don’t have a screen save available, go ahead to step 4. Otherwise, use the screen save as a guide for an initial alignment:
-</p><p>a)      Use the orientation radio buttons in the Rx figure to match the orientation shown on the screen save.
-</p><p>b)      Use the slice slider in the Rx figure to page to a slice in the Rx figure that matches that shown in the screen save.
-</p><p>c)      Use the Translation sliders, to the right of the mrRx control figure, to adjust the up/down, anterior/posterior, and left/right locations of the prescription to match the center shown on the screen save. You can also recenter the Rx by clicking directly on the axes in the Rx window – the new center of the Rx will be where you clicked.
-</p><p>d)      Use the Rotation sliders, in the center of the mrRx control figure, to approximate the angle shown on the screen save.
+mrRx sliders
+
+The goal of the alignment is to make the interpolated slice as much like the reference slice as possible.  This is generally done by getting a close alignment manually and then applying an algorithm.  The hand alignment is done using the sliders in the control window.  Many of the sliders are fairly straightforward to understand, and their <b>units (mm/deg)</b> are clearly marked. You can <b>adjust the step size</b> for the various sliders, which is helpful as you move from farther (larger steps) to closer (smaller steps) to a good alignment. Try to play around with all of them until you understand how each one works, and you feel like looking at a particular mismatch between inplane and volume, you would know which sliders to manipulate to get the alignment closer to ideal.
+
+There are also three <b>flip check boxes</b> on the right-hand edge of the mrRx window.
+</p><p>The more confusing sliders include the three <b>rotation sliders</b> in the central panel. Some of their effects are fairly counterintuitive if you are just adjusting rotation slider values and looking at the Reference slice and Prescribed slice images alone. We recommend that you also see how changes in the rotation slider values affect the <b>mrRx Prescription on Volume</b> image (the one with the slice prescription depicted as colored lines).
+
+
+
 </p><p>e)      When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.
 </p><p>f)       Close the Screen Save and Rx figures.
 </p><p>4)      Open the Prescribed and Reference Slice figures. Use the translation and rotation sliders to get a coarse alignment, such that the same features (sulci, cerebellum, skull) are visible in the same interpolated and reference slices. You can use the Rx Slice slider, to the left of the control figure, to select the slices to compare. The Slider Step slider controls the size which the rotation and translation sliders change when you click on each slider (you can manually enter amounts for arbitrary precision).
 </p><p>a)      You can use the Rx Slice slider, to the left of the control figure, to select the slices to compare. The Slider Step slider controls the size which the rotation and translation sliders change when you click on each slider (you can manually enter amounts for arbitrary precision). The ‘Nudge In’  and ‘Nudge Out’ buttons apply a slight translation along the axis connecting the center of the first and last slices of the prescription. The size of the nudge is also determined by the Slider Step slider.
-</p><p>b)      If you find that the prescription goes in the opposite order of the reference slices—e.g., the first prescribed slice is the most medial,but the first reference slice is the most lateral—you can select ‘Edit’ | ‘Flip Slice Order’ to set a rough flip in the order. You may need to translate the prescription back, though.
+
+
 </p><p>5)      When the same features are visible in each slice, select the menu option ‘Window’ | ‘Open Rx/Ref Comparison Window’. A new figure will open up to the lower left:
 </p><p>This figure allows you to overlay the reference and prescribed slices. Three  visualizations are possible: showing the prescibed slice in red and the reference slice in blue-green, such that high overlap appears gray; showing a color-coded image of the prescribed minus the reference slice; and showing a checkerboard of alternating tiles of prescribed and reference images. These can be selected with the popup at the bottom of the figure. In addition a correlation measure, and root-mean-squared error, are shown between to the two slices. Making the slices similar entails finding a local maximum for the correlation, and a local minimum for the error.
 </p>
@@ -102,10 +110,7 @@ If you just want to save the alignment settings without saving it as the main al
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=7" title="Edit section: Before you start your own alignments">edit</a>]</span> <span class="mw-headline" id="Before_you_start_your_own_alignments"> Before you start your own alignments </span></h3>
 <p>One of the first things you should do before you begin is take a look at some well aligned brains in order to <b>get a sense of what a good alignment is</b>. You can find examples of alignments that we think are especially good <a href="http://vpnl/internal/wiki/index.php/User:Alina#Alignment" class="external text" rel="nofollow">here</a>.
 </p>
-<h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=8" title="Edit section: mrRx sliders">edit</a>]</span> <span class="mw-headline" id="mrRx_sliders">mrRx sliders</span></h4>
-<p>Many of the sliders are fairly straightforward to understand, and their <b>units (mm/deg)</b> are clearly marked. You can <b>adjust the step size</b> for the various sliders, which is helpful as you move from farther (larger steps) to closer (smaller steps) to a good alignment. Try to play around with all of them until you understand how each one works, and you feel like looking at a particular mismatch between inplane and volume, you would know which sliders to manipulate to get the alignment closer to ideal.
-</p><p>Easy options to miss are the three <b>flip check boxes</b> on the right-hand edge of the mrRx window.
-</p><p>The more confusing sliders include the three <b>rotation sliders</b> in the central panel. Some of their effects are fairly counterintuitive if you are just adjusting rotation slider values and looking at the Reference slice and Prescribed slice images alone. We recommend that you also see how changes in the rotation slider values affect the <b>mrRx Prescription on Volume</b> image (the one with the slice prescription depicted as colored lines).
+
 </p>
 <ul><li> <b>Rotate Axials</b> and the <b>Sag</b> view on the mrRx Prescription on Volume image
 </li><li> <b>Rotate Coronals</b> and the <b>Axi</b> view on the mrRx Prescription on Volume image
@@ -212,10 +217,7 @@ for R = rx.rois
    inSlice = find(round(roiCoords(3,:))==rxSlice);
 end
 %  -------------------------------------------------------
-</pre>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=14" title="Edit section: Caveat emptor / Pay it forward">edit</a>]</span> <span class="mw-headline" id="Caveat_emptor_.2F_Pay_it_forward">Caveat emptor / Pay it forward</span></h3>
-<p>Talk to people, think about what you typically do (particularly after you've got several alignments under your belt). What is suggested here and what you'll do in real life might be very different, particularly as different research questions can tolerate different amounts of alignment inaccuracy, and as individual researchers develop their own preferences and potentially write new tools. Finally, pay it forward and <b>update the wiki</b>. If you are reading these directions, you are benefiting from someone else's work -- if you can contribute a clarification (especially references and images!), improvement, or at least a useful alternative or handy tool to know about, you will have repaid your debt in full&nbsp;:)
-</p>
+
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=15" title="Edit section: Alignment rumors and lore">edit</a>]</span> <span class="mw-headline" id="Alignment_rumors_and_lore">Alignment rumors and lore</span></h3>
 <p>Bob has proposed a whole-brain scan that can be taken in the same amount of time as a standard inplane, and that may have a chance of better automatic alignment success to the volume anatomy (since both are images of the whole brain). However, if you are conducting an experiment with a surface coil, the whole-brain alignment scan is going to have some pretty gnarly low-level image value differences from the volume anatomy. In the single attempt I tried to use a whole-brain alignment scan taken during a surface coil fMRI session to align automatically to a volume anatomy scan, but the alignment was very off (way worse than MI for aligning inplane-&gt;volume).
 </p><p>Of interest is the current <a href="http://white/newlm/index.php/Whole-brain_Alignment" class="external text" rel="nofollow">wiki section on whole-brain alignment</a>.
@@ -242,14 +244,7 @@ end
 </li></ul>
 
 
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=1" title="Edit section: Getting started">edit</a>]</span> <span class="mw-headline" id="Getting_started"> Getting started </span></h3>
-<p>
-<p>To start rxAlign, type
-</p>
-<pre>rxAlign
-</pre>
-<p>at the matlab prompt, or select <b>Edit</b> | <b>Edit/View Alignment</b> from a mrVista window.
-</p>
+
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=2" title="Edit section: Background about mrRx">edit</a>]</span> <span class="mw-headline" id="Background_about_mrRx"> Background about mrRx </span></h3>
 <p><a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> (for “mister prescribe”) is a Matlab tool for applying a slice prescription onto an anatomical volume. This slice prescription can be described mathematically as a <a href="http://en.wikipedia.org/wiki/Affine_transformation" class="external text" rel="nofollow">4x4 affine transformation matrix</a>. This matrix maps between coordinates in the original volume matrix, and a new coordinate space, which we call the "prescription".
 </p><p>In general, this tool doesn't require a second volume to make a prescription: you could test a prescription before going to the scanner, for instance (details for things like this are on the main <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> page). However, when you call <b>rxAlign</b>, you are specifically trying to make a prescription that matches the <a href="/group/vista/cgi-bin/wiki/index.php/Inplane" title="Inplane">Inplane</a> anatomies for your <a href="/group/vista/cgi-bin/wiki/index.php/MrVista" title="MrVista">mrVista</a> session.
