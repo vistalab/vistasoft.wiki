@@ -6,9 +6,8 @@
 
 <p>[2.rxAlign Walkthrough](#rxAlign)
 
-
-
-## <a name="Inplane-Functional Alignment"></a> 
+<p>
+<a name="Inplane-Functional Alignment"></a> 
 <p>Check your inplanes and functionals have the same prescription
 
 
