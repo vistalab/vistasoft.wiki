@@ -10,7 +10,7 @@
 
 
 
-<a name="Inplane-Functional Alignment"></a> 
+<a name="Inplane-Functional Alignment"></a>
 
 ##**Check your inplanes and functionals have the same prescription.**  
 
@@ -18,23 +18,34 @@
 
 The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 
-[[images/rxAlign/checkInplaneFunctionAlign.png]]
+![](images/rxAlign/checkInplaneFunctionAlign.png)
 
 
- 
+
 # rxAlign Walkthrough
-<a name="rxAlign"></a> 
-  
+<a name="rxAlign"></a>
+
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file). To start rxAlign, type rxAlign at the matlab command prompt, or select *Edit | Edit/View Alignment* from a mrVista window..
 
       rxALign
 
 
-Four figures will open on screen: a *CONTROL* figure at top, a *PRESCRIPTION (Rx)* figure to the middle-left of the screen, a PRESCRIBED SLICE figure in the center, and a REFERENCE SLICE figure to the middle-right.
-</p>
-![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Full_Screen.png)
+Four figures will open on screen.
 
-<p><br />
+![](images/rxAlign/rxAlignGui.png)
+
+
+The top figure title mrRx, allows you to search for and save a tranform which brings your inplanes into alignment with the volume.  The bottom left figure, labeled mrRx prescription on volume, shows a slice prescription (red lines) on your volume anatomy.  Adjusting the sliders in the mrRx window moves the slice prescription around.  The bottom center figure (labeled mrRx Prescribed Slice) shows what an inplane given the slice prescription would look like.  The inplane chosen corresponds to the yellow line in the mRx Prescription window.  The bottom right window labeled mrRx reference slice, shows the corresponding inplane from your data.  
+
+In brief, you use the manual controls in the mrRx window to adjust the prescription until the mrRx Prescribed and Reference slices look as similar as possible.  Then an automatic alignment algorithm is employed to fine tune the alignment.  Once an acceptable alignment is achieved it is saved for use by mrVista.
+
+
+mrRx controls
+
+
+![](images/rxAlign/mrRxWindow.png)
+
+
 The Control figure contains controls for setting a <a href="http://en.wikipedia.org/wiki/Affine_transform" class="external text" rel="nofollow">4x4 affine transformation</a> which can be applied to the volume anatomy (vAnatomy) to produce the inplane prescription. The Rx figure shows where on the vAnatomy the prescription lies. The Prescribed Slice figure shows an an interpolated slice from the vAnatomy, after the transformation has been applied. The Reference Slice figure shows the equivalent slice from the inplane anatomies.
 
 
