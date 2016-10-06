@@ -6,7 +6,7 @@
 
 [1. check Inplane to Functional Alignment](#Inplane-Functional Alignment)
 
-[2. rxAlign Walkthrough](#rxAlign)
+[2. rxAlign Gui](#rxAlignGui)
 
 
 
@@ -23,7 +23,7 @@ The assumption is that you have collected images of anatomical slices that have 
 
 
 # rxAlign Walkthrough
-<a name="rxAlign"></a>
+<a name="rxAlignGui"></a>
 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file). To start rxAlign, type rxAlign at the matlab command prompt, or select *Edit | Edit/View Alignment* from a mrVista window..
 
@@ -46,7 +46,7 @@ mrRx controls
 ![](images/rxAlign/mrRxWindow.png)
 
 
-The Control figure contains controls for setting a <a href="http://en.wikipedia.org/wiki/Affine_transform" class="external text" rel="nofollow">4x4 affine transformation</a> which can be applied to the volume anatomy (vAnatomy) to produce the inplane prescription. The Rx figure shows where on the vAnatomy the prescription lies. The Prescribed Slice figure shows an an interpolated slice from the vAnatomy, after the transformation has been applied. The Reference Slice figure shows the equivalent slice from the inplane anatomies.
+T
 
 
 
@@ -146,7 +146,7 @@ If you just want to save the alignment settings without saving it as the main al
 <h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=10" title="Edit section: Alignment Settings">edit</a>]</span> <span class="mw-headline" id="Alignment_Settings">Alignment Settings</span></h4>
 <p>After you open RxAlign, you will have a list of different settings in the top left corner (add examples here).
 </p>
-<ul><li> Saving issues: xform settings (will just save to mrRx GUI list of alignments), mrVista alignment, dangers of forgetting / being confused between multiple alignments. When you are trying to save a finished alignment, you should always choose to save it as a mrVista alignment. If you want to finish an alignment at a later date and save your settings, you should choose to save your rxAlign settings?? [<b>Alina</b>]
+
 </li><li><b>Retrieve</b>: Make sure you highlight the setting you would like to use and then select retrieve.  
 </li><li><b>Store</b>: Once you have completed your alignment to your satisfaction, you should select store and a new alignment will be added as a setting. [Alina]
 </li><li><b>Delete</b>: In addition to storing alignments, anytime you use any fine or coarse alignments like Point Alignment or Mutual Information, this alignment will be stored in the settings. Make sure to erase any unnecessary settings by highlighting and deleting.
@@ -284,3 +284,5 @@ than from the header information, select:
 </pre>
 <p>These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex). Also note that by default, the code compensates for intensity gradients. This and other parameters can be adjusted by invoking the command (<b>rxFineMutualInf</b>) from the command line.
 </p>
+
+he Control figure contains controls for setting a <a href="http://en.wikipedia.org/wiki/Affine_transform" class="external text" rel="nofollow">4x4 affine transformation</a> which can be applied to the volume anatomy (vAnatomy) to produce the inplane prescription. The Rx figure shows where on the vAnatomy the prescription lies. The Prescribed Slice figure shows an an interpolated slice from the vAnatomy, after the transformation has been applied. The Reference Slice figure shows the equivalent slice from the inplane anatomies.
