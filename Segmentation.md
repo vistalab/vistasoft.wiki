@@ -85,7 +85,7 @@ Scroll through the slices in each of the three windows using either the arrow ke
 
 Check the 3D mesh. In the 3D window (bottom left), click 'update' to see the 3D mesh.
 
-![](images/segmentation/iTKSnapSegAndMesh.png)
+![](images/segmentation/itkSnapSegAndMesh.png)
 
 
 Annoyingly, sometimes the labels that you turned off show up here. If that's the case, open the label editor and set the unwanted labels' opacity to 0.
