@@ -16,7 +16,7 @@
 
 
 
-The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
+The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  These slices are your inplanes. rxAlign is a tool which finds a trasnformation which aligns the inplanes with a high resolution volume anatomy. This transformation can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 
 ![](images/rxAlign/checkInplaneFunctionAlign.png)
 
