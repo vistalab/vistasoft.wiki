@@ -10,6 +10,10 @@
 
 [3. manual alignment](#manualalignment)
 
+[4. algorithmic alignment](#algorithmicalignment)
+
+[5. checking your alignment](#checkalignment)
+
 <a name="Inplane-Functional Alignment"></a>
 
 ##**Check your inplanes and functionals have the same prescription.**  
@@ -68,22 +72,31 @@ The checkboxes at the far right allow for flips in the three different direction
 
 
 
-</p><p>In addition, if a screen save image is available for the session, a fifth figure opens with the screen save image:
-</p>
+At Lucas, there was a screen save function that would save a dicom image with the prescription on it.  This image could then be put in
 
-![](https://github.com/vistalab/vistasoft/wiki/images/750px-RxAlign_Screen_Save.png)
+sessionname/Raw/Anatomy/SS/
 
+And opened from the menubar at
 
+      Window>Open Screen Save Window
 
+![](images/rxAlign/750px-RxAlign_Screen_Save.png)
 
-
-</p><p>e)      When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.
-</p><p>f)       Close the Screen Save and Rx figures.
-</p><p>4)      Open the Prescribed and Reference Slice figures. Use the translation and rotation sliders to get a coarse alignment, such that the same features (sulci, cerebellum, skull) are visible in the same interpolated and reference slices. You can use the Rx Slice slider, to the left of the control figure, to select the slices to compare. The Slider Step slider controls the size which the rotation and translation sliders change when you click on each slider (you can manually enter amounts for arbitrary precision).
-</p><p>a)      You can use the Rx Slice slider, to the left of the control figure, to select the slices to compare. The Slider Step slider controls the size which the rotation and translation sliders change when you click on each slider (you can manually enter amounts for arbitrary precision). The ‘Nudge In’  and ‘Nudge Out’ buttons apply a slight translation along the axis connecting the center of the first and last slices of the prescription. The size of the nudge is also determined by the Slider Step slider.
+....replace this with a better image....
 
 
-</p><p>5)      When the same features are visible in each slice, select the menu option ‘Window’ | ‘Open Rx/Ref Comparison Window’. A new figure will open up to the lower left:
+
+
+
+
+ When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.
+
+
+
+
+
+
+ When the same features are visible in each slice, select the menu option ‘Window’ | ‘Open Rx/Ref Comparison Window’. A new figure will open up to the lower left:
 </p><p>This figure allows you to overlay the reference and prescribed slices. Three  visualizations are possible: showing the prescibed slice in red and the reference slice in blue-green, such that high overlap appears gray; showing a color-coded image of the prescribed minus the reference slice; and showing a checkerboard of alternating tiles of prescribed and reference images. These can be selected with the popup at the bottom of the figure. In addition a correlation measure, and root-mean-squared error, are shown between to the two slices. Making the slices similar entails finding a local maximum for the correlation, and a local minimum for the error.
 </p>
 
