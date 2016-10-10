@@ -8,7 +8,7 @@
 
 [2. rxAlign Gui](#rxAlignGui)
 
-
+[3. manual alignment](#manualalignment)
 
 <a name="Inplane-Functional Alignment"></a>
 
@@ -16,13 +16,13 @@
 
 
 
-The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  These slices are your inplanes. rxAlign is a tool which finds a trasnformation which aligns the inplanes with a high resolution volume anatomy. This transformation can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
+The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 
 ![](images/rxAlign/checkInplaneFunctionAlign.png)
 
 
 
-# rxAlign Walkthrough
+# rxAlign GUI
 <a name="rxAlignGui"></a>
 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file). To start rxAlign, type rxAlign at the matlab command prompt, or select *Edit | Edit/View Alignment* from a mrVista window..
@@ -40,14 +40,30 @@ The top figure title mrRx, allows you to search for and save a tranform which br
 In brief, you use the manual controls in the mrRx window to adjust the prescription until the mrRx Prescribed and Reference slices look as similar as possible.  Then an automatic alignment algorithm is employed to fine tune the alignment.  Once an acceptable alignment is achieved it is saved for use by mrVista.
 
 
-mrRx controls
+# mrRx controls
 
 
 ![](images/rxAlign/mrRxWindow.png)
 
 
-T
+The left-most panel contains a list of default and stored alignments.  The other 4 panels have controls for manually aligning the inplanes to the volumes. These are fairly easily understood by adjusting them and watching the affect on the slices in the prescription on volume window and the interpolated slice. A brief summary:
 
+the rxSlice slider changes which slice is currently being interpolated and compared.  the current slice is highlighted in yellow in the rxPrescription on volume window.  
+
+
+.....rxPrescription image here ....
+
+Rot/trans step adjusts how far the interpolated inplane will move when adjusting the slider one step.  
+
+The rotation and translation sliders do what they say.  
+
+The checkboxes at the far right allow for flips in the three different directions.  
+
+
+
+
+# manual alignment
+<a name="manualalignment"></a>
 
 
 
@@ -58,12 +74,6 @@ T
 ![](https://github.com/vistalab/vistasoft/wiki/images/750px-RxAlign_Screen_Save.png)
 
 
-mrRx sliders
-
-The goal of the alignment is to make the interpolated slice as much like the reference slice as possible.  This is generally done by getting a close alignment manually and then applying an algorithm.  The hand alignment is done using the sliders in the control window.  Many of the sliders are fairly straightforward to understand, and their <b>units (mm/deg)</b> are clearly marked. You can <b>adjust the step size</b> for the various sliders, which is helpful as you move from farther (larger steps) to closer (smaller steps) to a good alignment. Try to play around with all of them until you understand how each one works, and you feel like looking at a particular mismatch between inplane and volume, you would know which sliders to manipulate to get the alignment closer to ideal.
-
-There are also three <b>flip check boxes</b> on the right-hand edge of the mrRx window.
-</p><p>The more confusing sliders include the three <b>rotation sliders</b> in the central panel. Some of their effects are fairly counterintuitive if you are just adjusting rotation slider values and looking at the Reference slice and Prescribed slice images alone. We recommend that you also see how changes in the rotation slider values affect the <b>mrRx Prescription on Volume</b> image (the one with the slice prescription depicted as colored lines).
 
 
 
