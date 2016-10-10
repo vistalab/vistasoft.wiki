@@ -97,13 +97,15 @@ And opened from the menubar at
 <a name="algorithmicalignment"></a>
 
 Other, more automated alignments are available: the Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
-</p><p><a href="http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1" class="external text" rel="nofollow">Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volumes. Magn Reson Med. 43(5):705-15.</a>.
-</p><p>The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see
-the <b>spm_coreg</b> function in SPM2, which cites the following papers: <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a>
-<a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a>.
-</p><p>8)      To save the alignment, select
-</p>
-<pre>File &gt;&gt; Save… &gt;&gt; mrVista alignment
+
+ "http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1"
+Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volumes. Magn Reson Med. 43(5):705-15.
+
+The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see
+the <b>spm_coreg</b> function in SPM2
+ To save the alignment, select
+
+<File &gt;&gt; Save… &gt;&gt; mrVista alignment
 
 
 
