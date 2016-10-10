@@ -93,6 +93,31 @@ And opened from the menubar at
 
 
 
+# Algorithmic Alignment
+<a name="algorithmicalignment"></a>
+
+Other, more automated alignments are available: the Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
+</p><p><a href="http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1" class="external text" rel="nofollow">Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volumes. Magn Reson Med. 43(5):705-15.</a>.
+</p><p>The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see
+the <b>spm_coreg</b> function in SPM2, which cites the following papers: <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a>
+<a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a>.
+</p><p>8)      To save the alignment, select
+</p>
+<pre>File &gt;&gt; Save… &gt;&gt; mrVista alignment
+
+
+
+
+
+
+# Check Alignment
+
+<a name="check Alignment"></a>
+
+
+
+
+
 
 
 
@@ -117,14 +142,7 @@ And opened from the menubar at
 </p><p>e)      Switch to another slice, and add more corresponding points (you can do a series of even slices followed by a series of odd slices). It’s a good idea to select points in early, middle, and late slices in the inplanes, to avoid have the alignment be close for one area, but get progressively worse away from that region.
 </p><p>f)       Store the prescription settings, using the ‘Store’ button, before computing the from-points alignment.
 </p><p>g)      Select <b>Alignment</b> | <b>Fine</b> | <b>From Selected Points</b>. A new alignment will be created, and stored under the name <b>Point Alignment.</b> Feedback will be provided on the amount of error between each point and the computed ideal point. If one point has a much higher error than the other points, it was likely poorly chosen (the points on the reference and prescribed slices don’t really correspond). You can delete the points using ‘Edit’ | ‘Points’ | ‘Delete Points’ &lt;Ctrl-D&gt;. A good alignment has an error of less than 1 for all points.
-</p><p>7)      Other, more automated alignments are available: the Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
-</p><p><a href="http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1" class="external text" rel="nofollow">Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volumes. Magn Reson Med. 43(5):705-15.</a>.
-</p><p>The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see
-the <b>spm_coreg</b> function in SPM2, which cites the following papers: <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a>
-<a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a> <a href="/group/vista/cgi-bin/wiki/index.php?title=Template:Ref&amp;action=edit&amp;redlink=1" class="new" title="Template:Ref (page does not exist)">Template:Ref</a>.
-</p><p>8)      To save the alignment, select
-</p>
-<pre>File &gt;&gt; Save… &gt;&gt; mrVista alignment
+</p><p>7)      
 </pre>
 <p>If you are saving over a previous alignment, you will want to re-install the segmentation using the menu
 </p>
@@ -170,9 +188,7 @@ If you just want to save the alignment settings without saving it as the main al
 <p>After you open RxAlign, you will have a list of different settings in the top left corner (add examples here).
 </p>
 
-</li><li><b>Retrieve</b>: Make sure you highlight the setting you would like to use and then select retrieve.  
-</li><li><b>Store</b>: Once you have completed your alignment to your satisfaction, you should select store and a new alignment will be added as a setting. [Alina]
-</li><li><b>Delete</b>: In addition to storing alignments, anytime you use any fine or coarse alignments like Point Alignment or Mutual Information, this alignment will be stored in the settings. Make sure to erase any unnecessary settings by highlighting and deleting.
+ In addition to storing alignments, anytime you use any fine or coarse alignments like Point Alignment or Mutual Information, this alignment will be stored in the settings. Make sure to erase any unnecessary settings by highlighting and deleting.
 </li></ul>
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=11" title="Edit section: Initial coarse alignment">edit</a>]</span> <span class="mw-headline" id="Initial_coarse_alignment">Initial coarse alignment</span></h3>
 <p>This is likely the first thing you will do in adjusting your alignment. Open a saved screen shot of your prescription (if it exists). From the mrRx window, go to <b>Window -&gt; Open Screen Save Window</b>
@@ -212,8 +228,7 @@ If you just want to save the alignment settings without saving it as the main al
 [[https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.jpg]]
 
 <p>After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.</div></div></div>
-<p>This is by far the trickiest and most subjective step. Some people don't appear to  do this step at all, as they can live with the alignment quality that results from automatic alignment. However, other research questions require the better alignment than typically results from automatic alignment alone. In my experience, good manual alignment can buy you an improvement in alignment of anywhere from 1-5mm over an automatic alignment alone, although the price is the time you put into trying to develop an "eye" for alignments, and the uncertainty of knowing that you are relying on a manual, subjective component to your alignment process. --<a href="/group/vista/cgi-bin/wiki/index.php?title=User:Davie&amp;action=edit&amp;redlink=1" class="new" title="User:Davie (page does not exist)">Davie</a> 18:35, 4 February 2009 (PST)
-</p>
+
 <ul><li> <a href="/group/vista/cgi-bin/wiki/index.php/RxAlign#rxAlign_Walkthrough" title="RxAlign">Point alignment</a> is an option.<b> Point alignment works best when you are pretty close to a good alignment. It should always be your last step.</b>
 <ul><li>It is important to pick clear and reproducible points whenever you are using this feature. <b>T-junctions</b> in the gray matter are usually the most point-like structure in the brain.
 </li><li>Choosing points is also easier and more accurate when you <b>zoom in</b> on a brain section.
@@ -252,16 +267,7 @@ for R = rx.rois
 end
 %  -------------------------------------------------------
 
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=15" title="Edit section: Alignment rumors and lore">edit</a>]</span> <span class="mw-headline" id="Alignment_rumors_and_lore">Alignment rumors and lore</span></h3>
-<p>Bob has proposed a whole-brain scan that can be taken in the same amount of time as a standard inplane, and that may have a chance of better automatic alignment success to the volume anatomy (since both are images of the whole brain). However, if you are conducting an experiment with a surface coil, the whole-brain alignment scan is going to have some pretty gnarly low-level image value differences from the volume anatomy. In the single attempt I tried to use a whole-brain alignment scan taken during a surface coil fMRI session to align automatically to a volume anatomy scan, but the alignment was very off (way worse than MI for aligning inplane-&gt;volume).
-</p><p>Of interest is the current <a href="http://white/newlm/index.php/Whole-brain_Alignment" class="external text" rel="nofollow">wiki section on whole-brain alignment</a>.
-</p><p><br />
-</p>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=16" title="Edit section: Assessing motion correction alignment quality">edit</a>]</span> <span class="mw-headline" id="Assessing_motion_correction_alignment_quality">Assessing motion correction alignment quality</span></h3>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=17" title="Edit section: Functional-&amp;gt;Inplane alignment">edit</a>]</span> <span class="mw-headline" id="Functional-.3EInplane_alignment">Functional-&gt;Inplane alignment</span></h3>
-<p>its called "coregistration" in spm.  you might find a coreg.m file in SPM2 or SPM5 directory, if not i have a copy of spm2 coreg.m and can send it to you on Mon.
-</p>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=18" title="Edit section: Reinstalling Alignment">edit</a>]</span> <span class="mw-headline" id="Reinstalling_Alignment">Reinstalling Alignment</span></h3>
+<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=15" title="Edit section: Alignment rumors and lore">edit</a>]</span> <span  id="Reinstalling_Alignment">Reinstalling Alignment</span></h3>
 <p>If you have to re-save a new alignment for a subject, there are several steps you need to take:
 </p>
 <ol>
