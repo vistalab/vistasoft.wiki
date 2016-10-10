@@ -114,7 +114,7 @@ the <b>spm_coreg</b> function in SPM2
 
 # Check Alignment
 
-<a name="check Alignment"></a>
+<a name="checkalignment"></a>
 
 
 
