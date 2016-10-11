@@ -1,32 +1,24 @@
-##**Overview**
-
-**rxAlign** is a script that calls the [**mrRX**](https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m) tool to align inplane anatomicals to a volume anatomy.
 
 
 
-[1. check Inplane to Functional Alignment](#Inplane-Functional Alignment)
+= Overview =
 
-[2. rxAlign Gui](#rxAlignGui)
 
-[3. manual alignment](#manualalignment)
 
-[4. algorithmic alignment](#algorithmicalignment)
+rxAlign is a script that calls the [https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m mrRx] tool to align inplane anatomicals to a volume anatomy.
 
-[5. checking your alignment](#checkalignment)
 
-<a name="Inplane-Functional Alignment"></a>
-
-##**Check your inplanes and functionals have the same prescription.**  
+==Check your inplanes and functionals have the same prescription.==
 
 
 
 The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
 
-![](images/rxAlign/checkInplaneFunctionAlign.png)
+[[images/rxAlign/checkInplaneFunctionAlign.png]]
 
 
 
-# rxAlign GUI
+= rxAlign GUI =
 <a name="rxAlignGui"></a>
 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file). To start rxAlign, type rxAlign at the matlab command prompt, or select *Edit | Edit/View Alignment* from a mrVista window..
@@ -36,7 +28,7 @@ This guide assumes that the  current directory in matlab is the session director
 
 Four figures will open on screen.
 
-![](images/rxAlign/rxAlignGui.png)
+[[images/rxAlign/rxAlignGui.png]]
 
 
 The top figure title mrRx, allows you to search for and save a transform which brings your inplanes into alignment with the volume.  The bottom left figure, labeled mrRx prescription on volume, shows a slice prescription (red lines) on your volume anatomy.  Adjusting the sliders in the mrRx window moves the slice prescription around.  The bottom center figure (labeled mrRx Prescribed Slice) shows what an in  plane given the slice prescription would look like.  The inplane chosen corresponds to the yellow line in the mRx Prescription window.  The bottom right window labeled mrRx reference slice, shows the corresponding inplane from your data.  
@@ -47,7 +39,7 @@ In brief, you use the manual controls in the mrRx window to adjust the prescript
 # mrRx controls
 
 
-![](images/rxAlign/mrRxWindow.png)
+[[images/rxAlign/mrRxWindow.png]]
 
 
 The left-most panel contains a list of default and stored alignments.  The other 4 panels have controls for manually aligning the inplanes to the volumes. These are fairly easily understood by adjusting them and watching the affect on the slices in the prescription on volume window and the interpolated slice. A brief summary:
@@ -55,8 +47,7 @@ The left-most panel contains a list of default and stored alignments.  The other
 the rxSlice slider changes which slice is currently being interpolated and compared.  the current slice is highlighted in yellow in the rxPrescription on volume window.  
 
 
-![](images/rxAlign/rxWindows.png)
-
+[[images/rxAlign/rxWindows.png]]
 
 Rot/trans step adjusts how far the interpolated inplane will move when adjusting the slider one step.  
 
@@ -67,8 +58,7 @@ The checkboxes at the far right allow for flips in the three different direction
 
 
 
-# manual alignment
-<a name="manualalignment"></a>
+= manual alignment =
 
 
 
@@ -81,7 +71,7 @@ And opened from the menubar at
 
       Window>Open Screen Save Window
 
-![](images/rxAlign/750px-RxAlign_Screen_Save.png)
+[[images/rxAlign/750px-RxAlign_Screen_Save.png]]
 
 ....replace this with a better image....
 
@@ -94,8 +84,8 @@ And opened from the menubar at
 
 
 
-# Algorithmic Alignment
-<a name="algorithmicalignment"></a>
+= Algorithmic Alignment =
+
 
 Other, more automated alignments are available: the Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
 
