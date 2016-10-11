@@ -118,7 +118,13 @@ the <b>spm_coreg</b> function in SPM2
 
 
 
-
+Comparison methods (mrRx Compare Interp/Ref
+  
+<b>Overlay (red/blue)</b>: Here it is helpful to adjust the amount of red and blue contributed from each image by adjusting the <b>Rx alpha</b> and <b>Ref alpha</b> sliders until you can make out the outlines of both brains.
+</li><li> <b>Thresholded Overlay </b>: This is one of my favorites as the different images seem easier to see than in the default method of red/blue overlay. I adjust the <b>Ref alpha</b> downwards (so that the red heat map starts to reveal more and more brain underneath. I dial the alpha down until I just start to see outlines of sulci and ventricles, and then all I have to do is try to match up the outlines.
+ <b>Checkerboard</b>: The usefulness of this method relies you your finding a slice where the checkerboards split some kind of outline (e.g., a long sulcus), such that you can try to match up the trajectory of the line across the different images. You can also make the checkerboard checks larger by editing <b>rxCompare case 3</b>: <b>compareImg = regMosaic(A, B, 10)</b> (change the third number to a smaller number like 5.
+</li><li> <b>Subtract</b>: Before interpreting this map, make sure you have chosen in, in the mrRx Compare Interp/Ref window, <b>Comparison Prefs-&gt; Use mrAlign Intensity Correction</b>, otherwise you will mostly be seeing intensity inhomogeneity regions, not regions of misalignment.
+</li><li> <b>Correlation [R] values</b>: If you have trained your eye well to know what a good alignment looks like (e.g., by trying many yourself and looking at many examples), you can safely ignore this number. There does not seem to be a value at which you can rest assured you have a good alignment, correlations vary from alignment to alignment, and the number may actually go down if you have a good brain alignment (e.g., if the skull misalignment then becomes large). <i>Trust your eye, not this number</i>.
 
 
 
@@ -156,35 +162,23 @@ If you just want to save the alignment settings without saving it as the main al
 <pre>File &gt;&gt; Save... &gt;&gt; mrRx Settings
 </pre>
 <p>This will create a file <b>mrRxSettings.mat</b> in the current directory, containing a list of all alignment settings.
-</p><p><br />
-</p>
-<h2><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=6" title="Edit section: User tips on achieving a good Inplane-&amp;gt;Volume alignment">edit</a>]</span> <span class="mw-headline" id="User_tips_on_achieving_a_good_Inplane-.3EVolume_alignment"> User tips on achieving a good Inplane-&gt;Volume alignment </span></h2>
-<p>These are suggestions that somewhat duplicate, but reorganize the information written above. The hope is that by making our practices and heuristics explicit, we can more easily make improvements and share them across labs without relying on the somewhat unreliable oral tradition method. So expect these to change (and please suggest changes!) as we share our "best practices" with each other. In other words,  <a href="http://en.wikipedia.org/wiki/Caveat_emptor" class="external text" rel="nofollow">caveat emptor</a>.
-</p>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=7" title="Edit section: Before you start your own alignments">edit</a>]</span> <span class="mw-headline" id="Before_you_start_your_own_alignments"> Before you start your own alignments </span></h3>
-<p>One of the first things you should do before you begin is take a look at some well aligned brains in order to <b>get a sense of what a good alignment is</b>. You can find examples of alignments that we think are especially good <a href="http://vpnl/internal/wiki/index.php/User:Alina#Alignment" class="external text" rel="nofollow">here</a>.
-</p>
 
-</p>
-<ul><li> <b>Rotate Axials</b> and the <b>Sag</b> view on the mrRx Prescription on Volume image
-</li><li> <b>Rotate Coronals</b> and the <b>Axi</b> view on the mrRx Prescription on Volume image
-</li><li> <b>Rotate Sagittals</b> and the <b>Cor</b> view on the mrRx Prescription on Volume image
-</li></ul>
-<h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=9" title="Edit section: Training your eye to &quot;see&quot; a good alignment">edit</a>]</span> <span class="mw-headline" id="Training_your_eye_to_.22see.22_a_good_alignment">Training your eye to "see" a good alignment</span></h4>
-<p>These are just tips to start with, it's likely they won't work for everyone and that there will be many better methods out there. Basically, the goal is be able to "see" how good the alignment is by viewing the <b>Rx/Ref Comparison Window</b> and seeing how much the brain appears to "move" when you <b>toggle</b> between the Rx and Reference slices for various slices throughout the brain. Make sure to <b>check many different slices</b> along the brain, as the alignment may not be of the same quality throughout all slices. Try also to learn what a "bad" alignment looks like by creating a misalignment and seeing what the consequences are.
-</p><p><b>Toggling</b>: Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
+/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=6" title="Edit section: User tips on achieving a good Inplane-&amp;gt;Volume alignment"
+
+Before you start your own alignments
+
+Training your eye to "see" a good alignment
+
+These are just tips to start with, it's likely they won't work for everyone and that there will be many better methods out there. Basically, the goal is be able to "see" how good the alignment is by viewing the <b>Rx/Ref Comparison Window</b> and seeing how much the brain appears to "move" when you <b>toggle</b> between the Rx and Reference slices for various slices throughout the brain. Make sure to <b>check many different slices</b> along the brain, as the alignment may not be of the same quality throughout all slices. Try also to learn what a "bad" alignment looks like by creating a misalignment and seeing what the consequences are.
+
+ Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
+
 </p><p><b>Zooming</b>: When you are toggling or viewing overlays, it's easy for things that are not the brain (e.g., skull, ears) to distract you. So, we recommend that toggles and overlays are conducted on images zoomed in at least enough so that distracting non-brain elements are cropped out and don't influence your judgement.
-</p>
-<ul><li> In the <b>mrRx</b> slider window, choose from the menu: <b>View -&gt; Figure menus</b>. This will add a bunch more menu options to the window.
+
+ In the <b>mrRx</b> slider window, choose from the menu: <b>View -&gt; Figure menus</b>. This will add a bunch more menu options to the window.
 </li><li> <b>Tools -&gt; Zoom in</b>: Now, when you float your mouse over the <b>Rx/Ref Comparison Window</b>, it should take on the zoom icon (magnifying glass with a plus sign). Click and drag to define a box in which zooming will occur. Right-click to get a zoom context menu (e.g,. Reset to original view; Zoom out).
 </li></ul>
-<p><b>Comparison methods (mrRx Compare Interp/Ref window)</b>: edit <b>rxCompare</b>
-</p>
-<ul><li> <b>Overlay (red/blue)</b>: Here it is helpful to adjust the amount of red and blue contributed from each image by adjusting the <b>Rx alpha</b> and <b>Ref alpha</b> sliders until you can make out the outlines of both brains.
-</li><li> <b>Thresholded Overlay </b>: This is one of my favorites as the different images seem easier to see than in the default method of red/blue overlay. I adjust the <b>Ref alpha</b> downwards (so that the red heat map starts to reveal more and more brain underneath. I dial the alpha down until I just start to see outlines of sulci and ventricles, and then all I have to do is try to match up the outlines.
-</li><li> <b>Checkerboard</b>: The usefulness of this method relies you your finding a slice where the checkerboards split some kind of outline (e.g., a long sulcus), such that you can try to match up the trajectory of the line across the different images. You can also make the checkerboard checks larger by editing <b>rxCompare case 3</b>: <b>compareImg = regMosaic(A, B, 10)</b> (change the third number to a smaller number like 5.
-</li><li> <b>Subtract</b>: Before interpreting this map, make sure you have chosen in, in the mrRx Compare Interp/Ref window, <b>Comparison Prefs-&gt; Use mrAlign Intensity Correction</b>, otherwise you will mostly be seeing intensity inhomogeneity regions, not regions of misalignment.
-</li><li> <b>Correlation [R] values</b>: If you have trained your eye well to know what a good alignment looks like (e.g., by trying many yourself and looking at many examples), you can safely ignore this number. There does not seem to be a value at which you can rest assured you have a good alignment, correlations vary from alignment to alignment, and the number may actually go down if you have a good brain alignment (e.g., if the skull misalignment then becomes large). <i>Trust your eye, not this number</i>.
+
 </li></ul>
 <h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=10" title="Edit section: Alignment Settings">edit</a>]</span> <span class="mw-headline" id="Alignment_Settings">Alignment Settings</span></h4>
 <p>After you open RxAlign, you will have a list of different settings in the top left corner (add examples here).
