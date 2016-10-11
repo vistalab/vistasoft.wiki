@@ -55,7 +55,8 @@ The left-most panel contains a list of default and stored alignments.  The other
 the rxSlice slider changes which slice is currently being interpolated and compared.  the current slice is highlighted in yellow in the rxPrescription on volume window.  
 
 
-.....rxPrescription image here ....
+![](images/rxAlign/rxWindows.png)
+
 
 Rot/trans step adjusts how far the interpolated inplane will move when adjusting the slider one step.  
 
