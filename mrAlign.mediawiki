@@ -10,7 +10,7 @@ The assumption is that you have collected images of anatomical slices that have 
 [[images/rxAlign/checkInplaneFunctionAlign.png]]
 
 = rxAlign GUI =
-<a name="rxAlignGui"></a>
+
 
 This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file). To start rxAlign, type rxAlign at the matlab command prompt, or select *Edit | Edit/View Alignment* from a mrVista window..
 
@@ -74,11 +74,15 @@ And opened from the menubar at
 
 
 
- When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.
+When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.
 
 
 
 = Algorithmic Alignment =
+
+The automatic alignment algorithms can be invoked by using the pull-down menu under Alignment.  If you have put some effort into the manual alignment it is worth saving it before this step as the alignment can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work.   
+
+
 
 == Nestares Alignment ==
 
