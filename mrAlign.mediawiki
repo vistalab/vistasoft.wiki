@@ -54,7 +54,7 @@ The checkboxes at the far right allow for flips in the three different direction
 = manual alignment =
 
 
-
+== using a screen save ==
 
 At Lucas, there was a screen save function that would save a dicom image with the prescription on it.  This image could then be put in
 
@@ -69,7 +69,10 @@ And opened from the menubar at
 ....replace this with a better image....
 
 
+== inplane flips ==
 
+
+== saving in progress alignments == 
 
 
 
