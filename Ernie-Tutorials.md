@@ -26,7 +26,7 @@ These tutorials set up and solve pRF models.
 ### TODOs
 * Two NYI tutorials above (benson template and wang atlas)
 ** To do so, we probably first want to make loadROI compatible with NIFTIs. This will make it easy to read in as ROIs the volume label files created by Noah's docker (wang atlas and benson areas) as vistasoft ROIs. For the volume data files (benson angle data and eccentricity data), loadParameter map can already do what we need.
-* More video tutorials?
+* Tutorial to predict responses from pRF model for a different stimulus
 * Publish tutorials by code
 * Error in t_pRFInplane
 * Visualization tutorials based on results of pRF models
