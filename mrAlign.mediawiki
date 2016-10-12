@@ -29,7 +29,7 @@ The top figure title mrRx, allows you to search for and save a transform which b
 In brief, you use the manual controls in the mrRx window to adjust the prescription until the mrRx Prescribed and Reference slices look as similar as possible.  Then an automatic alignment algorithm is employed to fine tune the alignment.  Once an acceptable alignment is achieved it is saved for use by mrVista.
 
 
-# mrRx controls
+= mrRx controls =
 
 
 [[images/rxAlign/mrRxWindow.png]]
@@ -102,7 +102,7 @@ the <b>spm_coreg</b> function in SPM2
 
 
 
-== Check Alignment==
+= Check Alignment=
 
 
 
