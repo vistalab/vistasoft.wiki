@@ -88,7 +88,7 @@ The automatic alignment algorithms can be invoked by using the pull-down menu un
 
 Other, more automated alignments are available: the Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
 
-http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1
+[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1]
 
 Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volumes. Magn Reson Med. 43(5):705-15.
 
@@ -114,6 +114,7 @@ It is also useful to go through and put <b>3-4 points</b> for every few <b>even 
 
 
 
+==mrRx compare Interpolation/Reference++
 
 Comparison methods (mrRx Compare Interp/Ref
 
@@ -130,7 +131,7 @@ Comparison methods (mrRx Compare Interp/Ref
 </p><p>This figure allows you to overlay the reference and prescribed slices. Three  visualizations are possible: showing the prescibed slice in red and the reference slice in blue-green, such that high overlap appears gray; showing a color-coded image of the prescribed minus the reference slice; and showing a checkerboard of alternating tiles of prescribed and reference images. These can be selected with the popup at the bottom of the figure. In addition a correlation measure, and root-mean-squared error, are shown between to the two slices. Making the slices similar entails finding a local maximum for the correlation, and a local minimum for the error.
 </p>
 
-![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Comparison_Figure.png)
+[[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Comparison_Figure.png]]
 
 
 <p>You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: <b>Comparison Prefs</b> | <b>Compare all slices (separate GUI)</b>. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
@@ -139,7 +140,7 @@ Comparison methods (mrRx Compare Interp/Ref
 </p><p>b)      The Reference figure will turn yellow. Select a point on the reference slice for which you can find the corresponding point in the prescribed slice.
 </p>
 
-![](https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png)
+[[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png]]
 
 
 <p>c)      Select the corresponding point on the prescribed slice.
@@ -166,13 +167,6 @@ If you just want to save the alignment settings without saving it as the main al
 
  Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
 
-</p><p><b>Zooming</b>: When you are toggling or viewing overlays, it's easy for things that are not the brain (e.g., skull, ears) to distract you. So, we recommend that toggles and overlays are conducted on images zoomed in at least enough so that distracting non-brain elements are cropped out and don't influence your judgement.
-
- In the <b>mrRx</b> slider window, choose from the menu: <b>View -&gt; Figure menus</b>. This will add a bunch more menu options to the window.
-</li><li> <b>Tools -&gt; Zoom in</b>: Now, when you float your mouse over the <b>Rx/Ref Comparison Window</b>, it should take on the zoom icon (magnifying glass with a plus sign). Click and drag to define a box in which zooming will occur. Right-click to get a zoom context menu (e.g,. Reset to original view; Zoom out).
-</li></ul>
-
-</li></ul>
 <h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=10" title="Edit section: Alignment Settings">edit</a>]</span> <span class="mw-headline" id="Alignment_Settings">Alignment Settings</span></h4>
 <p>After you open RxAlign, you will have a list of different settings in the top left corner (add examples here).
 </p>
