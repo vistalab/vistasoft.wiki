@@ -95,11 +95,16 @@ Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volume
 
 The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see
 the <b>spm_coreg</b> function in SPM2
- To save the alignment, select
-
-<File &gt;&gt; Save… &gt;&gt; mrVista alignment
 
 
+== Point based alignment ==
+
+Point alignment is an option, though often not necessary. Point alignment works best when you are pretty close to a good alignment. It should always be your last step.
+
+It is important to pick clear and reproducible points whenever you are using this feature. <b>T-junctions</b> in the gray matter are usually the most point-like structure in the brain.
+
+Choosing points is also easier and more accurate when you <b>zoom in</b> on a brain section.
+It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.  
 
 
 
@@ -156,11 +161,7 @@ If you just want to save the alignment settings without saving it as the main al
 
 /group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=6" title="Edit section: User tips on achieving a good Inplane-&amp;gt;Volume alignment"
 
-Before you start your own alignments
 
-Training your eye to "see" a good alignment
-
-These are just tips to start with, it's likely they won't work for everyone and that there will be many better methods out there. Basically, the goal is be able to "see" how good the alignment is by viewing the <b>Rx/Ref Comparison Window</b> and seeing how much the brain appears to "move" when you <b>toggle</b> between the Rx and Reference slices for various slices throughout the brain. Make sure to <b>check many different slices</b> along the brain, as the alignment may not be of the same quality throughout all slices. Try also to learn what a "bad" alignment looks like by creating a misalignment and seeing what the consequences are.
 
  Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
 
@@ -187,9 +188,7 @@ These are just tips to start with, it's likely they won't work for everyone and 
 </li><li> This step is usually not necessary if the initial default alignment is close enough. &lt;picture of initial close coarse alignment&gt;
 </li></ul>
 </li></ul>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=12" title="Edit section: Automatic Alignment">edit</a>]</span> <span class="mw-headline" id="Automatic_Alignment">Automatic Alignment</span></h3>
-<p>You should make sure you have a decent initial coarse alignment before running automatic alignment because we suspect that it will make your alignment even worse otherwise (automatic alignments seem to be somewhat sensitive to starting states).
-</p>
+<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=12" title="Edit section: Automatic Alignment">edit</a>]</span> <span class="mw-headline" id="Automatic_Alignment">Automatic 
 <ul><li> <b>Mutual information</b> (<a href="http://white/newlm/index.php/Alignment#Mutual_Information_Alignment" class="external text" rel="nofollow">References</a>):
 <ul><li> If you were able to use the SS for alignment or you were successful in coarse aligning the inplane and volume by hand, use <b>Alignment -&gt; Fine -&gt; Using Mutual Information.</b>
 <ul><li> Whenever you are using <b>Alignment -&gt; Fine</b>, you are starting from the current mrRx settings instead of the initial default settings.
@@ -203,11 +202,11 @@ These are just tips to start with, it's likely they won't work for everyone and 
 </li></ul>
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=13" title="Edit section: Fine manual alignment">edit</a>]</span> <span class="mw-headline" id="Fine_manual_alignment">Fine manual alignment</span></h3>
 
-![](https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.jpg)
+[[https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.jpg]]
 
- <p>Result of automatic alignment. These images are misaligned but it is hard to tell<p>
+ Result of automatic alignment. These images are misaligned but it is hard to tell
 
-![](https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentWithROI.jpg)
+[[(https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentWithROI.jpg]]
 
 
 <p>The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job<p>
@@ -216,10 +215,7 @@ These are just tips to start with, it's likely they won't work for everyone and 
 
 <p>After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.</div></div></div>
 
-<ul><li> <a href="/group/vista/cgi-bin/wiki/index.php/RxAlign#rxAlign_Walkthrough" title="RxAlign">Point alignment</a> is an option.<b> Point alignment works best when you are pretty close to a good alignment. It should always be your last step.</b>
-<ul><li>It is important to pick clear and reproducible points whenever you are using this feature. <b>T-junctions</b> in the gray matter are usually the most point-like structure in the brain.
-</li><li>Choosing points is also easier and more accurate when you <b>zoom in</b> on a brain section.
-</li><li>It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.  
+
 </li></ul>
 </li><li> You can make manual adjustments to improve alignment in the <b>Rx/Ref comparison window</b>
 <ul><li> <a href="http://white/newlm/index.php/RxAlign#Before_you_start_your_own_alignments" class="external text" rel="nofollow">See section above</a> on slider, overlay, toggling, and zooming tips.
