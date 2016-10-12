@@ -1,8 +1,4 @@
 
-
-
-==Overview==
-
 rxAlign is a script that calls the [https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/mrRx.m mrRx] tool to align inplane anatomicals to a volume anatomy.
 
 =Before you begin =
