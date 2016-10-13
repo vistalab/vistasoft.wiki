@@ -44,7 +44,7 @@ Rot/trans step adjusts how far the interpolated inplane will move when adjusting
 
 The rotation and translation sliders do what they say.  
 
-The checkboxes at the far right allow for flips in the three different directions.  
+Checking or unchecking the boxes at right will flip the prescription in that plane (axial, sagittal, coronal).  
 
 
 
