@@ -8,6 +8,9 @@ This is a [[Ernie Tutorials|sequence of tutorials]] that goes through several st
 
 ==Tutorials by category==
 * [[anatomy-tutorials|anatomy]]
+**for ubuntu version 14.04, mri_convert across multiple versions of freesurfer produces a segmentation fault as discussed [https://www.mail-archive.com/freesurfer@nmr.mgh.harvard.edu/msg38161.html here]
+
+
 * [[bold-tutorials|bold]]
 * [[diffusion]]
 * [[mesh]]
