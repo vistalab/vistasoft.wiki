@@ -4,7 +4,7 @@ We use [Freesurfer's](http://surfer.nmr.mgh.harvard.edu/fswiki) automated segmen
 
 _Note:  Michael Perry has implemented a docker container that executes Freesurfer.  This will be run automatically when we start to rely on the Flywheel scientific data management tool.  In the mean time, the instructions below will guide the manual approach._
 
-== Setting up Freesurfer ==
+= Setting up Freesurfer =
 
 To run Freesurfer routinely it is best to include some lines in your resource file that identify key directories.  For example the .bashrc file, typically in your home directory and executed at login, might contain the following lines
 
@@ -18,7 +18,7 @@ In some situations the resource file is not automatically executed. You can run 
 
     source ~/.bashrc
 
-== MATLAB script for creating segmentation ==
+= MATLAB script for creating segmentation =
 
 Here are a few lines of code in MATLAB that will:
 
@@ -57,7 +57,7 @@ We generally average our T1 anatomies and AC-PC align them before doing this ste
     % once Freesurfer is finished we convert the ribbon file to mrVista class file
     fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
 
-== Checking the Segmentation in [itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php) ==
+= Checking the Segmentation in [itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php) =
 
 (1) Open t1 in itkSnap
 
