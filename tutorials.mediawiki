@@ -12,9 +12,13 @@ This is a [[Ernie Tutorials|sequence of tutorials]] that goes through several st
 *[https://github.com/vistalab/vistasoft/wiki/t_alignInplaneToVolume t_initInplaneToVolume]
 **align the inplanes to the volume anatomy
 
-*install the segmentation
+*functional preprocessiong
+  **motion correction, clip time series, smoothing etc.... 
 
-*transform the data from the inplanes to the volume
+*install the segmentation as gray
+** some choices here 
+
+*transform timeseries from the inplanes to the volume/gray
 
 *fit the pRF model
 
