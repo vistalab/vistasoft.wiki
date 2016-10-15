@@ -13,7 +13,7 @@ This is a [[Ernie Tutorials|sequence of tutorials]] that goes through several st
 **align the inplanes to the volume anatomy
 
 *functional preprocessiong
-  **motion correction, clip time series, smoothing etc.... 
+**motion correction, clip time series, smoothing etc.... 
 
 *install the segmentation as gray
 ** some choices here 
