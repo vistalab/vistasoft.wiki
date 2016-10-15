@@ -3,9 +3,11 @@ Vistasoft tutorials operate on sample data sets. Accessing the sample data sets 
 ==An end-to-end sequence of tutorials on an example data set==
 This is a [[Ernie Tutorials|sequence of tutorials]] that goes through several steps of processing on a sample data set. It begins by getting anatomical files from Freesurfer, then initializes a vistasession, then precosseses the data, then runs a pRF model. 
 
-*get the anatomical files and create a volume nifti and a grey/white boundary nifti
+*[https://github.com/vistalab/vistasoft/wiki/t_initAnatomyFromFreesurfer t_initAnatomyFromFreeSurfer]
+**get the anatomical files and create a volume nifti and a grey/white boundary nifti
 
-*initialize a mrVista session
+*[ t_init]
+**initialize a mrVista session
 
 *align the inplanes to the volume anatomy
 
