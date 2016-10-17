@@ -20,7 +20,8 @@ This is a [[Ernie Tutorials|sequence of tutorials]] that goes through several st
 
 *transform timeseries from the inplanes to the volume/gray
 
-*fit a GLM
+*[https://github.com/vistalab/vistasoft/wiki/t_glmRun t_glmRun]
+**fit a GLM
 
 *fit the pRF model
 
