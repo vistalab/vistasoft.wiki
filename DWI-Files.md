@@ -22,17 +22,19 @@ The following files are produced by the dtiInit analysis.  Below is information 
                                pddDispersion.nii.gz
 
 
-On the left, the t1.nii.gz and dwi files are the inputs.  The other files are produced by dtiInit.
+On the left, the t1.nii.gz and dwi files are the inputs.  The other files are produced by dtiInit.  
+
+To check: Are the images all in the T1-aligned coordinate frame?
 
 * dt6.mat - Contains ...
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
-* b0.nii.gz - The mean b=0 data that are used for alignment.
-* brainMask.nii.gz - 
-* wmMask - White matter mask represented in the DWI data coordinate frame.
+* b0.nii.gz - The mean b=0 data that are used for alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
+* brainMask.nii.gz - In the aligned frame
+* wmMask -    White matter mask
 * vectorRGB - Principal diffusion direction data as a color map
 * wmProb.nii.gz - 
-* faStd - Fractional anisotropy calculation
-* mdStd - Mean diffusivity
+* faStd -     Fractional anisotropy calculation
+* mdStd -     Mean diffusivity
 * pddDispersion - 
 
 ### Background images
