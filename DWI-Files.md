@@ -32,7 +32,7 @@ To check: Are the images all in the T1-aligned coordinate frame?
 * brainMask.nii.gz - Binary mask of the brain locations
 * wmMask -    Binary mask of the white matter locations
 * vectorRGB - Principal diffusion direction data as a color map
-* wmProb.nii.gz - 
+* wmProb.nii.gz - Not sure, but its range is 0,255 for some reason
 * faStd -     Fractional anisotropy values at each brain location 
 * mdStd -     Mean diffusivity values at each brain location
 * pddDispersion - 
