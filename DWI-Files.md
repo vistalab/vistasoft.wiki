@@ -29,12 +29,12 @@ To check: Are the images all in the T1-aligned coordinate frame?
 * dt6.mat - Contains ...
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
 * b0.nii.gz - The mean b=0 data that are used for alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
-* brainMask.nii.gz - In the aligned frame
-* wmMask -    White matter mask
+* brainMask.nii.gz - Binary mask of the brain locations
+* wmMask -    Binary mask of the white matter locations
 * vectorRGB - Principal diffusion direction data as a color map
 * wmProb.nii.gz - 
-* faStd -     Fractional anisotropy calculation
-* mdStd -     Mean diffusivity
+* faStd -     Fractional anisotropy values at each brain location 
+* mdStd -     Mean diffusivity values at each brain location
 * pddDispersion - 
 
 ### Background images
