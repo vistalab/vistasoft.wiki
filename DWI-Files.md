@@ -8,7 +8,7 @@ The following folders and files are produced by the dtiInit analysis. The input 
           dwi.nii.gz                       |
           dwi.bval                _________|_______________________________________
           dwi.bvec               |         |          |           |               |
-  Xform files may be here      <bin>     dt6.mat   t1pdd.png    dtiInit-log.mat   <fibers>
+  Xform files may be here       bin     dt6.mat   t1pdd.png    dtiInit-log.mat   <fibers>
                                  |
                                tensors.nii.gz
                                b0.nii.gz
