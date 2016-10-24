@@ -1,15 +1,15 @@
 ### Overview
 
-The following files are produced by the dtiInit analysis.  Below is information about the different files and images. 
+The following folders and files are produced by the dtiInit analysis. Information about the different files and images. 
 
 
               ______________ <subdir> ____________
-        _____|_____                               |
-       |           |                              |   
-    t1.nii.gz      raw                        <Directory: dtiNumDirsInterpMethod>      
-                   |                  ____________|_____________
-                dwi.nii.gz           |            |             |
-                dwi.bval            bin        dt6.mat      t1pdd.png
+        _____|______________                      |
+       |           |        |           <dtiNumDirsInterpMethod> 
+    t1.nii.gz      raw    ROIS                    |
+                   |                  ____________|___________________________________________
+                dwi.nii.gz           |            |             |           |               |
+                dwi.bval            bin        dt6.mat      t1pdd.png    dtiInit-log.mat   fibers
                 dwi.bvec             |
                                tensors.nii.gz
                                b0.nii.gz
@@ -22,13 +22,25 @@ The following files are produced by the dtiInit analysis.  Below is information 
                                pddDispersion.nii.gz
 
 
-On the left, the t1.nii.gz and dwi files are the inputs.  The other files are produced by dtiInit.  
+The input files are n the left: the t1.nii.gz and the dwi files.  The output files dtiInit are in the folders on the right. The name of this folder reflects 
 
-To check: Are the images all in the T1-aligned coordinate frame?
+* numDirs      - the number of diffusion directions measured
+* InterpMethod - the interpolation method
 
-* dt6.mat - Contains ...
+Examples are dti31trilin or dti60trilinrt (robust tensor fitting). In a typical analysis, we might align the DWI data to the b=0 measurements using a trilinear interpolation method with eddy current correction turned on.
+
+### Top level files
+
+* dt6.mat         - This is the main file fed in to the mrDiffusion UI that is part of vistasoft.
+* dtiInit-log.mat - The parameters submitted to dtiInit are stored here.  There are also technical specifications for reproducibility (various shah codes, versions, and so forth).
+* t1pdd.png       - A T1 background (either yours or the MNI template if you didn't have one) and the principal diffusion directions as an RGB overlay
+
+The fibers directory is where we store, um, fibers.  The bin directory is where we store various derived quantities that are used for computation.
+
+### The bin directory
+
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
-* b0.nii.gz - The mean b=0 data that are used for alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
+* b0.nii.gz - The mean of the b=0 measurements.  These data are resampled and interpolated the same way the data are interpolated.   alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
 * brainMask.nii.gz - Binary mask of the brain locations
 * wmMask -    Binary mask of the white matter locations
 * vectorRGB - Principal diffusion direction data as a color map
