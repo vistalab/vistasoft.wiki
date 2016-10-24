@@ -43,11 +43,11 @@ Examples are dti31trilin or dti60trilinrt (robust tensor fitting). In a typical 
 * dtiInit-log.mat - The parameters submitted to dtiInit are stored here.  There are also data for reproducibility (various shah codes, versions, and so forth).
 * t1pdd.png       - A T1 background (either yours or the MNI template if you didn't have one) and the principal diffusion directions as an RGB overlay
 
-The bin directory is where we store various derived quantities that are used for computation.
+### The bin directory
 
-### The bin directory output files
+We store calculated quantities in this directory. 
 
-All of the files in this directory are in the 'aligned' and 'interpolated' coordinate frame.  Usually they are also cropped to include only the region around the brain.  The cropping saves a little space but changes the <dim> from the original data.
+All of the data in this directory are in the 'aligned' and 'interpolated' coordinate frame.  Usually they are also cropped to a restricted region around the brain.  The cropping changes the <dim> from the original data.
 
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
 * b0.nii.gz      - The mean of the b=0 measurements.  These data are resampled and interpolated the same way the data are interpolated.   alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
@@ -59,7 +59,7 @@ All of the files in this directory are in the 'aligned' and 'interpolated' coord
 * mdStd          - Mean diffusivity values at each brain location
 * pddDispersion - 
 
-### Fibers
+### Fibers directory
 
 The fibers directory is where we store, um, fibers.   The directory is created, but not always used.
 
