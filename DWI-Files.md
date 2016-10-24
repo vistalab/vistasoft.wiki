@@ -7,9 +7,9 @@ The following folders and files are produced by the dtiInit analysis. Informatio
         _____|______________                      |
        |           |        |           <dtiNumDirsInterpMethod> 
     t1.nii.gz      raw    ROIS                    |
-                   |                  ____________|___________________________________________
-                dwi.nii.gz           |            |             |           |               |
-                dwi.bval            bin        dt6.mat      t1pdd.png    dtiInit-log.mat   fibers
+                   |                  _________|________________________________________
+                dwi.nii.gz           |         |          |           |               |
+                dwi.bval            bin     dt6.mat   t1pdd.png    dtiInit-log.mat   fibers
                 dwi.bvec             |
                                tensors.nii.gz
                                b0.nii.gz
@@ -21,7 +21,6 @@ The following folders and files are produced by the dtiInit analysis. Informatio
                                mdStd.nii.gz
                                pddDispersion.nii.gz
 
-
 The input files are n the left: the t1.nii.gz and the dwi files.  The output files dtiInit are in the folders on the right. The name of this folder reflects 
 
 * numDirs      - the number of diffusion directions measured
@@ -29,7 +28,7 @@ The input files are n the left: the t1.nii.gz and the dwi files.  The output fil
 
 Examples are dti31trilin or dti60trilinrt (robust tensor fitting). In a typical analysis, we might align the DWI data to the b=0 measurements using a trilinear interpolation method with eddy current correction turned on.
 
-### Top level files
+### Top level output files
 
 * dt6.mat         - This is the main file fed in to the mrDiffusion UI that is part of vistasoft.
 * dtiInit-log.mat - The parameters submitted to dtiInit are stored here.  There are also technical specifications for reproducibility (various shah codes, versions, and so forth).
@@ -37,16 +36,18 @@ Examples are dti31trilin or dti60trilinrt (robust tensor fitting). In a typical 
 
 The fibers directory is where we store, um, fibers.  The bin directory is where we store various derived quantities that are used for computation.
 
-### The bin directory
+### The bin directory output files
+
+All of the files in this directory are in the 'aligned' and 'interpolated' coordinate frame.  Usually they are also cropped to include only the region around the brain.  The cropping saves a little space but changes the <dim> from the original data.
 
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
-* b0.nii.gz - The mean of the b=0 measurements.  These data are resampled and interpolated the same way the data are interpolated.   alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
+* b0.nii.gz      - The mean of the b=0 measurements.  These data are resampled and interpolated the same way the data are interpolated.   alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
 * brainMask.nii.gz - Binary mask of the brain locations
-* wmMask -    Binary mask of the white matter locations
-* vectorRGB - Principal diffusion direction data as a color map
-* wmProb.nii.gz - Not sure, but its range is 0,255 for some reason
-* faStd -     Fractional anisotropy values at each brain location 
-* mdStd -     Mean diffusivity values at each brain location
+* wmMask         - Binary mask of the white matter locations
+* vectorRGB      - Principal diffusion direction data as a color map
+* wmProb.nii.gz  - Not sure, but its range is 0,255 for some reason
+* faStd          - Fractional anisotropy values at each brain location 
+* mdStd          - Mean diffusivity values at each brain location
 * pddDispersion - 
 
 ### Background images
