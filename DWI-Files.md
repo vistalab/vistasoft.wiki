@@ -1,16 +1,15 @@
 ### Overview
 
-The following folders and files are produced by the dtiInit analysis. Information about the different files and images. 
-
+The following folders and files are produced by the dtiInit analysis. The input files are n the left: the t1.nii.gz and the dwi files.  The output files dtiInit are in the folders on the right. Detailed information about the files and images is below. 
 
               ______________ <subdir> ____________
-        _____|______________                      |
-       |           |        |           <dtiNumDirsInterpMethod> 
-    t1.nii.gz      raw    ROIS                    |
-                   |                  _________|________________________________________
-                dwi.nii.gz           |         |          |           |               |
-                dwi.bval            bin     dt6.mat   t1pdd.png    dtiInit-log.mat   fibers
-                dwi.bvec             |
+              |          |                 |
+          t1.nii.gz    <ROIS>      <dti|NumDirs|InterpMethod>
+          dwi.nii.gz                       |
+          dwi.bval                _________|_______________________________________
+          dwi.bvec               |         |          |           |               |
+ (Xform files may be here)     <bin>     dt6.mat   t1pdd.png    dtiInit-log.mat   <fibers>
+                                 |
                                tensors.nii.gz
                                b0.nii.gz
                                brainMask.nii.gz
@@ -21,7 +20,17 @@ The following folders and files are produced by the dtiInit analysis. Informatio
                                mdStd.nii.gz
                                pddDispersion.nii.gz
 
-The input files are n the left: the t1.nii.gz and the dwi files.  The output files dtiInit are in the folders on the right. The name of this folder reflects 
+### Input (root folder)
+
+* T1 anatomical volume that can serve use as a background file.  If you don't have a T1, we substitute in the MNI template.  
+* The diffusion weighted data (nifti, bvecs, and bvals).  Some people put these data in a 'raw' sub-directory (not shown here)
+* ROIS - A directory where regions of interest are stored.  These are used for some types of fiber tracking, but there are no requirements
+
+Some files representing transform coordinates may be found here. For example, the Xform files for acpc coordinates and for the eddy current correction can be stored here.  (Not sure why).
+
+### Output folder
+
+The name of the output folder describes two parameters of the analysis:
 
 * numDirs      - the number of diffusion directions measured
 * InterpMethod - the interpolation method
@@ -30,11 +39,11 @@ Examples are dti31trilin or dti60trilinrt (robust tensor fitting). In a typical 
 
 ### Top level output files
 
-* dt6.mat         - This is the main file fed in to the mrDiffusion UI that is part of vistasoft.
-* dtiInit-log.mat - The parameters submitted to dtiInit are stored here.  There are also technical specifications for reproducibility (various shah codes, versions, and so forth).
+* dt6.mat         - This file is mainly used by mrDiffusion, the DWI -user interface that is part of vistasoft
+* dtiInit-log.mat - The parameters submitted to dtiInit are stored here.  There are also data for reproducibility (various shah codes, versions, and so forth).
 * t1pdd.png       - A T1 background (either yours or the MNI template if you didn't have one) and the principal diffusion directions as an RGB overlay
 
-The fibers directory is where we store, um, fibers.  The bin directory is where we store various derived quantities that are used for computation.
+The bin directory is where we store various derived quantities that are used for computation.
 
 ### The bin directory output files
 
@@ -49,6 +58,10 @@ All of the files in this directory are in the 'aligned' and 'interpolated' coord
 * faStd          - Fractional anisotropy values at each brain location 
 * mdStd          - Mean diffusivity values at each brain location
 * pddDispersion - 
+
+### Fibers
+
+The fibers directory is where we store, um, fibers.   The directory is created, but not always used.
 
 ### Background images
 
