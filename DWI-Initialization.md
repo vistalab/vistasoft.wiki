@@ -25,13 +25,14 @@ We are using the Flywheel Gears (based on docker) to upload dicom files from oth
 Please arrange your directory tree like this
 
           <subdir>
-        _____|_____
-       |           |  
-    t1.nii.gz      raw 
-                   |
-                dwi.nii.gz
-                dwi.bval
-                dwi.bvec
+        _____|___________
+             |           |
+         t1.nii.gz     <ROIS>
+         dwi.nii.gz
+          dwi.bval
+          dwi.bvec
+
+The ROIS directory is optional.  Some people make a sub-directory (<raw>) and put the dwi files in there.
 
 #### dtiInitParams
 
