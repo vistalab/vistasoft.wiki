@@ -51,7 +51,7 @@ All of the data in this directory are in the 'aligned' and 'interpolated' coordi
 
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
 * b0.nii.gz      - The mean of the b=0 measurements.  These data are resampled and interpolated the same way the data are interpolated.   alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
-* brainMask.nii.gz - Binary mask of the brain locations
+* brainMask.nii.gz - Binary mask of the brain locations (mrAnatExtractBrain.m, which uses FSL's BET)
 * wmMask         - Binary mask of the white matter locations
 * vectorRGB      - Principal diffusion direction data as a color map
 * wmProb.nii.gz  - Not sure, but its range is 0,255 for some reason
