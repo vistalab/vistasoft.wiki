@@ -67,9 +67,6 @@ And opened from the menubar at
 ....replace this with a better image....
 
 
-== inplane flips ==
-The inplanes can be flipped in each of three directions by clicking on the check boxes at the far right of the mrRx window.
-
 == saving in progress alignments == 
 
 
