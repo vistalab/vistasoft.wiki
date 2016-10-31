@@ -74,7 +74,7 @@ And opened from the menubar at
 
 
 
-When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.
+When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.  It is generally a good idea to store your manual alignment before trying one of the automatic alignment options.  Sometimes when the manual alignment is insufficiently close the output of the automatic alignment will be worse than what you started with.  In that case it is convenient to be able to quickly return to the previous state.
 
 
 
