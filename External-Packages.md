@@ -12,7 +12,7 @@ VISTASOFT is written in Matlab.
 
  * [Download SPM5](http://www.fil.ion.ucl.ac.uk/spm/software/spm5/)
 
-Some of the code included in mrVista depends upon certain routines from SPM. Thus, anyone who plans on doing analysis with mrVista should have a copy of SPM in their Matlab path to ensure that those functions can be found. The version of SPM used by the mrVista code is '''SPM5'''. Visit the [[SPM|SPM page]] for information regarding downloading SPM5 and adding the directory to your matlab path. 
+Some of the code included in mrVista depends upon certain routines from SPM. Thus, anyone who plans on doing analysis with mrVista should have a copy of SPM in their Matlab path to ensure that those functions can be found. The version of SPM used by the mrVista code is '''SPM5'''. Visit the [[http://www.fil.ion.ucl.ac.uk/spm/ SPM]] for information regarding downloading SPM5 and adding the directory to your matlab path. 
 
 SPM is an academic software toolkit for the analysis of functional imaging data, for users familiar with the underlying statistical, mathematical and image processing concepts. For a more detailed introduction to SPM (by Friston) you can check out [http://www.fil.ion.ucl.ac.uk/spm/doc/intro/ SPM's introduction page]. 
 
