@@ -99,7 +99,17 @@ Point alignment is an option, though often not necessary. Point alignment works 
 
 It is important to pick clear and reproducible points whenever you are using this feature. <b>T-junctions</b> in the gray matter are usually the most point-like structure in the brain.
 
-Choosing points is also easier and more accurate when you <b>zoom in</b> on a brain section.
+
+
+To add points go to the pull down menu and select <b>Edit</b> | <b>Points</b> | <b>Add Points</b>.
+The the mrRx Reference Slice figure will turn yellow. Select a point on the reference slice for which you can find the corresponding point in the prescribed slice.
+
+
+[[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png]]
+
+
+
+Choosing points can be easier and more accurate when you <b>zoom in</b> on a brain section.
 
 It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.  
 
@@ -107,8 +117,9 @@ Select the corresponding point on the prescribed slice. Repeat the process for a
 
 Switch to another slice, and add more corresponding points (you can do a series of even slices followed by a series of odd slices). It’s a good idea to select points in early, middle, and late slices in the inplanes, to avoid have the alignment be close for one area, but get progressively worse away from that region.
 
- Store the prescription settings, using the ‘Store’ button, before computing the from-points alignment.
- Select <b>Alignment</b> | <b>Fine</b> | <b>From Selected Points</b>. A new alignment will be created, and stored under the name <b>Point Alignment. Feedback will be provided on the amount of error between each point and the computed ideal point. If one point has a much higher error than the other points, it was likely poorly chosen (the points on the reference and prescribed slices don’t really correspond). You can delete the points using ‘Edit’ | ‘Points’ | ‘Delete Points’ &lt;Ctrl-D&gt;. A good alignment has an error of less than 1 for all points.
+It is a good idea to store the current prescription settings, using the ‘Store’ button in the mrRx window, before computing the from-points alignment.
+
+Select <b>Alignment</b> | <b>Fine</b> | <b>From Selected Points</b>. A new alignment will be created, and stored under the name <b>Point Alignment</b>. Feedback will be provided on the amount of error between each point and the computed ideal point. If one point has a much higher error than the other points, it was likely poorly chosen (the points on the reference and prescribed slices don’t really correspond). You can delete the points using <b>‘Edit’ | ‘Points’ | ‘Delete Points’</b> &lt;Ctrl-D&gt;. A good alignment has an error of less than 1 for all points.
 
 
 = Check Alignment=
@@ -140,12 +151,6 @@ Comparison methods (mrRx Compare Interp/Ref
 
 
 <p>You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: <b>Comparison Prefs</b> | <b>Compare all slices (separate GUI)</b>. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
-</p><p>6)      To get a fine manual alignment, you can select corresponding points on the reference and prescribed slices:
-</p><p>a)      Select <b>Edit</b> | <b>Points</b> | <b>Add Points</b>&lt;Ctrl-P&gt;
-</p><p>b)      The Reference figure will turn yellow. Select a point on the reference slice for which you can find the corresponding point in the prescribed slice.
-</p>
-
-[[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png]]
 
 
 ==Examine Mean Map on Volume in mrVista==
