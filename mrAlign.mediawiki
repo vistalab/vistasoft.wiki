@@ -154,58 +154,25 @@ Comparison methods (mrRx Compare Interp/Ref
 <p>You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: <b>Comparison Prefs</b> | <b>Compare all slices (separate GUI)</b>. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
 
 
+Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
+
+
 ==Examine Mean Map on Volume in mrVista==
 
 
-<
-</p><p>7)      
-</pre>
-<p>If you are saving over a previous alignment, you will want to re-install the segmentation using the menu
-</p>
-<pre>Gray &gt;&gt; Gray/White Segmentation &gt;&gt; Install or Reinstall Segmentation
-</pre>
-<p>in the mrVista view.
-If you just want to save the alignment settings without saving it as the main alignment, select
-</p>
-<pre>File &gt;&gt; Save... &gt;&gt; mrRx Settings
-</pre>
-<p>This will create a file <b>mrRxSettings.mat</b> in the current directory, containing a list of all alignment settings.
-
-/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=6" title="Edit section: User tips on achieving a good Inplane-&amp;gt;Volume alignment"
 
 
 
- Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
+==Using ROIs to check your alignment==
 
-<h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=10" title="Edit section: Alignment Settings">edit</a>]</span> <span class="mw-headline" id="Alignment_Settings">Alignment Settings</span></h4>
-<p>After you open RxAlign, you will have a list of different settings in the top left corner (add examples here).
-</p>
+The above methods are usually good enough.  But you can also test a saved alignment in the following way (somewhat time consuming).
 
- In addition to storing alignments, anytime you use any fine or coarse alignments like Point Alignment or Mutual Information, this alignment will be stored in the settings. Make sure to erase any unnecessary settings by highlighting and deleting.
-</li></ul>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=11" title="Edit section: Initial coarse alignment">edit</a>]</span> <span class="mw-headline" id="Initial_coarse_alignment">Initial coarse alignment</span></h3>
-<p>This is likely the first thing you will do in adjusting your alignment. Open a saved screen shot of your prescription (if it exists). From the mrRx window, go to <b>Window -&gt; Open Screen Save Window</b>
-</p>
-<ul><li> Try to match up your '<b>mrRx Prescription on Volume Window'</b> to your screen shot.
-</li><li> HOWEVER, if you do not have a SS, try to do a coarse alignment by hand and check to make sure:
-<ul><li> The hemispheres match up (i.e., the inplanes and volume anatomy are not incorrectly right/left flipped relative to eachother)
-</li><li> Slices are close in the anterior/posterior position, up/down position, and close in terms of the slice angle.
-</li><li> This step is usually not necessary if the initial default alignment is close enough. &lt;picture of initial close coarse alignment&gt;
-</li></ul>
-</li></ul>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=12" title="Edit section: Automatic Alignment">edit</a>]</span> <span class="mw-headline" id="Automatic_Alignment">Automatic 
-<ul><li> <b>Mutual information</b> (<a href="http://white/newlm/index.php/Alignment#Mutual_Information_Alignment" class="external text" rel="nofollow">References</a>):
-<ul><li> If you were able to use the SS for alignment or you were successful in coarse aligning the inplane and volume by hand, use <b>Alignment -&gt; Fine -&gt; Using Mutual Information.</b>
-<ul><li> Whenever you are using <b>Alignment -&gt; Fine</b>, you are starting from the current mrRx settings instead of the initial default settings.
-</li></ul>
-</li><li> If the initial default alignment was acceptable and you didn't do any coarse hand alignment, use <b>Alignment -&gt;Coarse -&gt; mrAlignMI</b>
-</li></ul>
-</li><li> <b>Nestares</b>:
-<ul><li> This is another algorithmic option, but in our limited experience, MI seems better.
-</li><li> <a href="http://white/newlm/index.php/RxAlign#rxAlign_Walkthrough" class="external text" rel="nofollow">More info and a reference are listed as step 7 in the walk-through</a>
-</li></ul>
-</li></ul>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=13" title="Edit section: Fine manual alignment">edit</a>]</span> <span class="mw-headline" id="Fine_manual_alignment">Fine manual alignment</span></h3>
+1.  save an alignment to mrVista
+2.  generate a segmentation in mrVista (put link here)
+3.  draw an ROI on the gray view in a region you want very carefully aligned
+4. open rxAlign and load the ROI.
+5.  see where the ROI appears on the interpolated slice.
+
 
 [[https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.jpg]]
 
