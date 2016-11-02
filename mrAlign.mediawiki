@@ -271,8 +271,10 @@ end
 <ul><li>From the Volume window and while you are on the GLMs dataTYPE, Xform-&gt; 'Inplane-&gt;Volume'-&gt; All Maps in Data Type-&gt; Trilinear Interpolation</ol>
 </li></ul>
 
+= save your alignment for use with mrVista =
 
 
+= some comments about the underlying math =
 <h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=2" title="Edit section: Background about mrRx">edit</a>]</span> <span class="mw-headline" id="Background_about_mrRx"> Background about mrRx </span></h3>
 <p><a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> (for “mister prescribe”) is a Matlab tool for applying a slice prescription onto an anatomical volume. This slice prescription can be described mathematically as a <a href="http://en.wikipedia.org/wiki/Affine_transformation" class="external text" rel="nofollow">4x4 affine transformation matrix</a>. This matrix maps between coordinates in the original volume matrix, and a new coordinate space, which we call the "prescription".
 </p><p>In general, this tool doesn't require a second volume to make a prescription: you could test a prescription before going to the scanner, for instance (details for things like this are on the main <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> page). However, when you call <b>rxAlign</b>, you are specifically trying to make a prescription that matches the <a href="/group/vista/cgi-bin/wiki/index.php/Inplane" title="Inplane">Inplane</a> anatomies for your <a href="/group/vista/cgi-bin/wiki/index.php/MrVista" title="MrVista">mrVista</a> session.
