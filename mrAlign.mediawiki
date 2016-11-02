@@ -40,7 +40,7 @@ the rxSlice slider changes which slice is currently being interpolated and compa
 
 [[images/rxAlign/rxWindows.png]]
 
-Rot/trans step adjusts how far the interpolated inplane will move when adjusting the slider one step.  
+Rot/trans step adjusts how far the interpolated inplane will move when adjusting the rotation and translation sliders one step.  
 
 The rotation and translation sliders do what they say.  
 
@@ -71,7 +71,7 @@ And opened from the menubar at
 
 
 
-When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.  It is generally a good idea to store your manual alignment before trying one of the automatic alignment options.  Sometimes when the manual alignment is insufficiently close the output of the automatic alignment will be worse than what you started with.  In that case it is convenient to be able to quickly return to the previous state.
+When you’re satisfied with the manual alignment, press the ‘Store’ button, on the lower left-hand side of the mrRx window, to store the current settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.  You can also give them a name by highlighting them and using the rename button. It is generally a good idea to always store your manual alignment before trying one of the automatic alignment options.  Sometimes when the manual alignment is insufficiently close the output of the automatic alignment will be worse than what you started with.  In that case it is convenient to be able to quickly return to the previous state.
 
 
 
