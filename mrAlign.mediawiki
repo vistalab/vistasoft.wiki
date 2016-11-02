@@ -66,7 +66,7 @@ And opened from the menubar at
 
 ....replace this with a better image....
 
-Although this option may not be available to you, it is still very useful to obtain a screenshot of the functional slice prescription on the scout when you are at the scanner (usually available using print screen on the scanner keyboard).  Often the most time consuming step is getting the inplanes roughly aligned with the anatomy and having an image which shows where they were on the scout can greatly speed up this process.   
+Although this option may not be available to you, it is still very useful to obtain a screenshot of the functional slice prescription on the scout when you are at the scanner (usually available using print screen on the scanner keyboard).  Often the most time consuming step is getting the inplanes roughly aligned with the anatomy and having an image which shows where they were on the scout can greatly speed up this process. Note that the mrRx Prescription on Volume window has three toggles at the bottom that let you see the current slice alignment in the coronal, sagittal, and axial views.  This means you can get a good start on the alignment simply by moving the slices around on the volume, if you have a screenshot.
 
 == saving in progress alignments == 
 
