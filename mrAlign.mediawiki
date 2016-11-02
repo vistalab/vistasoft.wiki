@@ -66,6 +66,7 @@ And opened from the menubar at
 
 ....replace this with a better image....
 
+Although this option may not be available to you, it is still very useful to obtain a screenshot of the functional slice prescription on the scout when you are at the scanner (usually available using print screen on the scanner keyboard).  Often the most time consuming step is getting the inplanes roughly aligned with the anatomy and having an image which shows where they were on the scout can greatly speed up this process.   
 
 == saving in progress alignments == 
 
