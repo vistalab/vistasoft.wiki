@@ -78,7 +78,7 @@ When you’re satisfied with the manual alignment, press the ‘Store’ button,
 
 = Algorithmic Alignment =
 
-The automatic alignment algorithms can be invoked by using the pull-down menu under Alignment.  If you have put some effort into the manual alignment it is worth saving it before this step as the alignment can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work.   
+Various automatic alignment algorithms can be invoked by using the pull-down menu under Alignment. When one finishes it will create a new setting in the mrRx window at the left. If you have put some effort into the manual alignment it is worth saving that before using the algorithms as automatic alignmet can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work by highlighting the stored setting and pressing the Retrieve button.     
 
 
 
@@ -169,16 +169,17 @@ The above methods are usually good enough.  But you can also test a saved alignm
 
 1.  save an alignment to mrVista
 2.  generate a segmentation in mrVista (put link here)
-3.  draw an ROI on the gray view in a region you want very carefully aligned
+3.  draw an ROI on the gray view in a region you want very carefully aligned.  One way would be to load the mean map and then select the region of cortex (you could pick all of it) and then restrict the ROI to gray and save.
 4. open rxAlign and load the ROI.
 5.  see where the ROI appears on the interpolated slice.
+
 
 
 [[https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.jpg]]
 
  Result of automatic alignment. These images are misaligned but it is hard to tell
 
-[[(https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentWithROI.jpg]]
+[[images/400px-NesatresAlignmentWithROI.jpg]]
 
 
 <p>The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job<p>
