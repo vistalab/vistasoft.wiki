@@ -83,7 +83,7 @@ The automatic alignment algorithms can be invoked by using the pull-down menu un
 
 == Nestares Alignment ==
 
-Other, more automated alignments are available: the Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
+From the menu select *Alignment>>Fine>>Nestares Code*.  The Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
 
 [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1 Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volumes. Magn Reson Med. 43(5):705-15.]
 
