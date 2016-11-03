@@ -109,12 +109,12 @@ To add points go to the pull down menu and select '''Edit | Points | Add Points'
 The the mrRx Reference Slice figure will turn yellow. Select a point on the reference slice for which you can find the corresponding point in the prescribed slice.
 
 
-[[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png]]
+[[images/350px-RxAlign_Select_Point.png]]
 
 
 Select the corresponding point on the prescribed slice. Repeat the process for as many points as you want to add. Press the right mouse button to stop adding points.
 
-
+[[images/rxAlign/selectPointsonmrRxPrescribedSlice.png]]
 
 Switch to another slice, and add more corresponding points (you can do a series of even slices followed by a series of odd slices). It’s a good idea to select points in early, middle, and late slices in the inplanes, to avoid have the alignment be close for one area, but get progressively worse away from that region.
 
