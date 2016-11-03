@@ -58,9 +58,12 @@ At Lucas, there was a screen save function that would save a dicom image with th
 
 sessionname/Raw/Anatomy/SS/
 
-And opened from the menubar at <b>Window | Open Screen Save Window<b/>
+And opened from the menubar at '''Window | Open Screen Save Window'''
+
+
 
 [[images/rxAlign/RxAlign_Screen_Save.png]]
+
 
 
 
@@ -70,13 +73,13 @@ Although this option may not be available to you, it is still very useful to obt
 
 
 
-When you’re satisfied with the manual alignment, press the ‘Store’ button, on the lower left-hand side of the mrRx window, to store the current settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.  You can also give them a name by highlighting them and using the rename button. It is generally a good idea to always store your manual alignment before trying one of the automatic alignment options.  Sometimes when the manual alignment is insufficiently close the output of the automatic alignment will be worse than what you started with.  In that case it is convenient to be able to quickly return to the previous state.
+When you’re satisfied with the manual alignment, press the ‘Store’ button, on the lower left-hand side of the mrRx window, to store the current settings. You may also want to select the menu option '''File | Save… | mrRx settings''' to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.  You can also give them a name by highlighting them and using the rename button. It is generally a good idea to always store your manual alignment before trying one of the automatic alignment options.  Sometimes when the manual alignment is insufficiently close the output of the automatic alignment will be worse than what you started with.  In that case it is convenient to be able to quickly return to the previous state.
 
 
 
 = Algorithmic Alignment =
 
-Various automatic alignment algorithms can be invoked by using the pull-down menu under Alignment. When one finishes it will create a new setting in the mrRx window at the left. If you have put some effort into the manual alignment it is worth saving that before using the algorithms as automatic alignmet can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work by highlighting the stored setting and pressing the Retrieve button.
+Various automatic alignment algorithms can be invoked by using the pull-down menu under Alignment. When one finishes it will create a new setting in the mrRx window at the left. If you have put some effort into the manual alignment it is worth saving that before using the algorithms as automatic alignment can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work by highlighting the stored setting and pressing the '''Retrieve''' button.
 
 
 
@@ -89,18 +92,18 @@ From the menu select <b>Alignment>>Fine>>Nestares Code</b>.  The Nestares code r
 == Mutual Information ==
 
 The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see
-the <b>spm_coreg</b> function in SPM2)
+the '''spm_coreg''' function in SPM5)
 
 
 == Point based alignment ==
 
 Point alignment is an option, though often not necessary. Point alignment works best when you are pretty close to a good alignment. It should always be your last step.
 
-It is important to pick clear and reproducible points whenever you are using this feature. <b>T-junctions</b> in the gray matter are usually the most point-like structure in the brain.
+It is important to pick clear and reproducible points whenever you are using this feature. '''T-junctions''' in the gray matter are usually the most point-like structure in the brain.
 
 
 
-To add points go to the pull down menu and select <b>Edit</b> | <b>Points</b> | <b>Add Points</b>.
+To add points go to the pull down menu and select '''Edit | Points | Add Points'''.
 The the mrRx Reference Slice figure will turn yellow. Select a point on the reference slice for which you can find the corresponding point in the prescribed slice.
 
 
@@ -108,9 +111,9 @@ The the mrRx Reference Slice figure will turn yellow. Select a point on the refe
 
 
 
-Choosing points can be easier and more accurate when you <b>zoom in</b> on a brain section.
+Choosing points can be easier and more accurate when you '''zoom in''' on a brain section.
 
-It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.
+It is also useful to go through and put 3-4 points for every few even slices in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the odd slices.
 
 Select the corresponding point on the prescribed slice. Repeat the process for as many points as you want to add. Press the right mouse button to stop adding points.
 
@@ -118,7 +121,7 @@ Switch to another slice, and add more corresponding points (you can do a series 
 
 It is a good idea to store the current prescription settings, using the ‘Store’ button in the mrRx window, before computing the from-points alignment.
 
-Select <b>Alignment</b> | <b>Fine</b> | <b>From Selected Points</b>. A new alignment will be created, and stored under the name <b>Point Alignment</b>. Feedback will be provided on the amount of error between each point and the computed ideal point. If one point has a much higher error than the other points, it was likely poorly chosen (the points on the reference and prescribed slices don’t really correspond). You can delete the points using <b>‘Edit’ | ‘Points’ | ‘Delete Points’</b> &lt;Ctrl-D&gt;. A good alignment has an error of less than 1 for all points.
+Select '''Alignment | Fine | From Selected Points'''. A new alignment will be created, and stored under the name '''Point Alignment'''. Feedback will be provided on the amount of error between each point and the computed ideal point. If one point has a much higher error than the other points, it was likely poorly chosen (the points on the reference and prescribed slices don’t really correspond). You can delete the points using '''Edit | Points | Delete Points''' &lt;Ctrl-D&gt;. A good alignment has an error of less than 1 for all points.
 
 
 = Check Alignment=
@@ -127,13 +130,13 @@ Select <b>Alignment</b> | <b>Fine</b> | <b>From Selected Points</b>. A new align
 
 ==mrRx compare Interpolation/Reference==
 
- When the same features are visible in each slice, select the menu option ‘Window’ | ‘Open Rx/Ref Comparison Window’. A new figure will open up to the lower left:
+ When the same features are visible in each slice, select the menu option '''Window | Open Rx/Ref Comparison Window'''. A new figure will open up to the lower left:
 
 
 
-Comparison methods (mrRx Compare Interp/Ref
+Comparison methods (mrRx Compare Interp/Ref)
 
-<b>Overlay (red/blue)</b>: Here it is helpful to adjust the amount of red and blue contributed from each image by adjusting the <b>Rx alpha</b> and <b>Ref alpha</b> sliders until you can make out the outlines of both brains.
+'''Overlay (red/blue)'': Here it is helpful to adjust the amount of red and blue contributed from each image by adjusting the Rx alpha and <b>Ref alpha</b> sliders until you can make out the outlines of both brains.
 </li><li> <b>Thresholded Overlay </b>: This is one of my favorites as the different images seem easier to see than in the default method of red/blue overlay. I adjust the <b>Ref alpha</b> downwards (so that the red heat map starts to reveal more and more brain underneath. I dial the alpha down until I just start to see outlines of sulci and ventricles, and then all I have to do is try to match up the outlines.
  <b>Checkerboard</b>: The usefulness of this method relies you your finding a slice where the checkerboards split some kind of outline (e.g., a long sulcus), such that you can try to match up the trajectory of the line across the different images. You can also make the checkerboard checks larger by editing <b>rxCompare case 3</b>: <b>compareImg = regMosaic(A, B, 10)</b> (change the third number to a smaller number like 5.
 </li><li> <b>Subtract</b>: Before interpreting this map, make sure you have chosen in, in the mrRx Compare Interp/Ref window, <b>Comparison Prefs-&gt; Use mrAlign Intensity Correction</b>, otherwise you will mostly be seeing intensity inhomogeneity regions, not regions of misalignment.
