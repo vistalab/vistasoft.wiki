@@ -112,18 +112,20 @@ The the mrRx Reference Slice figure will turn yellow. Select a point on the refe
 [[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png]]
 
 
-
-Choosing points can be easier and more accurate when you '''zoom in''' on a brain section.
-
-It is also useful to go through and put 3-4 points for every few even slices in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the odd slices.
-
 Select the corresponding point on the prescribed slice. Repeat the process for as many points as you want to add. Press the right mouse button to stop adding points.
+
+
 
 Switch to another slice, and add more corresponding points (you can do a series of even slices followed by a series of odd slices). It’s a good idea to select points in early, middle, and late slices in the inplanes, to avoid have the alignment be close for one area, but get progressively worse away from that region.
 
 It is a good idea to store the current prescription settings, using the ‘Store’ button in the mrRx window, before computing the from-points alignment.
 
 Select '''Alignment | Fine | From Selected Points'''. A new alignment will be created, and stored under the name '''Point Alignment'''. Feedback will be provided on the amount of error between each point and the computed ideal point. If one point has a much higher error than the other points, it was likely poorly chosen (the points on the reference and prescribed slices don’t really correspond). You can delete the points using '''Edit | Points | Delete Points''' &lt;Ctrl-D&gt;. A good alignment has an error of less than 1 for all points.
+
+
+Choosing points can be easier and more accurate when you '''zoom in''' on a brain section.
+
+It is also useful to go through and put 3-4 points for every few even slices in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the odd slices.
 
 
 = Check Alignment=
