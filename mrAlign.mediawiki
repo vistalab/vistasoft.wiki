@@ -221,20 +221,23 @@ In order to see the ROI on the in the Rx/Ref comparison window, even if you togg
 =Reinstalling_Alignment=
 If you have to re-save a new alignment for a subject, there are several steps you need to take:
 
-==Save ROIs== If this person has already had ROIs made and they have been saved in the local directory, you need to make sure that you save them to the shared directory because <i><b>everything in the Gray directory will get deleted.</b></i>
-<ul><li>You can do this moving the ROIs from the <b>Gray/ROIs</b> folder into the <b>3DAnatomy/ROIs</b> folder.
-</li></ul>
-<li> <b>Install Alignment</b>: If everything you need in the Gray directory has been backed up, you can save the new alignment.
-<li> <b>Reinstall Segmentation</b>: From the Inplane window, Gray -&gt; Gray/White Segmentation -&gt; Install/Reinstall Segmentation
-<ul><li> You also have the option of reinstalling the segmentation with <b>all gray nodes</b> (otherwise, it will only create nodes in the areas where your inplane falls).
-</li><li><b>Note:</b> Reinstalling the segmentation will also <b>delete everything in the Gray directory</b><i>Italic text</i>.
-</li></ul>
-<li> <b>Retransform Maps</b>: You will need to retransform all the maps in the dataTYPE from the Inplane to the Volume again since they were a casualty of reinstalling the alignment/segmentation.
-<ul><li>From the Volume window and while you are on the GLMs dataTYPE, Xform-&gt; 'Inplane-&gt;Volume'-&gt; All Maps in Data Type-&gt; Trilinear Interpolation</ol>
-</li></ul>
+==Save ROIs== 
+
+If this person has already had ROIs made and they have been saved in the local directory, you need to make sure that you save them to the shared directory because ''''everything in the Gray directory will get deleted''''.
+You can do this moving the ROIs from the '''Gray/ROIs''' folder into the '''3DAnatomy/ROIs''' folder.
+
+Install Alignment: If everything you need in the Gray directory has been backed up, you can save the new alignment.
+
+Reinstall Segmentation: From the Inplane window, '''Gray | Gray/White Segmentation | Install/Reinstall Segmentation''' You also have the option of reinstalling the segmentation with '''all gray nodes''' (otherwise, it will only create nodes in the areas where your inplane falls).
+
+Note:  Reinstalling the segmentation will also ''''delete everything in the Gray directory''''.
+
+Retransform Maps<: You will need to retransform all the maps in the dataTYPE from the Inplane to the Volume again since they were a casualty of reinstalling the alignment/segmentation.
+From the Volume window and while you are on the GLMs dataTYPE, '''Xform | Inplane->Volume | All Maps in Data Type | Trilinear Interpolation''''
 
 = save your alignment for use with mrVista =
 
+When you are satisfied with your alignment click '''Store''' in the lower left part of the mrRx window.  I generally rename this final alignment something like 'mrVistaAlign' using the '''Rename''' button.  Then go to the menu and select '''File | Save | mrVista Alignment'''.  This will add your alignment to the mrSession variable, with the matrix added to mrSESSION.alignment.
 
 = some comments about the underlying math =
 
