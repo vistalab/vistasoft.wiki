@@ -150,13 +150,13 @@ Comparison methods (mrRx Compare Interp/Ref)
 
 
 
-</p><p>This figure allows you to overlay the reference and prescribed slices. Three  visualizations are possible: showing the prescibed slice in red and the reference slice in blue-green, such that high overlap appears gray; showing a color-coded image of the prescribed minus the reference slice; and showing a checkerboard of alternating tiles of prescribed and reference images. These can be selected with the popup at the bottom of the figure. In addition a correlation measure, and root-mean-squared error, are shown between to the two slices. Making the slices similar entails finding a local maximum for the correlation, and a local minimum for the error.
-</p>
-
-[[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Comparison_Figure.png]]
+This figure allows you to overlay the reference and prescribed slices. Three  visualizations are possible: showing the prescibed slice in red and the reference slice in blue-green, such that high overlap appears gray; showing a color-coded image of the prescribed minus the reference slice; and showing a checkerboard of alternating tiles of prescribed and reference images. These can be selected with the popup at the bottom of the figure. In addition a correlation measure, and root-mean-squared error, are shown between to the two slices. Making the slices similar entails finding a local maximum for the correlation, and a local minimum for the error.
 
 
-<p>You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: <b>Comparison Prefs</b> | <b>Compare all slices (separate GUI)</b>. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
+[[images/350px-RxAlign_Comparison_Figure.png]]
+
+
+You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: '''Comparison Prefs | Compare all slices (separate GUI)'''. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
 
 
 Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
@@ -180,58 +180,48 @@ The above methods are usually good enough.  But you can also test a saved alignm
 
 
 
-[[https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.jpg]]
+[[images/400px-NesatresAlignmentNoROI.jpg]]
 
  Result of automatic alignment. These images are misaligned but it is hard to tell
 
 [[images/400px-NesatresAlignmentWithROI.jpg]]
 
 
-<p>The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job<p>
+The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job
 
-[[https://github.com/vistalab/vistasoft/wiki/images/400px-Hand_adjusted.jpg]]
+[[images/400px-Hand_adjusted.jpg]]
 
-<p>After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.</div></div></div>
+After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.
 
+Check the alignment in the region or ROI you care most about
+Consider the alignment in the images on the right. The top image is the result of an automatic alignment. It looks OK by eye.  When you load an ROI, however, you can see the error. The error is especially clear around the cortex/cerebellum boundary.
 
-</li></ul>
-</li><li> You can make manual adjustments to improve alignment in the <b>Rx/Ref comparison window</b>
-<ul><li> <a href="http://white/newlm/index.php/RxAlign#Before_you_start_your_own_alignments" class="external text" rel="nofollow">See section above</a> on slider, overlay, toggling, and zooming tips.
-</li></ul>
-</li><li> Check the alignment in the region or <b>ROI</b> you care most about
-</li></ul>
-<p>Consider the alignment in the images on the right. The top image is the result of an automatic alignment. It looks OK by eye.
-</p><p>When you load an ROI, however, you can see the error. The error is especially clear around the cortex/cerebellum boundary.
 After hand-editing, the alignment is much better.
-</p><p><br />
-</p>
 
-[[https://github.com/vistalab/vistasoft/wiki/images/400px-Possiblesulcalmisalign.png]]
 
-<p>Misalignment could have caused a single blob of activation near the POS to fall on the sulcus and "break up" into three pieces on the mesh</div></div></div>
-<ul><li><ul><li> Often the alignment is difficult to get to be equally good throughout all slices. A work-around is to go for the best alignment possible near the region you're interested in, and just keep notes on how bad the rest of the regions are. For example, if your project is interested in the fusiform gyrus, you should focus on aligning the central slices in that region instead of the most anterior or posterior end. <b>However</b>, what we've noticed is that if the alignment is really good, it's good over the entire range of the prescription.
-</li><li> In mrRx: <b>File -&gt; Load -&gt; mrVista ROI</b>: Lets you load a mrVista ROI which will be shown in the Rx/Ref comparison window. This should be an ROI of interest where you really need the alignment to be good. You can specifically go for the ROIs that show up as single blobs on the Inplane/Volume view, but that straddle a sulcus and break up into small pieces when shown on the mesh. A misalignment could cause a blob of activation that should be on a gyrus to shift over to a sulcus and artifically "break up" on the inflated cortical surface representation, as may be happening around the parietal-occipital fissure in the example image.
-</li><li> In order to see the ROI on the in the Rx/Ref comparison window, even if you toggle (usually they disappear on toggling), add the following code to <b>rxToggle.m</b> (written by JW)
+In mrRx: '''File | Load | mrVista ROI''' Lets you load a mrVista ROI which will be shown in the Rx/Ref comparison window. This should be an ROI of interest where you really need the alignment to be good. You can specifically go for the ROIs that show up as single blobs on the Inplane/Volume view, but that straddle a sulcus and break up into small pieces when shown on the mesh. A misalignment could cause a blob of activation that should be on a gyrus to shift over to a sulcus and artifically "break up" on the inflated cortical surface representation, as may be happening around the parietal-occipital fissure in the example image.
 
-<pre>% -------------------------------------------------------
-% -- JW ADD to show ROIs
-% get ROI info if it exists
-rxSlice = get(rx.ui.rxSlice.sliderHandle,'Value');
-rxSlice = round(rxSlice);
-prefs.method = 1;
-prefs.lineWidth = 1;
-for R = rx.rois
-   prefs.color = R.color;
-   roiCoords = vol2rx(rx, R.volCoords, 1);
-   inSlice = find(round(roiCoords(3,:))==rxSlice);
-end
-%  -------------------------------------------------------
 
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=15" title="Edit section: Alignment rumors and lore">edit</a>]</span> <span  id="Reinstalling_Alignment">Reinstalling Alignment</span></h3>
-<p>If you have to re-save a new alignment for a subject, there are several steps you need to take:
-</p>
-<ol>
-<li> <b>Save ROIs</b>: If this person has already had ROIs made and they have been saved in the local directory, you need to make sure that you save them to the shared directory because <i><b>everything in the Gray directory will get deleted.</b></i>
+In order to see the ROI on the in the Rx/Ref comparison window, even if you toggle (usually they disappear on toggling), add the following code to '''rxToggle.m''' (written by JW)
+
+      % -------------------------------------------------------
+      % -- JW ADD to show ROIs
+      % get ROI info if it exists
+      rxSlice = get(rx.ui.rxSlice.sliderHandle,'Value');
+      rxSlice = round(rxSlice);
+      prefs.method = 1;
+      prefs.lineWidth = 1;
+      for R = rx.rois
+         prefs.color = R.color;
+         roiCoords = vol2rx(rx, R.volCoords, 1);
+         inSlice = find(round(roiCoords(3,:))==rxSlice);
+      end
+      %  -------------------------------------------------------
+
+=Reinstalling_Alignment=
+If you have to re-save a new alignment for a subject, there are several steps you need to take:
+
+==Save ROIs== If this person has already had ROIs made and they have been saved in the local directory, you need to make sure that you save them to the shared directory because <i><b>everything in the Gray directory will get deleted.</b></i>
 <ul><li>You can do this moving the ROIs from the <b>Gray/ROIs</b> folder into the <b>3DAnatomy/ROIs</b> folder.
 </li></ul>
 <li> <b>Install Alignment</b>: If everything you need in the Gray directory has been backed up, you can save the new alignment.
