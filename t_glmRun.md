@@ -74,10 +74,7 @@ chdir(dataDir);
 
 <span class="comment">% There can be several data types - we're using motion compensated dated</span>
 dataType = <span class="string">'MotionComp'</span>;
-</pre><pre class="codeoutput">Undefined function or variable 'mrvDataRootPath'.
 
-Error in t_glmRun (line 12)
-dataDir = fullfile(mrvDataRootPath,'functional','vwfaLoc');
 </pre><h2>Get data structure:<a name="2"></a></h2><pre class="codeinput">vw = initHiddenInplane(); <span class="comment">% Foregoes interface - loads data silently</span>
 </pre><h2>Prepare scans for GLM<a name="3"></a></h2><pre class="codeinput">numScans = viewGet(vw, <span class="string">'numScans'</span>);
 whichScans = 1:numScans;

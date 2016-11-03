@@ -1,16 +1,15 @@
 ### Overview
 
-The following files are produced by the dtiInit analysis.  Below is information about the different files and images. 
-
+The following folders and files are produced by the dtiInit analysis. The input files are n the left: the t1.nii.gz and the dwi files.  The output files dtiInit are in the folders on the right. Detailed information about the files and images is below. 
 
               ______________ <subdir> ____________
-        _____|_____                               |
-       |           |                              |   
-    t1.nii.gz      raw                        <Directory: dtiNumDirsInterpMethod>      
-                   |                  ____________|_____________
-                dwi.nii.gz           |            |             |
-                dwi.bval            bin        dt6.mat      t1pdd.png
-                dwi.bvec             |
+              |          |                 |
+          t1.nii.gz    <ROIS>      <dti|NumDirs|InterpMethod>
+          dwi.nii.gz                       |
+          dwi.bval                _________|_______________________________________
+          dwi.bvec               |         |          |           |               |
+         Xform files            <bin>     dt6.mat   t1pdd.png    dtiInit-log.mat   <fibers>
+                                 |
                                tensors.nii.gz
                                b0.nii.gz
                                brainMask.nii.gz
@@ -21,19 +20,48 @@ The following files are produced by the dtiInit analysis.  Below is information 
                                mdStd.nii.gz
                                pddDispersion.nii.gz
 
+### Input (root folder)
 
-On the left, the t1.nii.gz and dwi files are the inputs.  The other files are produced by dtiInit.
+* T1 anatomical volume that can serve use as a background file.  If you don't have a T1, we substitute in the MNI template.  
+* The diffusion weighted data (nifti, bvecs, and bvals).  Some people put these data in a 'raw' sub-directory (not shown here)
+* ROIS - A directory where regions of interest are stored.  These are used for some types of fiber tracking, but there are no requirements
 
-* dt6.mat - Contains ...
+Some files representing transform coordinates may be found here. For example, the Xform files for acpc coordinates and for the eddy current correction can be stored here.  (Not sure why).
+
+### Output folder
+
+The name of the output folder describes two parameters of the analysis:
+
+* numDirs      - the number of diffusion directions measured
+* InterpMethod - the interpolation method
+
+Examples are dti31trilin or dti60trilinrt (robust tensor fitting). In a typical analysis, we might align the DWI data to the b=0 measurements using a trilinear interpolation method with eddy current correction turned on.
+
+### Top level output files
+
+* dt6.mat         - This file is mainly used by mrDiffusion, the DWI -user interface that is part of vistasoft
+* dtiInit-log.mat - The parameters submitted to dtiInit are stored here.  There are also data for reproducibility (various shah codes, versions, and so forth).
+* t1pdd.png       - A T1 background (either yours or the MNI template if you didn't have one) and the principal diffusion directions as an RGB overlay
+
+### The bin directory
+
+We store calculated quantities in this directory. 
+
+All of the data in this directory are in the 'aligned' and 'interpolated' coordinate frame.  Usually they are also cropped to a restricted region around the brain.  The cropping changes the <dim> from the original data.
+
 * tensors.nii.gz - Estimated diffusion tensors (different methods for computing, why we compute them)
-* b0.nii.gz - The mean b=0 data that are used for alignment.
-* brainMask.nii.gz - 
-* wmMask - White matter mask represented in the DWI data coordinate frame.
-* vectorRGB - Principal diffusion direction data as a color map
-* wmProb.nii.gz - 
-* faStd - Fractional anisotropy calculation
-* mdStd - Mean diffusivity
+* b0.nii.gz      - The mean of the b=0 measurements.  These data are resampled and interpolated the same way the data are interpolated.   alignment to the T1 anatomical (I think; but does this mean they are not aligned to the T1?  Or is this after the raw B=0 are aligned?)
+* brainMask.nii.gz - Binary mask of the brain locations (mrAnatExtractBrain.m, which uses FSL's BET)
+* wmMask         - Binary mask of the white matter locations
+* vectorRGB      - Principal diffusion direction data as a color map
+* wmProb.nii.gz  - Not sure, but its range is 0,255 for some reason
+* faStd          - Fractional anisotropy values at each brain location 
+* mdStd          - Mean diffusivity values at each brain location
 * pddDispersion - 
+
+### Fibers directory
+
+The fibers directory is where we store, um, fibers.   The directory is created, but not always used.
 
 ### Background images
 

@@ -1,18 +1,18 @@
 Some VISTASOFT functions require external software. Some of these functions are required for basic VISTASOFT functions, such as alignment (e.g., Matlab and SPM). Others are optional packages that lab members often rely upon for various things (e.g., Freesurfer, mrTrix). We describe the usages here.
 
-## VISTASOFT Required Packages
+==VISTASOFT Required Packages==
 
 The following software packages are required to use VISTASOFT. 
 
-### Matlab
+=Matlab=
 
 VISTASOFT is written in Matlab.
 
-### [[SPM]]
+=SPM=
 
- * [Download SPM5](http://www.fil.ion.ucl.ac.uk/spm/software/spm5/)
+[http://www.fil.ion.ucl.ac.uk/spm/software/spm5/ Download SPM5]
 
-Some of the code included in mrVista depends upon certain routines from SPM. Thus, anyone who plans on doing analysis with mrVista should have a copy of SPM in their Matlab path to ensure that those functions can be found. The version of SPM used by the mrVista code is '''SPM5'''. Visit the [[SPM|SPM page]] for information regarding downloading SPM5 and adding the directory to your matlab path. 
+Some of the code included in mrVista depends upon certain routines from SPM. Thus, anyone who plans on doing analysis with mrVista should have a copy of SPM in their Matlab path to ensure that those functions can be found. The version of SPM used by the mrVista code is '''SPM5'''. Visit the [[http://www.fil.ion.ucl.ac.uk/spm/ SPM]] for information regarding downloading SPM5 and adding the directory to your matlab path. 
 
 SPM is an academic software toolkit for the analysis of functional imaging data, for users familiar with the underlying statistical, mathematical and image processing concepts. For a more detailed introduction to SPM (by Friston) you can check out [http://www.fil.ion.ucl.ac.uk/spm/doc/intro/ SPM's introduction page]. 
 

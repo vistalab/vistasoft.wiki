@@ -5,7 +5,7 @@ rxAlign is a script that calls the [https://github.com/vistalab/vistasoft/blob/m
 
 ==Check your inplanes and functionals have the same prescription.==
 
-The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
+The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.
 
 [[images/rxAlign/checkInplaneFunctionAlign.png]]
 
@@ -22,7 +22,7 @@ Four figures will open on screen.
 [[images/rxAlign/rxAlignGui.png]]
 
 
-The top figure title mrRx, allows you to search for and save a transform which brings your inplanes into alignment with the volume.  The bottom left figure, labeled mrRx prescription on volume, shows a slice prescription (red lines) on your volume anatomy.  Adjusting the sliders in the mrRx window moves the slice prescription around.  The bottom center figure (labeled mrRx Prescribed Slice) shows what an in  plane given the slice prescription would look like.  The inplane chosen corresponds to the yellow line in the mRx Prescription window.  The bottom right window labeled mrRx reference slice, shows the corresponding inplane from your data.  
+The top figure title mrRx, allows you to search for and save a transform which brings your inplanes into alignment with the volume.  The bottom left figure, labeled mrRx prescription on volume, shows a slice prescription (red lines) on your volume anatomy.  Adjusting the sliders in the mrRx window moves the slice prescription around.  The bottom center figure (labeled mrRx Prescribed Slice) shows what an in  plane given the slice prescription would look like.  The inplane chosen corresponds to the yellow line in the mRx Prescription window.  The bottom right window labeled mrRx reference slice, shows the corresponding inplane from your data.
 
 In brief, you use the manual controls in the mrRx window to adjust the prescription until the mrRx Prescribed and Reference slices look as similar as possible.  Then an automatic alignment algorithm is employed to fine tune the alignment.  Once an acceptable alignment is achieved it is saved for use by mrVista.
 
@@ -35,16 +35,16 @@ In brief, you use the manual controls in the mrRx window to adjust the prescript
 
 The left-most panel contains a list of default and stored alignments.  The other 4 panels have controls for manually aligning the inplanes to the volumes. These are fairly easily understood by adjusting them and watching the affect on the slices in the prescription on volume window and the interpolated slice. A brief summary:
 
-the rxSlice slider changes which slice is currently being interpolated and compared.  the current slice is highlighted in yellow in the rxPrescription on volume window.  
+the rxSlice slider changes which slice is currently being interpolated and compared.  the current slice is highlighted in yellow in the rxPrescription on volume window.
 
 
 [[images/rxAlign/rxWindows.png]]
 
-Rot/trans step adjusts how far the interpolated inplane will move when adjusting the slider one step.  
+Rot/trans step adjusts how far the interpolated inplane will move when adjusting the rotation and translation sliders one step.
 
-The rotation and translation sliders do what they say.  
+The rotation and translation sliders do what they say.
 
-Checking or unchecking the boxes at right will flip the prescription in that plane (axial, sagittal, coronal).  
+Checking or unchecking the boxes at right will flip the prescription in that plane (axial, sagittal, coronal).
 
 
 
@@ -58,62 +58,74 @@ At Lucas, there was a screen save function that would save a dicom image with th
 
 sessionname/Raw/Anatomy/SS/
 
-And opened from the menubar at
-
-      Window>Open Screen Save Window
-
-[[images/rxAlign/750px-RxAlign_Screen_Save.png]]
-
-....replace this with a better image....
-
-
-== inplane flips ==
-
-
-== saving in progress alignments == 
+And opened from the menubar at '''Window | Open Screen Save Window'''
 
 
 
-When you’re satisfied with the coarse alignment, press the ‘Store’ button, to the lower left-hand side of the control figure, to remember these settings. You may also want to select the menu option ‘File’ | ‘Save…’ | ‘mrRx settings’ to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.
+[[images/rxAlign/RxAlign_Screen_Save.png]]
+
+
+
+
+Although this option may not be available to you, it is still very useful to obtain a screenshot of the functional slice prescription on the scout when you are at the scanner (usually available using print screen on the scanner keyboard).  Often the most time consuming step is getting the inplanes roughly aligned with the anatomy and having an image which shows where they were on the scout can greatly speed up this process. Note that the mrRx Prescription on Volume window has three toggles at the bottom that let you see the current slice alignment in the coronal, sagittal, and axial views.  This means you can get a good start on the alignment simply by moving the slices around on the volume, if you have a screenshot.
+
+== saving in progress alignments ==
+
+
+
+When you’re satisfied with the manual alignment, press the ‘Store’ button, on the lower left-hand side of the mrRx window, to store the current settings. You may also want to select the menu option '''File | Save… | mrRx settings''' to save out these settings to file.  You can always return to those settings by highlighting them in the settings list and then clicking the restore button.  You can also give them a name by highlighting them and using the rename button. It is generally a good idea to always store your manual alignment before trying one of the automatic alignment options.  Sometimes when the manual alignment is insufficiently close the output of the automatic alignment will be worse than what you started with.  In that case it is convenient to be able to quickly return to the previous state.
 
 
 
 = Algorithmic Alignment =
 
-The automatic alignment algorithms can be invoked by using the pull-down menu under Alignment.  If you have put some effort into the manual alignment it is worth saving it before this step as the alignment can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work.   
+Various automatic alignment algorithms can be invoked by using the pull-down menu under Alignment. When one finishes it will create a new setting in the mrRx window at the left. If you have put some effort into the manual alignment it is worth saving that before using the algorithms as automatic alignment can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work by highlighting the stored setting and pressing the '''Retrieve''' button.
 
 
 
 == Nestares Alignment ==
 
-Other, more automated alignments are available: the Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
+From the menu select <b>Alignment>>Fine>>Nestares Code</b>.  The Nestares code refers to the alignment method developed by Oscar Nestares and David Heeger, described in this paper:
 
-[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1]
-
-Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volumes. Magn Reson Med. 43(5):705-15.
+[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&amp;db=pubmed&amp;dopt=Abstract&amp;list_uids=10800036&amp;query_hl=1 Nestares O, Heeger DJ, 2000 Robust multiresolution alignment of MRI brain volumes. Magn Reson Med. 43(5):705-15.]
 
 == Mutual Information ==
 
-The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see
-the <b>spm_coreg</b> function in SPM2
+The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see the '''spm_coreg''' function in SPM5)
+
+The code that performs this is '''rxFineMutualInf'''. These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex).
+
 
 
 == Point based alignment ==
 
 Point alignment is an option, though often not necessary. Point alignment works best when you are pretty close to a good alignment. It should always be your last step.
 
-It is important to pick clear and reproducible points whenever you are using this feature. <b>T-junctions</b> in the gray matter are usually the most point-like structure in the brain.
+It is important to pick clear and reproducible points whenever you are using this feature. '''T-junctions''' in the gray matter are usually the most point-like structure in the brain.
 
-Choosing points is also easier and more accurate when you <b>zoom in</b> on a brain section.
 
-It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.  
+
+To add points go to the pull down menu and select '''Edit | Points | Add Points'''.
+The the mrRx Reference Slice figure will turn yellow. Select a point on the reference slice for which you can find the corresponding point in the prescribed slice.
+
+
+[[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png]]
+
 
 Select the corresponding point on the prescribed slice. Repeat the process for as many points as you want to add. Press the right mouse button to stop adding points.
 
+
+
 Switch to another slice, and add more corresponding points (you can do a series of even slices followed by a series of odd slices). It’s a good idea to select points in early, middle, and late slices in the inplanes, to avoid have the alignment be close for one area, but get progressively worse away from that region.
 
- Store the prescription settings, using the ‘Store’ button, before computing the from-points alignment.
- Select <b>Alignment</b> | <b>Fine</b> | <b>From Selected Points</b>. A new alignment will be created, and stored under the name <b>Point Alignment. Feedback will be provided on the amount of error between each point and the computed ideal point. If one point has a much higher error than the other points, it was likely poorly chosen (the points on the reference and prescribed slices don’t really correspond). You can delete the points using ‘Edit’ | ‘Points’ | ‘Delete Points’ &lt;Ctrl-D&gt;. A good alignment has an error of less than 1 for all points.
+It is a good idea to store the current prescription settings, using the ‘Store’ button in the mrRx window, before computing the from-points alignment.
+
+Select '''Alignment | Fine | From Selected Points'''. A new alignment will be created, and stored under the name '''Point Alignment'''. Feedback will be provided on the amount of error between each point and the computed ideal point. If one point has a much higher error than the other points, it was likely poorly chosen (the points on the reference and prescribed slices don’t really correspond). You can delete the points using '''Edit | Points | Delete Points''' &lt;Ctrl-D&gt;. A good alignment has an error of less than 1 for all points.
+
+
+Choosing points can be easier and more accurate when you '''zoom in''' on a brain section.
+
+It is also useful to go through and put 3-4 points for every few even slices in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the odd slices.
 
 
 = Check Alignment=
@@ -122,13 +134,13 @@ Switch to another slice, and add more corresponding points (you can do a series 
 
 ==mrRx compare Interpolation/Reference==
 
- When the same features are visible in each slice, select the menu option ‘Window’ | ‘Open Rx/Ref Comparison Window’. A new figure will open up to the lower left:
+ When the same features are visible in each slice, select the menu option '''Window | Open Rx/Ref Comparison Window'''. A new figure will open up to the lower left:
 
 
 
-Comparison methods (mrRx Compare Interp/Ref
+Comparison methods (mrRx Compare Interp/Ref)
 
-<b>Overlay (red/blue)</b>: Here it is helpful to adjust the amount of red and blue contributed from each image by adjusting the <b>Rx alpha</b> and <b>Ref alpha</b> sliders until you can make out the outlines of both brains.
+'''Overlay (red/blue)'': Here it is helpful to adjust the amount of red and blue contributed from each image by adjusting the Rx alpha and <b>Ref alpha</b> sliders until you can make out the outlines of both brains.
 </li><li> <b>Thresholded Overlay </b>: This is one of my favorites as the different images seem easier to see than in the default method of red/blue overlay. I adjust the <b>Ref alpha</b> downwards (so that the red heat map starts to reveal more and more brain underneath. I dial the alpha down until I just start to see outlines of sulci and ventricles, and then all I have to do is try to match up the outlines.
  <b>Checkerboard</b>: The usefulness of this method relies you your finding a slice where the checkerboards split some kind of outline (e.g., a long sulcus), such that you can try to match up the trajectory of the line across the different images. You can also make the checkerboard checks larger by editing <b>rxCompare case 3</b>: <b>compareImg = regMosaic(A, B, 10)</b> (change the third number to a smaller number like 5.
 </li><li> <b>Subtract</b>: Before interpreting this map, make sure you have chosen in, in the mrRx Compare Interp/Ref window, <b>Comparison Prefs-&gt; Use mrAlign Intensity Correction</b>, otherwise you will mostly be seeing intensity inhomogeneity regions, not regions of misalignment.
@@ -145,72 +157,34 @@ Comparison methods (mrRx Compare Interp/Ref
 
 
 <p>You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: <b>Comparison Prefs</b> | <b>Compare all slices (separate GUI)</b>. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
-</p><p>6)      To get a fine manual alignment, you can select corresponding points on the reference and prescribed slices:
-</p><p>a)      Select <b>Edit</b> | <b>Points</b> | <b>Add Points</b>&lt;Ctrl-P&gt;
-</p><p>b)      The Reference figure will turn yellow. Select a point on the reference slice for which you can find the corresponding point in the prescribed slice.
-</p>
 
-[[https://github.com/vistalab/vistasoft/wiki/images/350px-RxAlign_Select_Point.png]]
+
+Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
 
 
 ==Examine Mean Map on Volume in mrVista==
 
 
-<
-</p><p>7)      
-</pre>
-<p>If you are saving over a previous alignment, you will want to re-install the segmentation using the menu
-</p>
-<pre>Gray &gt;&gt; Gray/White Segmentation &gt;&gt; Install or Reinstall Segmentation
-</pre>
-<p>in the mrVista view.
-If you just want to save the alignment settings without saving it as the main alignment, select
-</p>
-<pre>File &gt;&gt; Save... &gt;&gt; mrRx Settings
-</pre>
-<p>This will create a file <b>mrRxSettings.mat</b> in the current directory, containing a list of all alignment settings.
-
-/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=6" title="Edit section: User tips on achieving a good Inplane-&amp;gt;Volume alignment"
 
 
 
- Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
+==Using ROIs to check your alignment==
 
-<h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=10" title="Edit section: Alignment Settings">edit</a>]</span> <span class="mw-headline" id="Alignment_Settings">Alignment Settings</span></h4>
-<p>After you open RxAlign, you will have a list of different settings in the top left corner (add examples here).
-</p>
+The above methods are usually good enough.  But you can also test a saved alignment in the following way (somewhat time consuming).
 
- In addition to storing alignments, anytime you use any fine or coarse alignments like Point Alignment or Mutual Information, this alignment will be stored in the settings. Make sure to erase any unnecessary settings by highlighting and deleting.
-</li></ul>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=11" title="Edit section: Initial coarse alignment">edit</a>]</span> <span class="mw-headline" id="Initial_coarse_alignment">Initial coarse alignment</span></h3>
-<p>This is likely the first thing you will do in adjusting your alignment. Open a saved screen shot of your prescription (if it exists). From the mrRx window, go to <b>Window -&gt; Open Screen Save Window</b>
-</p>
-<ul><li> Try to match up your '<b>mrRx Prescription on Volume Window'</b> to your screen shot.
-</li><li> HOWEVER, if you do not have a SS, try to do a coarse alignment by hand and check to make sure:
-<ul><li> The hemispheres match up (i.e., the inplanes and volume anatomy are not incorrectly right/left flipped relative to eachother)
-</li><li> Slices are close in the anterior/posterior position, up/down position, and close in terms of the slice angle.
-</li><li> This step is usually not necessary if the initial default alignment is close enough. &lt;picture of initial close coarse alignment&gt;
-</li></ul>
-</li></ul>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=12" title="Edit section: Automatic Alignment">edit</a>]</span> <span class="mw-headline" id="Automatic_Alignment">Automatic 
-<ul><li> <b>Mutual information</b> (<a href="http://white/newlm/index.php/Alignment#Mutual_Information_Alignment" class="external text" rel="nofollow">References</a>):
-<ul><li> If you were able to use the SS for alignment or you were successful in coarse aligning the inplane and volume by hand, use <b>Alignment -&gt; Fine -&gt; Using Mutual Information.</b>
-<ul><li> Whenever you are using <b>Alignment -&gt; Fine</b>, you are starting from the current mrRx settings instead of the initial default settings.
-</li></ul>
-</li><li> If the initial default alignment was acceptable and you didn't do any coarse hand alignment, use <b>Alignment -&gt;Coarse -&gt; mrAlignMI</b>
-</li></ul>
-</li><li> <b>Nestares</b>:
-<ul><li> This is another algorithmic option, but in our limited experience, MI seems better.
-</li><li> <a href="http://white/newlm/index.php/RxAlign#rxAlign_Walkthrough" class="external text" rel="nofollow">More info and a reference are listed as step 7 in the walk-through</a>
-</li></ul>
-</li></ul>
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=13" title="Edit section: Fine manual alignment">edit</a>]</span> <span class="mw-headline" id="Fine_manual_alignment">Fine manual alignment</span></h3>
+1.  save an alignment to mrVista
+2.  generate a segmentation in mrVista (put link here)
+3.  draw an ROI on the gray view in a region you want very carefully aligned.  One way would be to load the mean map and then select the region of cortex (you could pick all of it) and then restrict the ROI to gray and save.
+4. open rxAlign and load the ROI.
+5.  see where the ROI appears on the interpolated slice.
+
+
 
 [[https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentNoROI.jpg]]
 
  Result of automatic alignment. These images are misaligned but it is hard to tell
 
-[[(https://github.com/vistalab/vistasoft/wiki/images/400px-NesatresAlignmentWithROI.jpg]]
+[[images/400px-NesatresAlignmentWithROI.jpg]]
 
 
 <p>The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job<p>
@@ -238,8 +212,7 @@ After hand-editing, the alignment is much better.
 <ul><li><ul><li> Often the alignment is difficult to get to be equally good throughout all slices. A work-around is to go for the best alignment possible near the region you're interested in, and just keep notes on how bad the rest of the regions are. For example, if your project is interested in the fusiform gyrus, you should focus on aligning the central slices in that region instead of the most anterior or posterior end. <b>However</b>, what we've noticed is that if the alignment is really good, it's good over the entire range of the prescription.
 </li><li> In mrRx: <b>File -&gt; Load -&gt; mrVista ROI</b>: Lets you load a mrVista ROI which will be shown in the Rx/Ref comparison window. This should be an ROI of interest where you really need the alignment to be good. You can specifically go for the ROIs that show up as single blobs on the Inplane/Volume view, but that straddle a sulcus and break up into small pieces when shown on the mesh. A misalignment could cause a blob of activation that should be on a gyrus to shift over to a sulcus and artifically "break up" on the inflated cortical surface representation, as may be happening around the parietal-occipital fissure in the example image.
 </li><li> In order to see the ROI on the in the Rx/Ref comparison window, even if you toggle (usually they disappear on toggling), add the following code to <b>rxToggle.m</b> (written by JW)
-</li></ul>
-</li></ul>
+
 <pre>% -------------------------------------------------------
 % -- JW ADD to show ROIs
 % get ROI info if it exists
@@ -270,35 +243,19 @@ end
 <ul><li>From the Volume window and while you are on the GLMs dataTYPE, Xform-&gt; 'Inplane-&gt;Volume'-&gt; All Maps in Data Type-&gt; Trilinear Interpolation</ol>
 </li></ul>
 
+= save your alignment for use with mrVista =
 
 
-<h3><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=2" title="Edit section: Background about mrRx">edit</a>]</span> <span class="mw-headline" id="Background_about_mrRx"> Background about mrRx </span></h3>
-<p><a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> (for “mister prescribe”) is a Matlab tool for applying a slice prescription onto an anatomical volume. This slice prescription can be described mathematically as a <a href="http://en.wikipedia.org/wiki/Affine_transformation" class="external text" rel="nofollow">4x4 affine transformation matrix</a>. This matrix maps between coordinates in the original volume matrix, and a new coordinate space, which we call the "prescription".
-</p><p>In general, this tool doesn't require a second volume to make a prescription: you could test a prescription before going to the scanner, for instance (details for things like this are on the main <a href="/group/vista/cgi-bin/wiki/index.php/MrRx" title="MrRx">mrRx</a> page). However, when you call <b>rxAlign</b>, you are specifically trying to make a prescription that matches the <a href="/group/vista/cgi-bin/wiki/index.php/Inplane" title="Inplane">Inplane</a> anatomies for your <a href="/group/vista/cgi-bin/wiki/index.php/MrVista" title="MrVista">mrVista</a> session.
-</p><p>rxAlign allows you to perform both automatic and manual alignment steps. You can save this 4x4 matrix in a number of formats, including the one used in the mrSESSION.alignment field. It allows you to alter translation and rotation settings (and, when necessary, flipping the volume along one axis or another); shows the ‘interpolated’ inplane slices that result for these settings; and lets you compare those images to a reference image. In this case, the reference images are the inplane images collected during the scanning session. The goal is to make the interpolated inplanes as much like the collected inplanes as possible.
-</p>
-<h4><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=3" title="Edit section: The math part">edit</a>]</span> <span class="mw-headline" id="The_math_part"> The math part </span></h4>
-<p>Here's a rough guide to how the mapping works: suppose you have a set of coordinates in your inplane anatomy, which you keep in a matrix you call <b>InplaneCoords</b>. <b>InplaneCoords</b> is a matrix with 3 rows and several (<i>N</i>) columns: each column is the (row, column, slice) position of a voxel, respectively, in the inplane anatomy data matrix. What you want to know is, what is the set of coordinates in my reference volume anatomy which match these inplane coordinates? We can name this desired matrix <b>VolumeCoords</b>. The mapping we want would be:
-</p>
-<pre><b>VolumeCoords</b> = <b>Xform</b> * [<b>InplaneCoords</b>; <b>ones vector</b>]
-</pre>
-<p>In this case, <b>Xform</b> is the 4x4 affine matrix that you edit in mrRx, and the <b>ones vector</b> is just a vector of ones, one for each column in <b>VolumeCoords</b>. (We need this vector, to allow <b>Xform</b> to contain a set of translation terms, which don't depend on the particular coordinates in <b>VolumeCoords</b>.) <b>InplaneCoords</b> will be a 4 x <i>N</i> matrix, with each row representing the inplane coordinates for the cooresponding column in <b>VolumeCoords</b>.
-</p><p>(One note about this: The mrSESSION.alignment matrix applies transformations in which the rotations are relative to the point (1,1,1), which is the upper left-hand corner of the first inplane slice. mrRx always rotates about the center of a volume; but again, this is accounted for when the alignment is saved.)
-</p>
-<h2><span class="editsection">[<a href="/group/vista/cgi-bin/wiki/index.php?title=RxAlign&amp;action=edit&amp;section=4" title="Edit section: Calling mrAlignMI alignment from mrRx">edit</a>]</span> <span class="mw-headline" id="Calling_mrAlignMI_alignment_from_mrRx"> Calling mrAlignMI alignment from mrRx </span></h2>
-<p>You can run the same alignment steps as in mrAlignMI, by first starting <strong class="selflink">rxAlign</strong> (step 1 below) and selecting
-the menu:
-</p>
-<pre>Alignment &gt;&gt; Coarse &gt;&gt; Mutual Information (mrAlignMI)
-</pre>
-<p>The code that performs this is <b>rxFineMutualInf</b>.  This alignment tool gets an initial coarse alignment
-from the anatomy headers (if available; they're traditionally in Raw/Anatomy/Inplane), and optimizes using the
-spm mutual information code. If you want to use this code, but start from your current settings in mrRx rather
-than from the header information, select:
-</p>
-<pre> Alignment &gt;&gt; Fine &gt;&gt; Mutual Information (mrAlignMI)
-</pre>
-<p>These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex). Also note that by default, the code compensates for intensity gradients. This and other parameters can be adjusted by invoking the command (<b>rxFineMutualInf</b>) from the command line.
-</p>
+= some comments about the underlying math =
 
-he Control figure contains controls for setting a <a href="http://en.wikipedia.org/wiki/Affine_transform" class="external text" rel="nofollow">4x4 affine transformation</a> which can be applied to the volume anatomy (vAnatomy) to produce the inplane prescription. The Rx figure shows where on the vAnatomy the prescription lies. The Prescribed Slice figure shows an an interpolated slice from the vAnatomy, after the transformation has been applied. The Reference Slice figure shows the equivalent slice from the inplane anatomies.
+'''mrRx''' (for “mister prescribe”) is a Matlab tool for applying a slice prescription onto an anatomical volume. This slice prescription can be described mathematically as an [http://en.wikipedia.org/wiki/Affine_transformation affine transformation matrix]. This matrix maps between coordinates in the original volume matrix, and a new coordinate space, which we call the '''"prescription"'''.
+
+Here's a rough guide to how the mapping works: suppose you have a set of coordinates in your inplane anatomy, which you keep in a matrix you call '''InplaneCoords'''. InplaneCoords is a matrix with 3 rows and several (N) columns: each column is the (row, column, slice) position of a voxel in the inplane anatomy data matrix. What you want to know is, what is the set of coordinates in my reference volume anatomy which match these inplane coordinates? We can name this desired matrix '''VolumeCoords'''. The mapping we want would be:
+
+VolumeCoords = Xform * [InplaneCoords; ones vector]
+
+In this case, '''Xform''' is the 4x4 affine matrix that you edit in mrRx, and the '''ones vector''' is just a vector of ones, one for each column in '''VolumeCoords'''.
+
+One note about this: The mrSESSION.alignment matrix applies transformations in which the rotations are relative to the point (1,1,1), which is the upper left-hand corner of the first inplane slice. mrRx always rotates about the center of a volume; but again, this is accounted for when the alignment is saved.
+
+
