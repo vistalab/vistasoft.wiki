@@ -5,7 +5,7 @@ rxAlign is a script that calls the [https://github.com/vistalab/vistasoft/blob/m
 
 ==Check your inplanes and functionals have the same prescription.==
 
-The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.  
+The assumption is that you have collected images of anatomical slices that have the same prescription as your functional data.  The transformation which aligns the anatomical slices to the volume anatomy can then be applied to the functional images. Therefore, before doing the alignment it is always worth verifying that your inplanes and your functional images have the same prescription.  This can be done by looking at the mean maps for each run on the inplanes in mrVista.
 
 [[images/rxAlign/checkInplaneFunctionAlign.png]]
 
@@ -22,7 +22,7 @@ Four figures will open on screen.
 [[images/rxAlign/rxAlignGui.png]]
 
 
-The top figure title mrRx, allows you to search for and save a transform which brings your inplanes into alignment with the volume.  The bottom left figure, labeled mrRx prescription on volume, shows a slice prescription (red lines) on your volume anatomy.  Adjusting the sliders in the mrRx window moves the slice prescription around.  The bottom center figure (labeled mrRx Prescribed Slice) shows what an in  plane given the slice prescription would look like.  The inplane chosen corresponds to the yellow line in the mRx Prescription window.  The bottom right window labeled mrRx reference slice, shows the corresponding inplane from your data.  
+The top figure title mrRx, allows you to search for and save a transform which brings your inplanes into alignment with the volume.  The bottom left figure, labeled mrRx prescription on volume, shows a slice prescription (red lines) on your volume anatomy.  Adjusting the sliders in the mrRx window moves the slice prescription around.  The bottom center figure (labeled mrRx Prescribed Slice) shows what an in  plane given the slice prescription would look like.  The inplane chosen corresponds to the yellow line in the mRx Prescription window.  The bottom right window labeled mrRx reference slice, shows the corresponding inplane from your data.
 
 In brief, you use the manual controls in the mrRx window to adjust the prescription until the mrRx Prescribed and Reference slices look as similar as possible.  Then an automatic alignment algorithm is employed to fine tune the alignment.  Once an acceptable alignment is achieved it is saved for use by mrVista.
 
@@ -35,16 +35,16 @@ In brief, you use the manual controls in the mrRx window to adjust the prescript
 
 The left-most panel contains a list of default and stored alignments.  The other 4 panels have controls for manually aligning the inplanes to the volumes. These are fairly easily understood by adjusting them and watching the affect on the slices in the prescription on volume window and the interpolated slice. A brief summary:
 
-the rxSlice slider changes which slice is currently being interpolated and compared.  the current slice is highlighted in yellow in the rxPrescription on volume window.  
+the rxSlice slider changes which slice is currently being interpolated and compared.  the current slice is highlighted in yellow in the rxPrescription on volume window.
 
 
 [[images/rxAlign/rxWindows.png]]
 
-Rot/trans step adjusts how far the interpolated inplane will move when adjusting the rotation and translation sliders one step.  
+Rot/trans step adjusts how far the interpolated inplane will move when adjusting the rotation and translation sliders one step.
 
-The rotation and translation sliders do what they say.  
+The rotation and translation sliders do what they say.
 
-Checking or unchecking the boxes at right will flip the prescription in that plane (axial, sagittal, coronal).  
+Checking or unchecking the boxes at right will flip the prescription in that plane (axial, sagittal, coronal).
 
 
 
@@ -58,17 +58,15 @@ At Lucas, there was a screen save function that would save a dicom image with th
 
 sessionname/Raw/Anatomy/SS/
 
-And opened from the menubar at
+And opened from the menubar at <b>Window | Open Screen Save Window<b/>
 
-      Window>Open Screen Save Window
+[[images/rxAlign/RxAlign_Screen_Save.png]]
 
-[[images/rxAlign/750px-RxAlign_Screen_Save.png]]
 
-....replace this with a better image....
 
 Although this option may not be available to you, it is still very useful to obtain a screenshot of the functional slice prescription on the scout when you are at the scanner (usually available using print screen on the scanner keyboard).  Often the most time consuming step is getting the inplanes roughly aligned with the anatomy and having an image which shows where they were on the scout can greatly speed up this process. Note that the mrRx Prescription on Volume window has three toggles at the bottom that let you see the current slice alignment in the coronal, sagittal, and axial views.  This means you can get a good start on the alignment simply by moving the slices around on the volume, if you have a screenshot.
 
-== saving in progress alignments == 
+== saving in progress alignments ==
 
 
 
@@ -78,7 +76,7 @@ When you’re satisfied with the manual alignment, press the ‘Store’ button,
 
 = Algorithmic Alignment =
 
-Various automatic alignment algorithms can be invoked by using the pull-down menu under Alignment. When one finishes it will create a new setting in the mrRx window at the left. If you have put some effort into the manual alignment it is worth saving that before using the algorithms as automatic alignmet can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work by highlighting the stored setting and pressing the Retrieve button.     
+Various automatic alignment algorithms can be invoked by using the pull-down menu under Alignment. When one finishes it will create a new setting in the mrRx window at the left. If you have put some effort into the manual alignment it is worth saving that before using the algorithms as automatic alignmet can sometimes end up with a worse looking alignment than the one it began with.  This is more likely when the alignment between the inplanes and interpolated slices is not similar already.  When this happens it saves time to be able to return previous work by highlighting the stored setting and pressing the Retrieve button.
 
 
 
@@ -112,7 +110,7 @@ The the mrRx Reference Slice figure will turn yellow. Select a point on the refe
 
 Choosing points can be easier and more accurate when you <b>zoom in</b> on a brain section.
 
-It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.  
+It is also useful to go through and put <b>3-4 points</b> for every few <b>even slices</b> in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the <b>odd slices</b>.
 
 Select the corresponding point on the prescribed slice. Repeat the process for as many points as you want to add. Press the right mouse button to stop adding points.
 
