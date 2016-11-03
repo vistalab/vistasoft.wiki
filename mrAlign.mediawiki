@@ -134,7 +134,7 @@ It is also useful to go through and put 3-4 points for every few even slices in 
 
 ==mrRx compare Interpolation/Reference==
 
- When the same features are visible in each slice, select the menu option '''Window | Open Rx/Ref Comparison Window'''. A new figure will open up to the lower left:
+When the same features are visible in each slice, select the menu option '''Window | Open Rx/Ref Comparison Window'''. A new figure will open up to the lower left:
 
 
 
@@ -159,7 +159,7 @@ This figure allows you to overlay the reference and prescribed slices. Three  vi
 You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: '''Comparison Prefs | Compare all slices (separate GUI)'''. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
 
 
-Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, <b>nToggles</b>), or the speed at which the toggling occurs (line 37, <b>pause(0.15)</b>) by editing <b>rxToggle.m</b>
+Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, '''nToggles'''), or the speed at which the toggling occurs (line 37, '''pause(0.15)''') by editing '''rxToggle.m'''
 
 
 ==Examine Mean Map on Volume in mrVista==
