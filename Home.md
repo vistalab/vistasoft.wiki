@@ -27,6 +27,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [Segmentation](Segmentation) 
   + [Alignment of functional to anatomical](mrAlign) - Aligning various modalities to T1-anatomical
   + [[Flat]]
+  + [Visual-maps-from-anatomy]  - The Benson Gear to find maps from T1
 * [Functional MRI](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/MrVista)
   + [Retinotopy tutorial](Retinotopy Tutorial) - Traveling wave
   + [Population receptive fields](pRF methods)
