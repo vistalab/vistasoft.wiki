@@ -135,31 +135,18 @@ Choosing points can be easier and more accurate when you '''zoom in''' on a brai
 There are several different methods for overlaying the interpolated and reference inplanes in order to inspect an alignment.
 
 When the same features are visible in each slice, select the menu option '''Window | Open Rx/Ref Comparison Window'''. A new figure will open up to the lower left:
+
+
 [[images/rxAlign/RxAlign_Screen_Save.png]]
 
-
-Comparison methods (mrRx Compare Interp/Ref)
-
-'''Overlay (red/blue)'': Here it is helpful to adjust the amount of red and blue contributed from each image by adjusting the Rx alpha and <b>Ref alpha</b> sliders until you can make out the outlines of both brains.
-</li><li> <b>Thresholded Overlay </b>: This is one of my favorites as the different images seem easier to see than in the default method of red/blue overlay. I adjust the <b>Ref alpha</b> downwards (so that the red heat map starts to reveal more and more brain underneath. I dial the alpha down until I just start to see outlines of sulci and ventricles, and then all I have to do is try to match up the outlines.
- <b>Checkerboard</b>: The usefulness of this method relies you your finding a slice where the checkerboards split some kind of outline (e.g., a long sulcus), such that you can try to match up the trajectory of the line across the different images. You can also make the checkerboard checks larger by editing <b>rxCompare case 3</b>: <b>compareImg = regMosaic(A, B, 10)</b> (change the third number to a smaller number like 5.
-</li><li> <b>Subtract</b>: Before interpreting this map, make sure you have chosen in, in the mrRx Compare Interp/Ref window, <b>Comparison Prefs-&gt; Use mrAlign Intensity Correction</b>, otherwise you will mostly be seeing intensity inhomogeneity regions, not regions of misalignment.
-</li><li> <b>Correlation [R] values</b>: If you have trained your eye well to know what a good alignment looks like (e.g., by trying many yourself and looking at many examples), you can safely ignore this number. There does not seem to be a value at which you can rest assured you have a good alignment, correlations vary from alignment to alignment, and the number may actually go down if you have a good brain alignment (e.g., if the skull misalignment then becomes large). <i>Trust your eye, not this number</i>.
-
-
-
-
-
-This figure allows you to overlay the reference and prescribed slices. Three  visualizations are possible: showing the prescibed slice in red and the reference slice in blue-green, such that high overlap appears gray; showing a color-coded image of the prescribed minus the reference slice; and showing a checkerboard of alternating tiles of prescribed and reference images. These can be selected with the popup at the bottom of the figure. In addition a correlation measure, and root-mean-squared error, are shown between to the two slices. Making the slices similar entails finding a local maximum for the correlation, and a local minimum for the error.
-
-
-[[images/350px-RxAlign_Comparison_Figure.png]]
+This figure allows you to overlay the reference and prescribed slices. Three  visualizations are possible: showing the prescibed slice in red and the reference slice in blue-green, such that high overlap appears gray; showing a color-coded image of the prescribed minus the reference slice; and showing a checkerboard of alternating tiles of prescribed and reference images. These can be selected with the popup at the bottom of the figure. In addition a correlation measure, and root-mean-squared error, are shown between to the two slices. Making the slices similar entails finding a local maximum for the correlation, and a local minimum for the error.  You should trust your eye over these values.
 
 
 You can toggle between two images with the toggle button at the lower right-hand corner of the comparison figure. In addition, there is a menu option on the Comparison Figure: '''Comparison Prefs | Compare all slices (separate GUI)'''. A new window will open with the two volumes superimposed. You can set both volumes to a grayscale colormap using Ctrl-5; and toggle between the two quickly using Ctrl-T.
 
 
 Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit toggle, and not be able to distinguish when the toggling switches between the Rx image and the Ref image. In reality, this will never actually happen. But you can get close. For novice togglers, it might be helpful to change the number of times (line 16, '''nToggles'''), or the speed at which the toggling occurs (line 37, '''pause(0.15)''') by editing '''rxToggle.m'''
+
 
 
 ==Examine Mean Map on Volume in mrVista==
