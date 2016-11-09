@@ -93,7 +93,7 @@ From the menu select <b>Alignment>>Fine>>Nestares Code</b>.  The Nestares code r
 
 The Mutual-Information alignment refers to a mutual-information based metric which uses the SPM co-registration tools (see the '''spm_coreg''' function in SPM5)
 
-The code that performs this is '''rxFineMutualInf'''. These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex).
+The code that performs this is [https://github.com/vistalab/vistasoft/blob/master/mrAnatomy/mrRx/rxFineMutualInf.m '''rxFineMutualInf''']. These steps seem to produce high-quality alignments for many prescriptions. The one exception seems to be high-resolution sessions in which the prescription covers a very small part of the whole brain (e.g., part of one hemisphere). The code seems to do well for more common prescriptions using a surface coil, which only cover the posterior part of the brain (but a large amount of this cortex).
 
 
 
@@ -125,7 +125,6 @@ Select '''Alignment | Fine | From Selected Points'''. A new alignment will be cr
 
 Choosing points can be easier and more accurate when you '''zoom in''' on a brain section.
 
-It is also useful to go through and put 3-4 points for every few even slices in the brain, making sure to cover lateral, medial, ventral and dorsal parts of the brain evenly. You can then repeat this for the odd slices.
 
 
 = Check Alignment=
