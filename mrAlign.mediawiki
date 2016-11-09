@@ -126,6 +126,9 @@ Select '''Alignment | Fine | From Selected Points'''. A new alignment will be cr
 Choosing points can be easier and more accurate when you '''zoom in''' on a brain section.
 
 
+= save your alignment for use with mrVista =
+
+When you are satisfied with your alignment click '''Store''' in the lower left part of the mrRx window.  I generally rename this final alignment something like 'mrVistaAlign' using the '''Rename''' button.  Then go to the menu and select '''File | Save | mrVista Alignment'''.  This will add your alignment to the mrSession variable, with the matrix added to the mrSESSION.alignment field.
 
 = Check Alignment=
 
@@ -222,9 +225,6 @@ Note:  Reinstalling the segmentation will also ''''delete everything in the Gray
 Retransform Maps<: You will need to retransform all the maps in the dataTYPE from the Inplane to the Volume again since they were a casualty of reinstalling the alignment/segmentation.
 From the Volume window and while you are on the GLMs dataTYPE, '''Xform | Inplane->Volume | All Maps in Data Type | Trilinear Interpolation''''
 
-= save your alignment for use with mrVista =
-
-When you are satisfied with your alignment click '''Store''' in the lower left part of the mrRx window.  I generally rename this final alignment something like 'mrVistaAlign' using the '''Rename''' button.  Then go to the menu and select '''File | Save | mrVista Alignment'''.  This will add your alignment to the mrSession variable, with the matrix added to mrSESSION.alignment.
 
 = some comments about the underlying math =
 
