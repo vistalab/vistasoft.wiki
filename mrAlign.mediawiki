@@ -132,9 +132,10 @@ Choosing points can be easier and more accurate when you '''zoom in''' on a brai
 
 
 ==mrRx compare Interpolation/Reference==
+There are several different methods for overlaying the interpolated and reference inplanes in order to inspect an alignment.
 
 When the same features are visible in each slice, select the menu option '''Window | Open Rx/Ref Comparison Window'''. A new figure will open up to the lower left:
-
+[[images/rxAlign/RxAlign_Screen_Save.png]]
 
 
 Comparison methods (mrRx Compare Interp/Ref)
