@@ -1,14 +1,14 @@
-(http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software)
+[http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software old vistasoft link]
 
 The Vistalab Software Tools are the work of many people who came through the Wandell lab. We continue to work on revisions, improvements and bug fixes. 
 
-In addition to using github to manage and share the code, we distribute sample data sets using [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki). These data are used in conjunction with the tutorial scripts [Tutorials](https://github.com/vistalab/vistasoft/tree/master/tutorials) and validation scripts [mrTest](https://github.com/vistalab/vistasoft/tree/master/mrTest).
+In addition to using github to manage and share the code, we distribute sample data sets using the [https://github.com/isetbio/RemoteDataToolbox/wiki Remote Data Toolbox]. These data are used in conjunction with the tutorial scripts [https://github.com/vistalab/vistasoft/tree/master/tutorials Tutorials] and validation scripts [mrTest https://github.com/vistalab/vistasoft/tree/master/mrTest mrTest].
 
-Unless otherwise noted, our code is released under the [GPL](http://www.gnu.org/copyleft/gpl.html). The authors of the code (usually noted in the comments of each source file) retain all copyrights.
+Unless otherwise noted, our code is released under the [http://www.gnu.org/copyleft/gpl.html GPL]. The authors of the code (usually noted in the comments of each source file) retain all copyrights.
 
-## VISTASOFT 
+=VISTASOFT= 
 
-[VISTASOFT](https://github.com/vistalab/vistasoft) is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
+[https://github.com/vistalab/vistasoft VISTASOFT] is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
 
 * [[MrVista]] - fMRI tools 
 * [[Anatomical Methods|MrAnatomy]] - Anatomical 
