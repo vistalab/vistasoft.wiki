@@ -163,10 +163,14 @@ Toggling in the Rx/Ref Comparison Window is useful. The ideal would be to hit to
 The above methods are usually good enough.  But you can also test a saved alignment in the following way (somewhat time consuming).
 
 1.  save an alignment to mrVista
-2.  generate a segmentation in mrVista (put link here)
+
+2.  generate a [https://github.com/vistalab/vistasoft/wiki/Segmentation segmentation in mrVista] 
+
 3.  draw an ROI on the gray view in a region you want very carefully aligned.  One way would be to load the mean map and then select the region of cortex (you could pick all of it) and then restrict the ROI to gray and save.
-4. open rxAlign and load the ROI.
-5.  see where the ROI appears on the interpolated slice.
+
+4.. open rxAlign and load the ROI.
+
+5. see where the ROI appears on the interpolated slice.
 
 
 
