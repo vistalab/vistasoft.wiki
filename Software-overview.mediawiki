@@ -106,7 +106,7 @@ Early papers describing the MicroTrack principles: PUT THEM HERE. MICCAI papers 
 
 The [[Troubleshooting|Troubleshooting Page]] contains helpful information regarding compiling/mex issues, SPM, and dealing with software versions. Please visit the page if you're experiencing problems. If you've solved a problem, or have found a solution elsewhere please tap into your altruistic side and post it in the [[Troubleshooting|Troubleshooting Page]]. 
 
-=[[Code validation|Code validation/testing]]=
+==[[Code validation|Code validation/testing]]==
 
 Vistasoft validation functions exist to ensure that the integrity of the code base. There are three main reasons to use validation functions. First, if you have made changes to the code base and would like to commit your changes to the repository, we ask that you first run all validation functions. This will reduce the likelihood of introducing bugs in the code. Second, if you upgrade your computer environment (OS, Matlab version, etc), you may want to ensure that vistasoft code runs properly. Third, by periodically running the validation code, we hope to root out as many past bugs that slipped into the system as possible.
 
@@ -158,9 +158,9 @@ should return true.
 
 ==Advanced usage==
 
-[Try writing the test for your code before you start writing the actual code](http://www.agiledata.org/essays/tdd.html). 
+[http://www.agiledata.org/essays/tdd.html Try writing the test for your code before you start writing the actual code]. 
 
-===Bug Reports===
+==Bug Reports==
 
 If you are using mrVista and encounter a bug, please report it on the github Issues page. We keep track of this page, and will do our best to respond in a reasonable amount of time. We do ask that you check the Issues to see if this is an issue with a known fix. 
 
