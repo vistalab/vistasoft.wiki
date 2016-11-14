@@ -10,9 +10,9 @@ Unless otherwise noted, our code is released under the [http://www.gnu.org/copyl
 
 [https://github.com/vistalab/vistasoft VISTASOFT] is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
 
-* [[MrVista]] - fMRI tools 
-* [[Anatomical Methods|MrAnatomy]] - Anatomical 
-* [[MrDiffusion]] - DTI tools 
+* [https://github.com/vistalab/vistasoft/wiki/bold-tutorials MrVista] - fMRI tools 
+* [https://github.com/vistalab/vistasoft/wiki/anatomy-tutorials Anatomical Methods|MrAnatomy] - Anatomical 
+* [https://github.com/vistalab/vistasoft/wiki/diffusion MrDiffusion] - DTI tools 
 * [[MrScripts]] - Matlab scripts that illustrate the use of VISTASOFT functions
 
 Certain VISTASOFT functions rely on FSL and SPM functions. See [[External Packages]].
