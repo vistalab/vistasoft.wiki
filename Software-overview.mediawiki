@@ -40,7 +40,7 @@ These are older links, which will be deprecated.  We will also place the RDT lin
 
 ==VISTA Executables==
 
-In addition to the [https://www.mathworks.com/products/matlab/?s_tid=hp_fp_ml Matlab] code for [https://github.com/vistalab/vistasoft MrVista], we have a series of executables that help us to segment gray from white ([[ITKGray-Using|ITKGray]]), generate fiber tracks ([[ConTrack]]), and visualize and measure properties of fiber tracks ([[QUENCH]]). 
+In addition to the [https://www.mathworks.com/products/matlab/?s_tid=hp_fp_ml Matlab] code for [https://github.com/vistalab/vistasoft MrVista], we have a series of executables that help us to [https://github.com/vistalab/vistasoft/wiki/Segmentation segment] gray from white ([http://www.itksnap.org/pmwiki/pmwiki.php ITKSnap]), generate fiber tracks ([https://github.com/vistalab/vistasoft/wiki/Contrack ConTrack]), and visualize and measure properties of fiber tracks ([https://github.com/vistalab/vistasoft/wiki/Quench QUENCH]). 
 
 The source code for these projects are stored in 
 
