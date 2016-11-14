@@ -33,7 +33,7 @@ These are older links, which will be deprecated.  We will also place the RDT lin
 
  * [http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip Example Data for GLM and Retinotopy Analyses]
  * [http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip mrDiffusion sample dataset]
- * [Example Anatomical Segmentation and Mesh files](http://white.stanford.edu/software/downloadsData/mrMesh.zip ) 
+ * [http://white.stanford.edu/software/downloadsData/mrMesh.zip Example Anatomical Segmentation and Mesh files]
  * [http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip Example PRF Session]
  * [http://white.stanford.edu/software/downloadsData/CINCH_sampleData.zip QUENCH sample dataset]
 
