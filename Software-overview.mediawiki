@@ -25,7 +25,7 @@ Certain VISTASOFT functions rely on FSL and SPM functions. See [[External Packag
 
 The github repository [https://github.com/vistalab/mrMesh mrMesh] contains the source code and compiled versions of [[MrMesh]], related mex files (build mesh, smooth mesh and curvature), and an older version of [[QUENCH]].
 
-## Sample Data
+==Sample Data==
 
 We are using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki/VISTASOFT-downloads) to store and retrieve sample data as well as data used for software validation.
 
@@ -37,7 +37,7 @@ These are older links, which will be deprecated.  We will also place the RDT lin
  * [Example PRF Session](http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip)
  * [QUENCH sample dataset](http://white.stanford.edu/software/downloadsData/CINCH_sampleData.zip)
 
-## VISTA Executables
+==VISTA Executables==
 
 In addition to the [[Matlab]] code for [[MrVista]], we have a series of executables that help us to segment gray from white ([[ITKGray-Using|ITKGray]]), generate fiber tracks ([[ConTrack]]), and visualize and measure properties of fiber tracks ([[QUENCH]]). 
 
@@ -50,7 +50,7 @@ the SVN [https://white.stanford.edu/repos/StanfordTools-DWI StanfordTools-DWI] r
 
 (The program [[CINCH]] has been superceded by [[QUENCH]]. They have similar features and some of the [[CINCH]] pages are still used to describe [[QUENCH]].) 
 
-## [[ItkGray|ITKGray]]
+==[[ItkGray|ITKGray]]==
 
 [[Image:ITKGray.jpg|thumb|right|250px]] 
 
@@ -60,7 +60,7 @@ ITKGray is a new segmentation tool developed by Bob Dougherty. [[ITKGray]] is a 
 
 If you use [[ITKGray]] in published work, please consider citing the ITKSnap folks with the following citation: Paul A. Yushkevich, Joseph Piven, Heather Cody Hazlett, Rachel Gimpel Smith, Sean Ho, James C. Gee, and Guido Gerig. User-guided 3D active contour segmentation of anatomical structures: Significantly improved efficiency and reliability. Neuroimage. 2006 Jul 1; 31(3):1116-28. [http://www.itksnap.org/download/snap/files/py06nimg_bib.txt bibtex] | [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=16545965&query_hl=1&itool=pubmed_docsum pubmed] | [http://dx.doi.org/10.1016/j.neuroimage.2006.01.015 doi:10.1016/j.neuroimage.2006.01.015]. 
 
-## [[DTIQUERY]]
+==[[DTIQUERY]]==
 
 The new version of [[DTIQUERY]] is compiled for Ubuntu only (static library inclusion). 
 
@@ -68,7 +68,7 @@ The new version of [[DTIQUERY]] is compiled for Ubuntu only (static library incl
 
 We are starting to prepare scripts documenting its usage with Matlab, loading pdb-version 3 fiber data, and modes of operation. The main [[DTIQUERY]] page only has a few comments for mouse and key commands, and some version history. More will be placed there. 
 
-## [[QUENCH]]
+==[[QUENCH]]==
 [[Image:Cinch-2.jpg|thumb|right|250px|CINCH Interface]]
 
 * [[QUENCH|Installing and Using QUENCH]]
@@ -80,7 +80,7 @@ Download [[QUENCH]] from the [http://white.stanford.edu/software Software] page.
 
 [[QUENCH]] integrates [[CINCH]] and [http://graphics.stanford.edu/projects/dti/software/ dtiQuery] developed by [http://white.stanford.edu/Sherbondy.php Tony Sherbondy] and David Akers' in collaboration with our team. Visit [http://graphics.stanford.edu/projects/dti/software/ Dave Akers' site] where you will find the official version of [[CINCH]]. 
 
-## [[ConTrack]]
+== [[ConTrack]]==
 
 *Jump to the '''[[ConTrack|ConTrack Page]]'''
 
@@ -90,7 +90,7 @@ A paper describing the probabilistic [[ConTrack]] algorithm: [[Media:Sherbondy20
 
 The ConTrack executable (included with VISTASOFT) is implemented only for 64-bit linux machines. If you need to build the executables for your system see the Build QUENCH page and follow the directions there (ConTrack and QUENCH are part of the same package). 
 
-## [[MicroTrack]]
+== [[MicroTrack]]==
 
  * Jump to the '''[[MicroTrack|MicroTrackPage]]'''
 
@@ -99,13 +99,13 @@ The ConTrack executable (included with VISTASOFT) is implemented only for 64-bit
 Early papers describing the MicroTrack principles: PUT THEM HERE. MICCAI papers here. 
 
 
-## [[Troubleshooting]]
+=[[Troubleshooting]]=
 
  * Jump to '''[[Troubleshooting|Troubleshooting Page]]'''
 
 The [[Troubleshooting|Troubleshooting Page]] contains helpful information regarding compiling/mex issues, SPM, and dealing with software versions. Please visit the page if you're experiencing problems. If you've solved a problem, or have found a solution elsewhere please tap into your altruistic side and post it in the [[Troubleshooting|Troubleshooting Page]]. 
 
-## [[Code validation|Code validation/testing]]
+=[[Code validation|Code validation/testing]]=
 
 Vistasoft validation functions exist to ensure that the integrity of the code base. There are three main reasons to use validation functions. First, if you have made changes to the code base and would like to commit your changes to the repository, we ask that you first run all validation functions. This will reduce the likelihood of introducing bugs in the code. Second, if you upgrade your computer environment (OS, Matlab version, etc), you may want to ensure that vistasoft code runs properly. Third, by periodically running the validation code, we hope to root out as many past bugs that slipped into the system as possible.
 
@@ -115,11 +115,11 @@ We use [matlab_xunit](http://www.mathworks.com/matlabcentral/fileexchange/22846)
 
 This calls all the individual validation functions and generates a log file (optional input), which reports how the tests returned. We encourage programmers to add new validation scripts. The more code we validate the better. 
 
-### [[How to write tests|How to write tests]]
+==[[How to write tests|How to write tests]]==
 
 The tests are all concentrated in the '/trunk/mrvTest/tests/' directory. To write tests for this framework, write an m-file, with a file-name that starts with `test`. A validation script should run in a few seconds (or 10s of seconds at most). This file will contain some calls to the function you are interested in testing. In addition to running through the code and making sure that it is syntactically sound, you can verify that the results make sense. This can be done by comparing the current run of the function with some kind of "ground truth" against which you would like to test. This can be data analyzed in a previous version, or on a different platform (sometimes referred to as [http://en.wikipedia.org/wiki/Regression_testing regression testing]). This can also take the form of a simple calculation, which is known to yield a particular result. To compare two results, you can use the various assert* functions. These functions return a failure, unless the assertion they are preforming is true. 
 
-### [[Examples|Examples]]
+== [[Examples|Examples]]==
 
 A simple example is provided in `tests/test_Stats_fisherz.m`. This function tests the implementation of the Fisher Z transform, in mrLoadRet/Analysis/Stats/fisherz.m The first lines generate a set of random test data: 
 
@@ -153,17 +153,17 @@ Such that for example:
 
     assertEqual(storedTSeries.dim, size(tSeries));
 
-should return true. 
+should return true.
 
-### Advanced usage
+==Advanced usage==
 
 [Try writing the test for your code before you start writing the actual code](http://www.agiledata.org/essays/tdd.html). 
 
-## Bug Reports
+===Bug Reports===
 
 If you are using mrVista and encounter a bug, please report it on the github Issues page. We keep track of this page, and will do our best to respond in a reasonable amount of time. We do ask that you check the Issues to see if this is an issue with a known fix. 
 
-##  Documentation using m2html
+==Documentation using m2html==
 
 [[Programming Documentation|Code Documentation]]
 
