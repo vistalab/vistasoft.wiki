@@ -10,10 +10,10 @@ Unless otherwise noted, our code is released under the [http://www.gnu.org/copyl
 
 [https://github.com/vistalab/vistasoft VISTASOFT] is the main software repository for the VISTALAB tools. The repository includes methods for processing anatomical, functional, and diffusion tensor imaging data. The software is written mainly in Matlab. The VISTASOFT package contains a variety of tools. Tutorials for some of these tools can be found on these pages: 
 
-* [https://github.com/vistalab/vistasoft/wiki/bold-tutorials MrVista] - fMRI tools 
-* [https://github.com/vistalab/vistasoft/wiki/anatomy-tutorials Anatomical Methods|MrAnatomy] - Anatomical 
-* [https://github.com/vistalab/vistasoft/wiki/diffusion MrDiffusion] - DTI tools 
-* [https://github.com/vistalab/vistasoft/tree/master/mrScripts MrScripts] - Matlab scripts that illustrate the use of VISTASOFT functions
+*[https://github.com/vistalab/vistasoft/wiki/bold-tutorials MrVista] - fMRI tools 
+*[https://github.com/vistalab/vistasoft/wiki/anatomy-tutorials Anatomical Methods|MrAnatomy] - Anatomical 
+*[https://github.com/vistalab/vistasoft/wiki/diffusion MrDiffusion] - DTI tools 
+*[https://github.com/vistalab/vistasoft/tree/master/mrScripts MrScripts] - Matlab scripts that illustrate the use of VISTASOFT functions
 
 Certain VISTASOFT functions rely on FSL and SPM functions. See [[External Packages]].
 
@@ -29,17 +29,18 @@ The github repository [https://github.com/vistalab/mrMesh mrMesh] contains the s
 
 We are using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki/VISTASOFT-downloads) to store and retrieve sample data as well as data used for software validation.
 
-These are older links, which will be deprecated.  We will also place the RDT links here ..
+These are older links, which will be deprecated.  We will also place the RDT links here:
 
- * [http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip Example Data for GLM and Retinotopy Analyses]
- * [http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip mrDiffusion sample dataset]
- * [http://white.stanford.edu/software/downloadsData/mrMesh.zip Example Anatomical Segmentation and Mesh files]
- * [http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip Example PRF Session]
- * [http://white.stanford.edu/software/downloadsData/CINCH_sampleData.zip QUENCH sample dataset]
+
+*[http://white.stanford.edu/software/downloadsData/mrVistaGLMSession.zip Example Data for GLM and Retinotopy Analyses]
+*[http://white.stanford.edu/software/downloadsData/mrDiffusion_sampleData.zip mrDiffusion sample dataset]
+*[http://white.stanford.edu/software/downloadsData/mrMesh.zip Example Anatomical Segmentation and Mesh files]
+*[http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip Example PRF Session]
+*[http://white.stanford.edu/software/downloadsData/CINCH_sampleData.zip QUENCH sample dataset]
 
 ==VISTA Executables==
 
-In addition to the [[Matlab]] code for [[MrVista]], we have a series of executables that help us to segment gray from white ([[ITKGray-Using|ITKGray]]), generate fiber tracks ([[ConTrack]]), and visualize and measure properties of fiber tracks ([[QUENCH]]). 
+In addition to the [https://www.mathworks.com/products/matlab/?s_tid=hp_fp_ml Matlab] code for [https://github.com/vistalab/vistasoft MrVista], we have a series of executables that help us to segment gray from white ([[ITKGray-Using|ITKGray]]), generate fiber tracks ([[ConTrack]]), and visualize and measure properties of fiber tracks ([[QUENCH]]). 
 
 The source code for these projects are stored in 
 
