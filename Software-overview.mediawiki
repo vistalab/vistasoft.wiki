@@ -13,7 +13,7 @@ Unless otherwise noted, our code is released under the [http://www.gnu.org/copyl
 * [https://github.com/vistalab/vistasoft/wiki/bold-tutorials MrVista] - fMRI tools 
 * [https://github.com/vistalab/vistasoft/wiki/anatomy-tutorials Anatomical Methods|MrAnatomy] - Anatomical 
 * [https://github.com/vistalab/vistasoft/wiki/diffusion MrDiffusion] - DTI tools 
-* [[MrScripts]] - Matlab scripts that illustrate the use of VISTASOFT functions
+* [https://github.com/vistalab/vistasoft/tree/master/mrScripts MrScripts] - Matlab scripts that illustrate the use of VISTASOFT functions
 
 Certain VISTASOFT functions rely on FSL and SPM functions. See [[External Packages]].
 
