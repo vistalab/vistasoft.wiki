@@ -10,3 +10,6 @@ The value at each voxel indicates the visual area. For example, the visual area 
 
 ## Visualizing
 
+## References
+
+Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK. The retinotopic organization of striate cortex is well predicted by surface topology. Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
