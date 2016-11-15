@@ -1,4 +1,4 @@
-[Original contrack page](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack)
+[http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/ConTrack Original contrack page]
 
 This page describes how to generate fibers using [[ConTrack]], a probabilistic fiber-tracking algorithm that identifies the most likely white matter path between two points in the brain. The method is introduced in [http://www.journalofvision.org/8/9/15/  Sherbondy et al 2008]; there is one  application paper that shows how to find the [http://journalofvision.org/8/10/12/article.aspx optic radiation].
 
