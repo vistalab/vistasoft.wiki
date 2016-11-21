@@ -1,5 +1,5 @@
 <br>
-This tutorial guides a user through the steps needed to identify visual field maps using the [[mrVista]] tools. It is intended to provide a broad overview of several stages of the process, from stimulus generation, through analysis, to visualizing maps and selecting ROIs. It also provides specific advice about software features that are relevant to retinotopic analyses.
+This tutorial guides a user through the steps needed to identify visual field maps using the [https://github.com/vistalab/vistasoft mrVista] tools. It is intended to provide a broad overview of several stages of the process, from stimulus generation, through analysis, to visualizing maps and selecting ROIs. It also provides specific advice about software features that are relevant to retinotopic analyses.
 
 We describe the analysis of an experiment based on rotating wedges and expanding rings. In more recent years, we have largely shifted to using newer methods based on [[PRF_Tutorial | population receptive field]] analyses, and in particular using stimuli with blanks or traveling bars [http://white.stanford.edu/~brian/papers/mri/2007-Dumoulin-NI.pdf (Dumoulin and Wandell, Neuroimage, 2008)].  Those methods are described in the [[PRF_Tutorial]] pages.
 
