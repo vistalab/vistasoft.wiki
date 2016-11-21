@@ -1,6 +1,7 @@
 [http://white.stanford.edu/~brian/papers/mri/2007-Dumoulin-NI.pdf Dumoulin and Wandell (2008)] developed a model-based method that uses the BOLD time course to estimate models of population receptive fields (pRF).  Here we describe the mrVista implementation of this method.
 
-* There is a [[pRF_Tutorial|'''pRF Tutorial''']] page which walks through a particular [http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip sample pRF data set].
+* There is a [[pRF_Tutorial|'''pRF Tutorial''']]  'jon and nathan are working on this' page which walks through a particular [http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip sample pRF data set]. 'this is a zip file from white... needs to be changed to RDT
+  
 * There is also a [[Retinotopy_Tutorial|'''Tutorial''' on older "traveling wave" analyses of retinotopy data]].
 
 The pRF method works well in V1/V2.  We have discovered that the assumption of spatial summation fails in much of extrastriate cortex.  We are developing an approach to managing based on a [[CSS model | Compressive spatial summation model ]]. Visit the [[CSS model]] page for more information.
@@ -10,13 +11,14 @@ The pRF analysis estimates the parameters of an explicit model of the population
 
 In the first part of this tutorial, we describe the procedure for fitting the circular, symmetric pRF.  For this case the field map is defined by the estimated center positions of the Gaussians, (x,y), and the population receptive field size is determined by the Gaussian standard deviation (sigma).  Other pRF summaries, such as the proportion of the receptive field in the contra- and ipsilateral visual field (laterality) can be derived and visualized from the estimated parameters. 
 
-Later in the tutorial we explain how to run the code from the [http://white.stanford.edu/newlm/index.php/PRF_Tutorial#Command_line_pRF_models command line] and write code for more general models.  We describe the procedure using the data set which can be downloaded from [http://white.stanford.edu/software Not Yet Implemented]. This data set measures 3 deg bars moving across visual field, measured and analyzed by Hiroshi Horiguchi. You can follow through this page using the data set.
+Later in the tutorial we explain how to run the code from the [http://white.stanford.edu/newlm/index.php/PRF_Tutorial#Command_line_pRF_models command line] and write code for more general models.  We describe the procedure using the data set which can be downloaded from [http://white.stanford.edu/software Not Yet Implemented]. You can follow through this page using the data set.
 
 = Preprocessing =
 
 The general preprocessing steps (motion correction, slice-timing correction, registration to new coordinate frames) are the same as any analysis. The code runs only in the Gray view, so that you must have a segmentation of the subject's brain (see [http://white.stanford.edu/newlm/index.php/Anatomical_Methods#Preprocessing_Using_FSL_Tools_.28ITKGray_Segmentation_Pipeline.29 Gray-White Segmentation Pipeline]).
+'this code can now also be run in the inplane, though I am not sure this functionality has been pushed to the master'
 
-The current implementation is built and tested in the "Gray" view. Transform your data into this "Gray" view. (Yes, we are working on the ability to run it from other views).
+The current implementation is built and tested in the "Gray" view. Transform your data into this "Gray" view. 
 
 To transfer your data to the "Gray" view open both "Inplane" and "Gray" window. You can transform the raw data by selecting in the "Gray" window: '''Xform | Inplane -> Volume | tSeries (all scans) | trilinear interpolation'''.
 
