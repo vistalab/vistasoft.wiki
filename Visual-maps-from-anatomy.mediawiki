@@ -34,6 +34,7 @@ In Flywheel simply select the visualization icon and choose Papaya or Slice Drop
 
 Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK. The retinotopic organization of striate cortex is well predicted by surface topology. Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
 
-Correction of Distortion in Flattened Representations of the Cortical Surface Allows Prediction of V1-V3 Functional Organization from Anatomy Noah C. Benson, Omar H. Butt, David H. Brainard, Geoffrey K. Aguirre 
+[http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538 Correction of Distortion in Flattened Representations of the Cortical Surface Allows Prediction of V1-V3 Functional Organization from Anatomy] Noah C. Benson, Omar H. Butt, David H. Brainard, Geoffrey K. Aguirre 
+
 Published: March 27, 2014http://dx.doi.org/10.1371/journal.pcbi.1003538 
-http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538
+
