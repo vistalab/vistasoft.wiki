@@ -20,7 +20,7 @@ N.B. To properly measure coherence, the amplitude at the stimulus frequency is n
 
 == Retinotopic Mapping Stimuli ==
 
-The main retinotopic stimulus is in the [[Stimulus | VISTADISP]] repository. To run it, make sure this repository, as well as the PsychToolbox, is in your path, and type:
+The main retinotopic stimulus is in the [https://github.com/vistalab/vistadisp vistadisp] repository. To run it, make sure this repository, as well as the PsychToolbox, is in your path, and type:
 
  ret
 
