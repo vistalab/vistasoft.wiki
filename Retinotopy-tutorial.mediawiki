@@ -33,7 +33,7 @@ A menu will appear with a number of options for specifying the retintopy stimulu
 
 == Initialize the Reference Anatomy ==
 
-Two steps greatly facilitating identifying retinotopic maps using mrVista. First, there is [[Anatomical-Processing|collecting and initializing a high-quality T1-weighted anatomy, called the "reference anatomy" or "3DAnatomy"]]. Second, there is [[Segmentation_Methods|segmenting out the gray and white matter of the anatomy, in order to restrict the data to gray matter and view on a surface representation.]]
+Two steps greatly facilitating identifying retinotopic maps using mrVista. First, there is [https://github.com/vistalab/vistasoft/wiki/Anatomy collecting and initializing a high-quality T1-weighted anatomy, called the "reference anatomy" or "3DAnatomy"]. Second, there is [https://github.com/vistalab/vistasoft/wiki/Segmentation segmenting out the gray and white matter of the anatomy, in order to restrict the data to gray matter and view on a surface representation.]
 
 The first step is fairly straightforward. The second step can be labor-intensive. (Depending on the quality of the anatomies and your experience in segmenting, it can take from a few hours to many days per subject.) For this tutorial, we will present the steps for the full analysis, including semgenting the gray matter. If this is prohibitively difficult, visual field maps can be selected based on reversals in the polar angle representations in the volume view, but be warned that this can be tricky. Many of these maps are in deep sulci, which are highly convoluted with respect to the 3D sampling grid of the anatomies.
 
