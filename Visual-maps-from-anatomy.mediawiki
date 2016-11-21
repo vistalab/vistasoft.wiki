@@ -1,4 +1,4 @@
-
+=Overview=
 Benson and his colleagues (including Aguirre and Brainard) developed methods to identify the positions of the early visual field maps from anatomical (T1-weighted) MRI data.  They can achieve this because the detailed properties of the cortical folds are well-correlated with the positions of these functional maps.  The general principle - correlation between structural folds and functional regions - is an emerging theme from work in occipital and temporal cortex (e.g., see the papers by Weiner on face and Witthoft on hV4 in the Grill-Spector lab).
 
 The docker container (also a Flywheel Gear) that we describe here implements Noah Benson's algorithm for identifying V1/V2/V3 from an anatomical T1.
@@ -9,7 +9,7 @@ It also returns the assignments of all the visual field maps represented in the 
 
 T1 anatomy nifti file.  This file is selected as the input from the Flywheel GUI.
 
-## Outputs
+=Outputs=
 
 scanner.template_areas.nii.gz - A nifti file at the same resolution as the T1 anatomical file.  The value at each voxel indicates the visual area. For example, the visual area template will consist of values ranging from 0-3 (1: V1, 2: V2, 3: V3, 0: none of the above).
 
@@ -32,10 +32,9 @@ In Flywheel simply select the visualization icon and choose Papaya or Slice Drop
 
 =References=
 
-Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK. The retinotopic organization of striate cortex is well predicted by surface topology. Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
+[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3494819/ The retinotopic organization of striate cortex is well predicted by surface topology.] Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK.  Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
 
 
 [http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538 Correction of Distortion in Flattened Representations of the Cortical Surface Allows Prediction of V1-V3 Functional Organization from Anatomy] Noah C. Benson, Omar H. Butt, David H. Brainard, Geoffrey K. Aguirre 
 
-Published: March 27, 2014http://dx.doi.org/10.1371/journal.pcbi.1003538 
 
