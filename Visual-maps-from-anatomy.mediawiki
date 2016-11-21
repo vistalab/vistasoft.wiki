@@ -3,7 +3,7 @@ Benson and his colleagues (including Aguirre and Brainard) developed methods to 
 
 The docker container (also a Flywheel Gear) that we describe here implements Noah Benson's algorithm for identifying V1/V2/V3 from an anatomical T1.
 
-It also returns the assignments of all the visual field maps represented in the Wang et al. () atlas onto the T1-weighted image.
+It also returns the assignments of all the visual field maps represented in the [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/ Wang et al. atlas] onto the T1-weighted image.
 
 =Input=
 
