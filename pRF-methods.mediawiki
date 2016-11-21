@@ -16,7 +16,8 @@ Later in the tutorial we explain how to run the code from the [http://white.stan
 = Preprocessing =
 
 The general preprocessing steps (motion correction, slice-timing correction, registration to new coordinate frames) are the same as any analysis. The code runs only in the Gray view, so that you must have a segmentation of the subject's brain (see [https://github.com/vistalab/vistasoft/wiki/Segmentation Gray-White Segmentation Pipeline]).
-'this code can now also be run in the inplane, though I am not sure this functionality has been pushed to the master'
+
+'''this code can now also be run in the inplane, though I am not sure this functionality has been pushed to the master'''
 
 The current implementation is built and tested in the "Gray" view. Transform your data into this "Gray" view. 
 
