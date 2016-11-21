@@ -168,7 +168,7 @@ The above methods are usually good enough.  But you can also test a saved alignm
 
 3.  draw an ROI on the gray view in a region you want very carefully aligned.  One way would be to load the mean map and then select the region of cortex (you could pick all of it) and then restrict the ROI to gray and save.
 
-4.. open rxAlign and load the ROI.
+4. open rxAlign and load the ROI.
 
 5. see where the ROI appears on the interpolated slice.
 
@@ -176,24 +176,16 @@ The above methods are usually good enough.  But you can also test a saved alignm
 
 [[images/400px-NesatresAlignmentNoROI.jpg]]
 
- Result of automatic alignment. These images are misaligned but it is hard to tell
+Above is the result of automatic alignment. These images are misaligned but it is hard to tell. In mrRx: '''File | Load | mrVista ROI''' Lets you load a mrVista ROI which will be shown in the Rx/Ref comparison window. This should be an ROI of interest where you really need the alignment to be good. You can specifically go for the ROIs that show up as single blobs on the Inplane/Volume view, but that straddle a sulcus and break up into small pieces when shown on the mesh. 
 
 [[images/400px-NesatresAlignmentWithROI.jpg]]
 
 
-The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job
+The ROI here is the union of all visual field maps defined in this subject. Loading the ROI makes it obvious that the automatic alignment did not do a good job.  For example, the part of the roi that should be ventral occipital cortex is actually in the cerebellum.
 
 [[images/400px-Hand_adjusted.jpg]]
 
 After fine manual correction, the alignment is much better. You should check other slices to make sure that the alignment is good everywhere, and not just this slice.
-
-Check the alignment in the region or ROI you care most about
-Consider the alignment in the images on the right. The top image is the result of an automatic alignment. It looks OK by eye.  When you load an ROI, however, you can see the error. The error is especially clear around the cortex/cerebellum boundary.
-
-After hand-editing, the alignment is much better.
-
-
-In mrRx: '''File | Load | mrVista ROI''' Lets you load a mrVista ROI which will be shown in the Rx/Ref comparison window. This should be an ROI of interest where you really need the alignment to be good. You can specifically go for the ROIs that show up as single blobs on the Inplane/Volume view, but that straddle a sulcus and break up into small pieces when shown on the mesh. A misalignment could cause a blob of activation that should be on a gyrus to shift over to a sulcus and artifically "break up" on the inflated cortical surface representation, as may be happening around the parietal-occipital fissure in the example image.
 
 
 In order to see the ROI on the in the Rx/Ref comparison window, even if you toggle (usually they disappear on toggling), add the following code to '''rxToggle.m''' (written by JW)
@@ -224,10 +216,8 @@ Install Alignment: If everything you need in the Gray directory has been backed 
 
 Reinstall Segmentation: From the Inplane window, '''Gray | Gray/White Segmentation | Install/Reinstall Segmentation''' You also have the option of reinstalling the segmentation with '''all gray nodes''' (otherwise, it will only create nodes in the areas where your inplane falls).
 
-Note:  Reinstalling the segmentation will also ''''delete everything in the Gray directory''''.
 
-Retransform Maps<: You will need to retransform all the maps in the dataTYPE from the Inplane to the Volume again since they were a casualty of reinstalling the alignment/segmentation.
-From the Volume window and while you are on the GLMs dataTYPE, '''Xform | Inplane->Volume | All Maps in Data Type | Trilinear Interpolation''''
+Retransform Maps<: You will need to retransform all the maps in the dataTYPE from the Inplane to the Volume again.  
 
 
 = some comments about the underlying math =
