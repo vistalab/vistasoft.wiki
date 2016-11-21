@@ -1,8 +1,8 @@
 [http://white.stanford.edu/~brian/papers/mri/2007-Dumoulin-NI.pdf Dumoulin and Wandell (2008)] developed a model-based method that uses the BOLD time course to estimate models of population receptive fields (pRF).  Here we describe the mrVista implementation of this method.
 
-* There is a [[pRF_Tutorial '''pRF Tutorial''']] page which walks through a particular [http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip sample pRF data set]. 'this is a zip file from white... needs to be changed to RDT and probably new data 'TODO for Jon and Nathan'
+* There is a [https://github.com/vistalab/vistasoft/wiki/pRF_Tutorial '''pRF Tutorial'''] page which walks through a particular [http://white.stanford.edu/software/downloadsData/mrVistaPRFSession.zip sample pRF data set]. 'this is a zip file from white... needs to be changed to RDT and probably new data: 'TODO for Jon and Nathan'
   
-* There is also a [[Retinotopy_Tutorial|'''Tutorial''' on older "traveling wave" analyses of retinotopy data]].
+* There is also a [https://github.com/vistalab/vistasoft/wiki/Retinotopy-tutorial '''Tutorial''' on older "traveling wave" analyses of retinotopy data].
 
 The pRF method works well in V1/V2.  We have discovered that the assumption of spatial summation fails in much of extrastriate cortex.  We are developing an approach to managing based on a [[CSS model | Compressive spatial summation model ]]. Visit the [[CSS model]] page for more information.
 
