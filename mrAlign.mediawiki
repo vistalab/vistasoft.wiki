@@ -12,7 +12,7 @@ The assumption is that you have collected images of anatomical slices that have 
 = rxAlign GUI =
 
 
-This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file). To start rxAlign, type rxAlign at the matlab command prompt, or select *Edit | Edit/View Alignment* from a mrVista window..
+This guide assumes that the  current directory in matlab is the session directory (the one containing the mrSession.mat file). To start rxAlign, type rxAlign at the matlab command prompt, or select 'Edit | Edit/View Alignment' from a mrVista window..
 
       rxALign
 
