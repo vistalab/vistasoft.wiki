@@ -5,7 +5,7 @@ The docker container (also a Flywheel Gear) that we describe here implements Noa
 
 It also returns the assignments of all the visual field maps represented in the Wang et al. () atlas onto the T1-weighted image.
 
-## Input
+=Input=
 
 T1 anatomy nifti file.  This file is selected as the input from the Flywheel GUI.
 
@@ -13,9 +13,9 @@ T1 anatomy nifti file.  This file is selected as the input from the Flywheel GUI
 
 scanner.template_areas.nii.gz - A nifti file at the same resolution as the T1 anatomical file.  The value at each voxel indicates the visual area. For example, the visual area template will consist of values ranging from 0-3 (1: V1, 2: V2, 3: V3, 0: none of the above).
 
-scanner.wang2015_atlas.nii.gz - A nifti file at the same resolution as the T1 anatomical file. The value at each voxel indicates the visual area from the Wang et al. atlas.   
-
-## TODO
+scanner.wang2015_atlas.nii.gz - A nifti file at the same resolution as the T1 anatomical file. The value at each voxel indicates the visual area from the Wang et al. atlas. 
+  
+=TODO=
 
 A few comments on things we should change.
 
@@ -26,13 +26,14 @@ A few comments on things we should change.
 The conversion from MGZ to GIFTI seems to be broken in Flywheel.  Let's see if we can't figure out what the deal is.
 
 
-## Visualizing
+=Visualizing=
 
 In Flywheel simply select the visualization icon and choose Papaya or Slice Drop.  You may want to select the color map (Papaya) to spectrum to separate out the colors better.
 
-## References
+=References=
 
 Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK. The retinotopic organization of striate cortex is well predicted by surface topology. Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
+
 
 [http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538 Correction of Distortion in Flattened Representations of the Cortical Surface Allows Prediction of V1-V3 Functional Organization from Anatomy] Noah C. Benson, Omar H. Butt, David H. Brainard, Geoffrey K. Aguirre 
 
