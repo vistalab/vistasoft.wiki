@@ -67,7 +67,7 @@ will be made. '''As a note, Freesurfer seems to like full paths and not relative
 
     fs_ribbon2itk(, , [], ) fs_ribbon2itk(inputRibbonFile, outputClassNii, [], pathT1, [])
 
-= Checking the Segmentation in [itkSnap](http://www.itksnap.org/pmwiki/pmwiki.php) =
+= Checking the Segmentation in [http://www.itksnap.org/pmwiki/pmwiki.php itkSnap] =
 
 (1) Open t1 in itkSnap
 
