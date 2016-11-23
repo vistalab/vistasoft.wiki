@@ -177,10 +177,10 @@ There are two ways to create a new stimulus, either by creating a new 'make' fil
 
 It is important to note that the stimulus we make for use with retinotopic model code is not identical to a stimulus used in a scan. We use simplified stimuli for solving models. For example, there is only one image per volume acquisition (TR), and the images usually show only the stimulus aperture (e.g., a wedge), and not the carrier, or internal contrast patterns (e.g., a checkerboard). This is why we need to use special make functions.
 
-====Creating a new 'make stimulus' file ====
+==Creating a new 'make stimulus' file ==
 A make* file should be named make[StimulusDescription].m and placed in the directory '''StimulusDefinitions'''. The new stimulus definition will automatically appear in the gui. Current examples include make8Bars, makeWedge, and makeRing. The make* file generates stimulus images. It takes params, a struct with stimulus parameters, as input and output, adding the field "images" to the struct. The stimulus parameters can be generated from the [http://white.stanford.edu/newlm/index.php/PRF_Tutorial#Set_stimulus_parameters set parameters ui]. There is one image per temporal frame, and the images are vectorized for ease of computation. The images are usually binary, with a 1 in pixel locations with non-zero contrast and 0s elsewhere.  See existing make* files for further details, and rmMakeStimulus to see how the make* files are called.
 
-====Using a stored image matrix====
+==Using a stored image matrix+=
 Alternatively, you can make your stimulus starting with the raw images used in the scan. To do this, you need two files, an image file and a params file. The file names should contain the strings 'image' and 'params', respectively, and the files should be placed in a directory called 'Stimuli', inside the main project directory.  
 
 [[Image:ShowStimulus.jpg|thumb|right|300 px|ExpTools Stimulus GUI]]
@@ -195,7 +195,7 @@ Once your image and params files are in the ''Stimuli'' directory, you can make 
 
 In the GUI, as shown on the right, select ''StimFromScan'' for ''Class''. This will cause a number of stimulus fields to gray out; they will not be needed since the stimulus will be defined from the images themselves. The fields 'Image file', 'Params file', and 'Image filter' will be un-grayed, as these fields become necessary when defining your stimulus. The image filter is used to convert the raw images into stimulus predictors. The ''binary'' filter is most similar to the processing used in our standard make* functions, such as make8Bars, but other filters are possible.
 
-====Jittering images====
+==Jittering images==
 If you have eye movement data you can alter your stimulus to compensate for eye position. To do this, put a file containing the string ''jitter'' inside the ''Stimuli'' directory. From the [http://white.stanford.edu/newlm/index.php/PRF_Tutorial#Set_stimulus_parameters set parameters ui], you can then select a jitter file from the drop down menu. Eye movement jitter can be used with any kind of stimulus, whether made from a standard make* file or from your own image matrix.
 
 = How to build a new pRF model =
