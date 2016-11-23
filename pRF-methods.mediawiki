@@ -4,7 +4,7 @@
   
 * There is also a [https://github.com/vistalab/vistasoft/wiki/Retinotopy-tutorial '''Tutorial''' on older "traveling wave" analyses of retinotopy data].
 
-The pRF method works well in V1/V2.  We have discovered that the assumption of spatial summation fails in much of extrastriate cortex.  We are developing an approach to managing based on a [[CSS model | Compressive spatial summation model ]]. Visit the [[CSS model]] page for more information.
+The pRF method works well in V1/V2.  We have discovered that the assumption of spatial summation fails in much of extrastriate cortex.  We are developing an approach to managing based on a [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3667759/ | Compressive spatial summation model ] (Kay et al 2013). Visit the [[CSS model]] page for more information.
 
 = Introduction = 
 The pRF analysis estimates the parameters of an explicit model of the population of receptive fields within an MR voxel. The simplest pRF model is a two-dimensional circular Gaussian. In addition, we have implemented a difference of circular Gaussian an oval Gaussian model, sum of positive Gaussians, sum of unsigned Gaussians and others. Some of these models are accessible for the graphical interface, but others require evaluation from the command line. We anticipate the list of models will expand over the years.  
