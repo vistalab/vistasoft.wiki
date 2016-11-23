@@ -176,7 +176,7 @@ There are many other parameters that are set by default. The defaults can be ove
 = Fitting procedures =
 
 
-= Creating a new stimulus =
+=Creating a new stimulus=
 
 There are two ways to create a new stimulus, either by creating a new 'make' file or by using an image matrix from your scan. 
 
