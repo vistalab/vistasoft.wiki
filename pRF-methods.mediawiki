@@ -25,11 +25,13 @@ To transfer your data to the "Gray" view open both "Inplane" and "Gray" window. 
 
 An advantage of using the "Gray" view is that you can easily add other fMRI runs from different sessions or days. The fMRI data from different session can be ported into the current fMRI session by selecting in the "Gray" window: '''Xform | Other Session -> This Session | Import tSeries only'''.
 
-The pRF analysis analyses all scans within the selected data-type (e.g., Original, Averages). If you want analyze only on a subset of the scans, create a new data-type with only those scans. One way to do this is using the averageTSeries command:
+The pRF analysis analyses all scans within the selected data-type (e.g., Original, Averages). If you want analyze only on a subset of the scans, create a new data-type with only those scans. One way to do this is using the averageTSeries command multiple times:
 
 <code>
-VOLUME{1} = averageTSeries(VOLUME{1},[],'myNewDataTypeName');
+VOLUME{1} = averageTSeries(VOLUME{1},[scansToaverage],'myNewDataTypeName');
 </code>
+
+And choosing just one scan to average each time, while keeping myNewDatatTypeName the same.
 
 '''There should be a simple routine for selecting scans and creating a new type.  Any volunteers?'''
 
@@ -56,7 +58,7 @@ You can specify these stimuli from: '''Analysis | Retinotopic Model | Set Stimul
 
 For each ''Scan number'' specify a ''stimulus type''. Three predefined stimuli (wedge, ring or bars) are available. For each of these types you are asked to specify the ''stimulus size'', which is the radius of the most peripheral point of the contrast signal (in deg from the fovea). You will be asked for other parameters that may be specific to that stimulus. 
 
-If you did not use one of the predefined stimuli (wedge, ring or bars), you must define the stimulus type from a stored image matrix and parameters file. To do this, choose 'StimFromScan' as the "stimulus type". You then need to choose an image file and a parameters file from the drop-down fields at the bottom of the GUI. See [http://white.stanford.edu/newlm/index.php/PRF_Tutorial#Creating_a_new_stimulus Creating a new stimulus].
+If you did not use one of the predefined stimuli (wedge, ring or bars), you must define the stimulus type from a stored image matrix and parameters file. To do this, choose 'StimFromScan' as the "stimulus type". You then need to choose an image file and a parameters file from the drop-down fields at the bottom of the GUI. See [[#Creating a new stimulus Creating a new stimulus]].
 
 If you used bars, the width should be set using the following formula:  360/(params.radius/params.ringDeg).  
 Often this will be 90.  The params are saved out (optionally) when running ret on the stimulus laptop.  The formula above is a hack since the 8 bars code is based on originally using rings and wedges.
