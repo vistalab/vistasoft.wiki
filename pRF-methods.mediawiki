@@ -150,26 +150,21 @@ Other important routines are the two different search strategies:
 
 These are typically called in sequence.  The grid fit is a coarse analysis.  The search fit refines the grid fit estimates.
 
-= Command line pRF models =
-<code>
-    view = rmMain([view],[roiFileName],[wSearch],[varargin]);
+= Using the command line to fit pRF models =
 
-    vw = VOLUME{1};
-    roiFileName = 'leftMT';  % If empty, the entire volume is fit - takes a while
-    searchType  = 'coarse to fine';
-    outFileName = 'myFile'
-    prfModels = {'one gaussian','difference of gaussians'};
-    VOLUME{1} = rmMain(vw,roiFileName,searchType,'matFileName', outFileName,'model',prfModels);
+Here is some example code showing how to fit the pRF models from the MATLAB command line.  this assumes that you are in the session directory and have already opened a gray view (VOLUME{1} below).
 
-</code>
-
-= Retinotopy model parameters =
-
-The command line above illustrates the basic command line.  You can adjust most of the parameters of the fit using the calling arguments.  The main calling parameters you can adjust are shown by typing ''doc mrMain''. A complete list is in the function ''rmDefineParameters''. 
+     view = rmMain([view],[roiFileName],[wSearch],[varargin]);
+     vw = VOLUME{1};
+     roiFileName = 'leftMT';  % If empty, the entire volume is fit - takes a while
+     searchType  = 'coarse to fine';
+     outFileName = 'myFile'
+     prfModels = {'one gaussian','difference of gaussians'};
+     VOLUME{1} = rmMain(vw,roiFileName,searchType,'matFileName', outFileName,'model',prfModels);
 
 
-removed from the data, number of Discrete Cosine functions (Transform, DCT) to remove from the data (high-pass filter, for example: 0=remove only the DC component; 
-3=remove up to and including three cycles per scan), and the specific hemodynamic Response Function (HRF) that you would like to use. 
+You can adjust many of the parameters of the fit using the calling arguments.  The main calling parameters you can adjust are shown by typing ''doc mrMain''. A complete list is in the function [https://github.com/vistalab/vistasoft/blob/master/mrBOLD/Analysis/retinotopyModel/rmDefineParameters.m ''rmDefineParameters'']. 
+
 
 There are many other parameters that are set by default. The defaults can be overwritten by a command line call (see Model estimation section).
 
