@@ -180,7 +180,7 @@ It is important to note that the stimulus we make for use with retinotopic model
 ==Creating a new 'make stimulus' file ==
 A make* file should be named make[StimulusDescription].m and placed in the directory '''StimulusDefinitions'''. The new stimulus definition will automatically appear in the gui. Current examples include make8Bars, makeWedge, and makeRing. The make* file generates stimulus images. It takes params, a struct with stimulus parameters, as input and output, adding the field "images" to the struct. The stimulus parameters can be generated from the [http://white.stanford.edu/newlm/index.php/PRF_Tutorial#Set_stimulus_parameters set parameters ui]. There is one image per temporal frame, and the images are vectorized for ease of computation. The images are usually binary, with a 1 in pixel locations with non-zero contrast and 0s elsewhere.  See existing make* files for further details, and rmMakeStimulus to see how the make* files are called.
 
-==Using a stored image matrix+=
+==Using a stored image matrix==
 Alternatively, you can make your stimulus starting with the raw images used in the scan. To do this, you need two files, an image file and a params file. The file names should contain the strings 'image' and 'params', respectively, and the files should be placed in a directory called 'Stimuli', inside the main project directory.  
 
 [[Image:ShowStimulus.jpg|thumb|right|300 px|ExpTools Stimulus GUI]]
