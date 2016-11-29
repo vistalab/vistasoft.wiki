@@ -51,9 +51,9 @@ the SVN [https://white.stanford.edu/repos/StanfordTools-DWI StanfordTools-DWI] r
 
 (The program [[CINCH]] has been superceded by [[QUENCH]]. They have similar features and some of the [[CINCH]] pages are still used to describe [[QUENCH]].) 
 
-==[[ItkGray|ITKGray]]==
+==[http://www.itksnap.org/pmwiki/pmwiki.php ITKSnap]==
 
-[[Image:ITKGray.jpg|thumb|right|250px]] 
+
 
 * [[ItkGray|'''ITKGray user's manual''']]
 
