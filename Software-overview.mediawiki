@@ -51,15 +51,14 @@ the SVN [https://white.stanford.edu/repos/StanfordTools-DWI StanfordTools-DWI] r
 
 (The program [[CINCH]] has been superceded by [[QUENCH]]. They have similar features and some of the [[CINCH]] pages are still used to describe [[QUENCH]].) 
 
-==[http://www.itksnap.org/pmwiki/pmwiki.php ITKSnap]==
+==ITKSnap==
 
 
 
 * [[ItkGray|'''ITKGray user's manual''']]
 
-ITKGray is a new segmentation tool developed by Bob Dougherty. [[ITKGray]] is a branch of the [http://www.itksnap.org/ ITKSnap] project. Bob added functionality from [[MrGray-Retired|mrGray]], including topology checking/fixing and a new flood-fill paintbrush that is similar to the [[MrGray-Retired|mrGray]] auto-segmentation methods, but is run on small sections of an image rather than the entire image at once. 
-
-If you use [[ITKGray]] in published work, please consider citing the ITKSnap folks with the following citation: Paul A. Yushkevich, Joseph Piven, Heather Cody Hazlett, Rachel Gimpel Smith, Sean Ho, James C. Gee, and Guido Gerig. User-guided 3D active contour segmentation of anatomical structures: Significantly improved efficiency and reliability. Neuroimage. 2006 Jul 1; 31(3):1116-28. [http://www.itksnap.org/download/snap/files/py06nimg_bib.txt bibtex] | [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=16545965&query_hl=1&itool=pubmed_docsum pubmed] | [http://dx.doi.org/10.1016/j.neuroimage.2006.01.015 doi:10.1016/j.neuroimage.2006.01.015]. 
+[http://www.itksnap.org/pmwiki/pmwiki.php ITKSnap] is a segmentation tool which we sometimes use to clean up the output of FreeSurfer's autosegmentation algorithm.  
+If you use ITKSnap please consider using the following citation: Paul A. Yushkevich, Joseph Piven, Heather Cody Hazlett, Rachel Gimpel Smith, Sean Ho, James C. Gee, and Guido Gerig. User-guided 3D active contour segmentation of anatomical structures: Significantly improved efficiency and reliability. Neuroimage. 2006 Jul 1; 31(3):1116-28. [http://www.itksnap.org/download/snap/files/py06nimg_bib.txt bibtex] | [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=16545965&query_hl=1&itool=pubmed_docsum pubmed] | [http://dx.doi.org/10.1016/j.neuroimage.2006.01.015 doi:10.1016/j.neuroimage.2006.01.015]. 
 
 ==[[DTIQUERY]]==
 
