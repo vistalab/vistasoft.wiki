@@ -7,7 +7,8 @@
    * [ACPC alignment](ACPC alignment)
    * [Segmentation](Segmentation)
    * [mrAlign](mrAlign)
-* [DWI Initialization](DWI-Initialization)
-   * [DWI Parameters](dwi-InitParams)
-   * [DWI Files](DWI-Files)
+* [Diffusion weighted]
+   * [Initialzation](Initialization)
+   * [Parameters](dwi-InitParams)
+   * [Files](DWI-Files)
    
