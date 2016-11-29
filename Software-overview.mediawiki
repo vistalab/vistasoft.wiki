@@ -55,10 +55,9 @@ the SVN [https://white.stanford.edu/repos/StanfordTools-DWI StanfordTools-DWI] r
 
 
 
-* [[ItkGray|'''ITKGray user's manual''']]
+[http://www.itksnap.org/pmwiki/pmwiki.php ITKSnap] is a [https://github.com/vistalab/vistasoft/wiki/Segmentation segmentation] tool which we sometimes use to clean up the output of FreeSurfer's autosegmentation algorithm.  If you use ITKSnap please consider using the following citation: 
 
-[http://www.itksnap.org/pmwiki/pmwiki.php ITKSnap] is a segmentation tool which we sometimes use to clean up the output of FreeSurfer's autosegmentation algorithm.  
-If you use ITKSnap please consider using the following citation: Paul A. Yushkevich, Joseph Piven, Heather Cody Hazlett, Rachel Gimpel Smith, Sean Ho, James C. Gee, and Guido Gerig. User-guided 3D active contour segmentation of anatomical structures: Significantly improved efficiency and reliability. Neuroimage. 2006 Jul 1; 31(3):1116-28. [http://www.itksnap.org/download/snap/files/py06nimg_bib.txt bibtex] | [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=16545965&query_hl=1&itool=pubmed_docsum pubmed] | [http://dx.doi.org/10.1016/j.neuroimage.2006.01.015 doi:10.1016/j.neuroimage.2006.01.015]. 
+Paul A. Yushkevich, Joseph Piven, Heather Cody Hazlett, Rachel Gimpel Smith, Sean Ho, James C. Gee, and Guido Gerig. User-guided 3D active contour segmentation of anatomical structures: Significantly improved efficiency and reliability. Neuroimage. 2006 Jul 1; 31(3):1116-28. [http://www.itksnap.org/download/snap/files/py06nimg_bib.txt bibtex] | [http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=16545965&query_hl=1&itool=pubmed_docsum pubmed] | [http://dx.doi.org/10.1016/j.neuroimage.2006.01.015 doi:10.1016/j.neuroimage.2006.01.015]. 
 
 ==[[DTIQUERY]]==
 
