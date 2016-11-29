@@ -35,7 +35,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [Initialization](https://github.com/vistalab/vistasoft/wiki/DWI-Initialization) - dtiInit, dtiInitParams, ...
   + [Automated Fiber Quantification](https://github.com/yeatmanlab/AFQ/wiki)
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
-  + [LiFE](LiFE)
+  + [LiFE and Ensemble Tractography](LiFE)
   + [[Contrack]]
   + [Other Diffusion MRI utilities] (Other Diffusion MRI utilities)
 * [Quantitative MR](mrQuant)
