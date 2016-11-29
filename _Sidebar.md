@@ -8,7 +8,7 @@
    * [Segmentation](Segmentation)
    * [mrAlign](mrAlign)
 * [Diffusion weighted MRI](Diffusion weighted MRI)
-   * [Initialzation](Initialization)
+   * [Initialzation](dwi-Initialization)
    * [Parameters](dwi-InitParams)
    * [Files](DWI-Files)
    
