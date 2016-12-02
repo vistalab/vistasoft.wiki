@@ -36,9 +36,10 @@ In Flywheel simply select the visualization icon and choose Papaya or Slice Drop
 
 ##References
 
-[The retinotopic organization of striate cortex is well predicted by surface topology.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3494819/) Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK.  Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
+Benson, N. C., Butt, O. H., Datta, R., Radoeva, P. D., Brainard, D. H., & Aguirre, G. K. (2012). [The retinotopic organization of striate cortex is well predicted by surface topology.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3494819/) Current Biology, 22(21), 2081-2085.
 
-[Correction of Distortion in Flattened Representations of the Cortical Surface Allows Prediction of V1-V3 Functional Organization from Anatomy](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538) Noah C. Benson, Omar H. Butt, David H. Brainard, Geoffrey K. Aguirre 
+Benson, N. C., Butt, O. H., Brainard, D. H., & Aguirre, G. K. (2014). [Correction of distortion in flattened representations of the cortical surface allows prediction of V1-V3 functional organization from anatomy.](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538) PLoS Comput Biol, 10(3), e1003538.
+
 
 Wang L, Mruczek REB, Arcaro MJ, Kastner S. [Probabilistic Maps of Visual Topography in Human Cortex.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/) Cerebral Cortex (New York, NY). 2015;25(10):3911-3931. doi:10.1093/cercor/bhu277.
 
