@@ -1,6 +1,6 @@
 The Matlab interface for analyzing functional and anatomical data is called [[mrVista]].  The mr (pronounced mister) throughout our code is appended to the acronym  VISTA(vision, image science, and technology applications) that the Wandell lab has used for more than 20 years.
 
-See the [[Software | software]] page to learn about setting up Matlab, downloading our code [[mrVista]] using SVN, and setting up your Matlab work environment (particularly paths) with the ''startup.m'' file and your [[mrVista preferences | MATLAB preference variables]].
+See the [https://github.com/vistalab/vistasoft/wiki/Software-overview Software] page to learn about setting up Matlab, downloading our code [[mrVista]] using SVN, and setting up your Matlab work environment (particularly paths) with the ''startup.m'' file and your [[mrVista preferences | MATLAB preference variables]].
 
 For this section of the tutorial, we assume that you will start with an existing data set that contains functional measurements.  You can obtain an example data set from the [http://white.stanford.edu/software VISTASOFT download page]. If you already know how to use [[mrVista]] and wish to learn how to set up a data directory, go to the [[Initialization | initialize page]].
 
