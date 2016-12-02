@@ -15,7 +15,7 @@ More detailed information for the docker outputs can be found [here](https://git
 
 * scanner.template_areas.nii.gz - A nifti file at the same resolution and in the same space as the T1 anatomical file.  The value at each voxel indicates the visual area. For example, the visual area template will consist of values ranging from 0-3 (1: V1, 2: V2, 3: V3, 0: none of the above).
 
-* scanner.wang2015_atlas.nii.gz - A nifti file at the same resolution and in the same space as the T1 anatomical file. The value at each voxel indicates the visual area from the Wang et al. atlas [http://cercor.oxfordjournals.org/content/early/2016/05/25/cercor.bhw157.full]. Values range between 0 to 25. 0 indicates voxels that are not labeled as a visual area.  
+* scanner.wang2015_atlas.nii.gz - A nifti file at the same resolution and in the same space as the T1 anatomical file. The value at each voxel indicates the visual area from the [Wang et al. atlas](http://cercor.oxfordjournals.org/content/early/2016/05/25/cercor.bhw157.full). Values range between 0 to 25. 0 indicates voxels that are not labeled as a visual area.  
 
 
   
