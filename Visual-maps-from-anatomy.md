@@ -29,7 +29,7 @@ The conversion from MGZ to GIFTI seems to be broken in Flywheel.  Let's see if w
 
 ##Visualizing
 
-In Flywheel simply select the visualization icon and choose Papaya or Slice Drop.  The color map "Spectrums" works well in Papaya.
+In Flywheel simply select the visualization icon and choose Papaya or Slice Drop.  The color map "Spectrum" works well in Papaya.
 
 ##References
 
@@ -37,7 +37,6 @@ In Flywheel simply select the visualization icon and choose Papaya or Slice Drop
 
 
 [http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538 Correction of Distortion in Flattened Representations of the Cortical Surface Allows Prediction of V1-V3 Functional Organization from Anatomy] Noah C. Benson, Omar H. Butt, David H. Brainard, Geoffrey K. Aguirre 
-
 
 Wang L, Mruczek REB, Arcaro MJ, Kastner S. [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/ Probabilistic Maps of Visual Topography in Human Cortex.] Cerebral Cortex (New York, NY). 2015;25(10):3911-3931. doi:10.1093/cercor/bhu277.
 
