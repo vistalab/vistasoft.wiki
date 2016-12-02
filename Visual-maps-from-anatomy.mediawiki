@@ -19,9 +19,9 @@ scanner.wang2015_atlas.nii.gz - A nifti file at the same resolution as the T1 an
 
 A few comments on things we should change.
 
-* The word 'scanner' is not a good idea.  The output files are in the same coordinate frame as the T1-weighted input.  Those data may or may not be in scanner (image) coordinates.  Indeed, we often run the container on T1-weighted data that have been registered into AC-PC space.
+* The word 'scanner' may be misleading.  The output files are in the same coordinate frame as the T1-weighted input.  Those data may or may not be in scanner (image) coordinates.  Indeed, we often run the container on T1-weighted data that have been registered into AC-PC space.
 *  We should probably regularize 'wang2015_atlas' and 'template_areas' to both be, say, 'wang2015_atlas' and benson2014_atlas'. We think that would be helpful.
-*  The algorithm also returns gifti files.  These can be downloaded and viewed with a gifti viewer, such as XXX.
+*  The algorithm also returns gifti files.  These can be downloaded and viewed with a gifti viewer (e.g. Matlab's Gifti library[http://www.artefact.tk/software/matlab/gifti/]).
 
 The conversion from MGZ to GIFTI seems to be broken in Flywheel.  Let's see if we can't figure out what the deal is.
 
