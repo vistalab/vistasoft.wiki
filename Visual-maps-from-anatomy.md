@@ -1,21 +1,21 @@
-=Overview=
+## Overview
 Benson and his colleagues (including Aguirre and Brainard) developed methods to identify the positions of the early visual field maps from anatomical (T1-weighted) MRI data.  They can achieve this because the detailed properties of the cortical folds are well-correlated with the positions of these functional maps.  The general principle - correlation between structural folds and functional regions - is an emerging theme from work in occipital and temporal cortex (e.g., see the papers by [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3962787/ Weiner] on face and [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184368/ Witthoft on hV4] in the [http://vpnl.stanford.edu/ Grill-Spector lab]).
 
 The docker container (also a Flywheel Gear) that we describe here implements Noah Benson's algorithm for identifying V1/V2/V3 from an anatomical T1.
 
 It also returns the assignments of all the visual field maps represented in the [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/ Wang et al. atlas] onto the T1-weighted image.
 
-=Input=
+##Input
 
 T1 anatomy nifti file.  This file is selected as the input from the Flywheel GUI.
 
-=Outputs=
+##Outputs
 
 scanner.template_areas.nii.gz - A nifti file at the same resolution as the T1 anatomical file.  The value at each voxel indicates the visual area. For example, the visual area template will consist of values ranging from 0-3 (1: V1, 2: V2, 3: V3, 0: none of the above).
 
 scanner.wang2015_atlas.nii.gz - A nifti file at the same resolution as the T1 anatomical file. The value at each voxel indicates the visual area from the Wang et al. atlas. 
   
-=TODO=
+##TODO
 
 A few comments on things we should change.
 
