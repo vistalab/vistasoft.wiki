@@ -1,9 +1,9 @@
 ## Overview
-Benson and his colleagues (including Aguirre and Brainard) developed methods to identify the positions of the early visual field maps from anatomical (T1-weighted) MRI data.  They can achieve this because the detailed properties of the cortical folds are well-correlated with the positions of these functional maps.  The general principle - correlation between structural folds and functional regions - is an emerging theme from work in occipital and temporal cortex (e.g., see the papers by (Weiner)[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3962787] on face and (Witthoft on hV4)[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184368/] in the (Grill-Spector lab)[http://vpnl.stanford.edu/].
+Benson and his colleagues (including Aguirre and Brainard) developed methods to identify the positions of the early visual field maps from anatomical (T1-weighted) MRI data.  They can achieve this because the detailed properties of the cortical folds are well-correlated with the positions of these functional maps.  The general principle - correlation between structural folds and functional regions - is an emerging theme from work in occipital and temporal cortex (e.g., see the papers by [Weiner](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3962787) on face and [Witthoft on hV4](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184368/) in the (Grill-Spector lab)[http://vpnl.stanford.edu/].
 
 The docker container (also a Flywheel Gear) that we describe here implements Noah Benson's algorithm for identifying V1/V2/V3 from an anatomical T1.
 
-It also returns the assignments of all the visual field maps represented in the [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/ Wang et al. atlas] onto the T1-weighted image.
+It also returns the assignments of all the visual field maps represented in the [Wang et al. atlas](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/)  onto the T1-weighted image.
 
 ##Input
 
@@ -21,16 +21,16 @@ A few comments on things we should change.
 
 * The word 'scanner' may be misleading.  The output files are in the same coordinate frame as the T1-weighted input.  Those data may or may not be in scanner (image) coordinates.  Indeed, we often run the container on T1-weighted data that have been registered into AC-PC space.
 *  We should probably regularize 'wang2015_atlas' and 'template_areas' to both be, say, 'wang2015_atlas' and benson2014_atlas'. We think that would be helpful.
-*  The algorithm also returns gifti files.  These can be downloaded and viewed with a gifti viewer (e.g. [http://www.artefact.tk/software/matlab/gifti/]).
+*  The algorithm also returns gifti files.  These can be downloaded and viewed with a gifti viewer (e.g. [http://www.artefact.tk/software/matlab/gifti/].
 
 The conversion from MGZ to GIFTI seems to be broken in Flywheel.  Let's see if we can't figure out what the deal is.
 
 
-=Visualizing=
+##Visualizing
 
-In Flywheel simply select the visualization icon and choose Papaya or Slice Drop.  You may want to select the color map (Papaya) to "spectrum" to separate out the colors better.
+In Flywheel simply select the visualization icon and choose Papaya or Slice Drop.  The color map "Spectrums" works well in Papaya.
 
-=References=
+##References
 
 [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3494819/ The retinotopic organization of striate cortex is well predicted by surface topology.] Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK.  Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
 
