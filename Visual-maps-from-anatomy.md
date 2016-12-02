@@ -36,13 +36,12 @@ In Flywheel simply select the visualization icon and choose Papaya or Slice Drop
 
 ##References
 
-(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3494819/ The retinotopic organization of striate cortex is well predicted by surface topology.) Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK.  Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
+[The retinotopic organization of striate cortex is well predicted by surface topology.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3494819/) Benson NC, Butt OH, Datta R, Radoeva PD, Brainard DH, Aguirre GK.  Current Biology. 2012;22(21):2081–2085. doi: 10.1016/j.cub.2012.09.014. pmid:23041195
 
+[Correction of Distortion in Flattened Representations of the Cortical Surface Allows Prediction of V1-V3 Functional Organization from Anatomy](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538) Noah C. Benson, Omar H. Butt, David H. Brainard, Geoffrey K. Aguirre 
 
-(http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003538 Correction of Distortion in Flattened Representations of the Cortical Surface Allows Prediction of V1-V3 Functional Organization from Anatomy) Noah C. Benson, Omar H. Butt, David H. Brainard, Geoffrey K. Aguirre 
+Wang L, Mruczek REB, Arcaro MJ, Kastner S. [Probabilistic Maps of Visual Topography in Human Cortex.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/) Cerebral Cortex (New York, NY). 2015;25(10):3911-3931. doi:10.1093/cercor/bhu277.
 
-Wang L, Mruczek REB, Arcaro MJ, Kastner S. (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/ Probabilistic Maps of Visual Topography in Human Cortex.) Cerebral Cortex (New York, NY). 2015;25(10):3911-3931. doi:10.1093/cercor/bhu277.
-
-Witthoft N, Nguyen ML, Golarai G, et al. (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/ Where Is Human V4? Predicting the Location of hV4 and VO1 from Cortical Folding.) Cerebral Cortex (New York, NY). 2014;24(9):2401-2408. doi:10.1093/cercor/bht092.
+Witthoft N, Nguyen ML, Golarai G, et al. [Where Is Human V4? Predicting the Location of hV4 and VO1 from Cortical Folding.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/) Cerebral Cortex (New York, NY). 2014;24(9):2401-2408. doi:10.1093/cercor/bht092.
 
 
