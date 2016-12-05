@@ -17,7 +17,7 @@ More detailed information for the docker outputs can be found [here](https://git
 
 * **scanner.wang2015_atlas.nii.gz** - A nifti file at the same resolution and in the same space as the T1 anatomical file. The value at each voxel indicates the visual area from the [Wang et al. atlas](http://cercor.oxfordjournals.org/content/early/2016/05/25/cercor.bhw157.full). Values range between 0 to 25. 0 indicates voxels that are not labeled as a visual area.  
 
-* **retinotopy_templates.zip** - This zip files contains the maps Freesurfer form. 
+* **retinotopy_templates.zip** - This zip files contains the maps in Freesurfer form. 
   
 ##TODO
 
@@ -25,6 +25,7 @@ A few comments on things we should change.
 
 * The word 'scanner' is misleading.  The output files are in the same coordinate frame as the T1-weighted input.  Those data may or may not be in scanner (image) coordinates.  Indeed, we often run the container on T1-weighted data that have been registered into AC-PC space.
 *  We should probably regularize 'wang2015_atlas' and 'template_areas' to both be, say, 'wang2015_atlas' and benson2014_atlas'. We think that would be helpful.
+* Currently the Benson template niftis do not distinguish between left and right hemispheres. There are .label files however that do distinguish left and right. RL is working on code to convert from .label to .nii.gz files (might try a few approaches)
 *  The algorithm also returns gifti files.  These can be downloaded and viewed with a gifti viewer (e.g. [http://www.artefact.tk/software/matlab/gifti/].
 
 The conversion from MGZ to GIFTI seems to be broken in Flywheel.  Let's see if we can't figure out what the deal is.
@@ -32,7 +33,7 @@ The conversion from MGZ to GIFTI seems to be broken in Flywheel.  Let's see if w
 
 ##Visualizing
 
-In Flywheel simply select the visualization icon and choose Papaya or Slice Drop.  The color map "Spectrum" works well in Papaya.
+In Flywheel, select the visualization icon and choose Papaya or Slice Drop.  The color map "Spectrum" works well in Papaya.
 
 ##References
 
