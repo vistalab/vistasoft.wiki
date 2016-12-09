@@ -1,6 +1,6 @@
 Some VISTASOFT functions require external software. Some of these functions are required for basic VISTASOFT functions, such as alignment (e.g., Matlab and SPM). Others are optional packages that lab members often rely upon for various things (e.g., Freesurfer, mrTrix). We describe the usages here.
 
-==VISTASOFT Required Packages==
+=VISTASOFT Required Packages=
 
 The following software packages are required to use VISTASOFT. 
 
