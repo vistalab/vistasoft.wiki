@@ -21,11 +21,13 @@ These files should all be in NIFTI format. In addition, you can specify the loca
 case this will be used for the [[Volume]] and [[Gray]] views of the new session. The 3D Anatomy should also be NIFTI.
 
 
-== Using mrInit interactively ==
+= Using mrInit interactively =
 
 To use mrInit interactively, cd to the session you want to initialize and type
- mrInit
 
+    mrInit
+
+==Select your MRI data==
 You will be presented with the main GUI dialog:
 
 [[Image:mrInit2 GUI Main.png|thumb|300px|mrInit Main Dialog]]
@@ -40,17 +42,17 @@ In addition to these input files, you can specify the volume anatomy (will check
 as well as which other parameters you want to set. You can add descriptions to the session and individual scans, set analysis parameters for later analyses, and select different preprocessing options such as motion compensation, slice timing correction
 and GLM analyses.
 
-=== Session Description ===
+== Session Description ==
 [[Image:mrInit2 GUI Descriptions.png|thumb|300px|mrInit Session Description Dialog]]
 
 The session description dialog allows you to enter a scan description (which will be stored in 
 mrSESSION.description), and descriptions for each scan (dataTYPES.scanParams.annotation), as
 well as more lengthy comments about the session (stored in mrSESSION.comments).
 
-=== Cropping Inplanes ===
+== Cropping Inplanes ==
 Cropping data is no longer enabled.
 
-=== Setting Analysis Parameters ===
+== Setting Analysis Parameters ==
 [[Image:mrInit2 GUI Analysis Params.png|thumb|300px|mrInit Analysis Parameters Dialog]]
 
 This dialog allows you to set parameters for two of the more commonly-performed analyses -- [[Retinotopy_Tutorial|Traveling-Wave / Coherence Analyses]] and [[GLM|GLM Analyses]] -- for each scan.
