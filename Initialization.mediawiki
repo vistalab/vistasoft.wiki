@@ -1,8 +1,15 @@
 [[mrVista]] organizes data into directories according to sessions and then individual scans within the session.  This page describes how to fMRI data for a session (say an evening's scan) are initialized into the directory and file formats used by [[mrVista]].
 
-Variables (data-structures) that contain information about the session are stored in the [[mrSESSION]] file in the root of the data directory.  The data themselves, including time series, regions of interest, and other key data sets are organized into directories within the root directory.  These directories are separated into the different types of visualizations (inplane, gray view, flat view) of the data.  We describe the initialization of the data variables and the data organization on this page.  Further information about running [[mrVista]] is found in other pages (LINKS SHOULD BE HERE).
 
-== The mrSESSION file ==
+=Setting up a data directory=
+The first step is to create a data directory and put your session data in it, including inplane anatomies and functional runs.  
+
+Variables (data-structures) that contain information about the session will be stored in the [[mrSESSION]] file in the root of the data directory.  The data themselves, including time series, regions of interest, and other key data sets are organized into directories within the root directory.  These directories are separated into the different types of visualizations (inplane, gray view, flat view) of the data.
+
+
+
+
+= The mrSESSION file =
 
 The key information is stored in two data-structure variables (named ''mrSESSION'' and ''dataTYPES'') saved in the file '''mrSESSION.mat'''. The structure of the variables in the mrSESSION file is [[MrVista_1_conventions | described on its own page]].  The mrSESSION file also contains a third variable, vANATOMYPATH, that is used find the T1 anatomical associated with that data set.
 
@@ -17,7 +24,7 @@ Initially, the Inplane directory has data oriented according to the functional d
 
 Each view directory has subdirectories for different [[MrVista_1_conventions#dataTYPES_variable_structure | data types]], as well as an ROIs directory to save regions of interest. At first, only an 'Original' data type is created, referring to the Original data returned from the scanner in the Raw files. This subdirectory (e.g., ''mySession/Inplane/Original'') contains all time series and analysis files related to this data type, including parameter maps and [[Retinotopy_Tutorial|traveling wave analyses]], and [[pRF_Tutorial|population receptive field models]]. The function <code> dataDir </code> will return this directory; e.g., <code> savePath = dataDir(INPLANE{1}) </code> will return the data directory for the selected data type for the INPLANE view.
 
-== mrInit ==
+= mrInit =
 
 
 mrInit can be used either interactively -- as a wizard, like mrInitRet -- or from the command line. In either case, 
@@ -29,7 +36,7 @@ These files should all be in NIFTI format. In addition, you can specify the loca
 case this will be used for the [[Volume]] and [[Gray]] views of the new session. The 3D Anatomy should also be NIFTI.
 
 
-=== Using mrInit interactively ===
+== Using mrInit interactively ==
 
 To use mrInit interactively, cd to the session you want to initialize and type
  mrInit
@@ -48,7 +55,7 @@ In addition to these input files, you can specify the volume anatomy (will check
 as well as which other parameters you want to set. You can add descriptions to the session and individual scans, set analysis parameters for later analyses, and select different preprocessing options such as motion compensation, slice timing correction
 and GLM analyses.
 
-==== Session Description ====
+=== Session Description ===
 [[Image:mrInit2 GUI Descriptions.png|thumb|300px|mrInit Session Description Dialog]]
 
 The session description dialog allows you to enter a scan description (which will be stored in 
@@ -58,7 +65,7 @@ well as more lengthy comments about the session (stored in mrSESSION.comments).
 ==== Cropping Inplanes ====
 Cropping data is no longer enabled.
 
-==== Setting Analysis Parameters ====
+=== Setting Analysis Parameters ===
 [[Image:mrInit2 GUI Analysis Params.png|thumb|300px|mrInit Analysis Parameters Dialog]]
 
 This dialog allows you to set parameters for two of the more commonly-performed analyses -- [[Retinotopy_Tutorial|Traveling-Wave / Coherence Analyses]] and [[GLM|GLM Analyses]] -- for each scan.
@@ -82,7 +89,7 @@ After assigning .par files for each scan, the updated assignments will be shown 
 
 Finally, '''Group Scans''' will cause the selected scans to be grouped together. That is, when [[GLM]] type analyses are run on the data, the grouped scans will all be considered together in a single analysis. The updated scan groups will be reflected in the scan group listbox in the dialog.
 
-==== Preprocessing Options ====
+=== Preprocessing Options ===
 [[Image:mrInit2 GUI Preprocessing.png|thumb|right|200px|mrInit Preprocessing Dialog]]
 
 The preprocessing options dialog lets you set a series of data preprocessing and analysis steps which will be done immediately after mrInit finishes saving the new session data. Since some of these steps, such as motion compensation, can take a long time, this can be potentially useful, if you want to leave the initialization process running overnight, for instance.
