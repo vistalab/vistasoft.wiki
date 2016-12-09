@@ -1,10 +1,10 @@
 [[mrVista]] organizes data into directories according to sessions and then individual scans within the session.  This page describes how fMRI data for a session (say an evening's scan) are initialized into the directory and file formats used by [[mrVista]].  
 
-The Initialization process is the procedure in which raw functional and (usually) anatomical images are read in from the raw format produced by the MRI scanner, and converted into the mrVista structure. During this process, the '''mrSESSION.mat''' file, the '''Inplane/''' directory, and the '''Inplane/Original''' data type are created.
+The Initialization process is the procedure by which functional and (usually) anatomical images are read in from the raw format produced by the MRI scanner, and converted into the mrVista structure. During this process, the '''mrSESSION.mat''' file, the '''Inplane/''' directory, and the '''Inplane/Original''' data type are created.
 
 
 =Setting up a data directory=
-The first step is to create a data directory and put your session data in it, including inplane anatomies and functional runs.  
+The first step is to create a data directory and put your session data in it, including the inplane anatomy and functional runs.  
 
 Variables (data-structures) that contain information about the session will be stored in the [[mrSESSION]] file in the root of the data directory.  The data themselves, including time series, regions of interest, and other key data sets are organized into directories within the root directory.  These directories are separated into the different types of visualizations (inplane, gray view, flat view) of the data.
 
@@ -19,22 +19,6 @@ you'll want to have the following basic input files:
 
 These files should all be in NIFTI format. In addition, you can specify the location of a reference whole-brain anatomy ('3D Anatomy' or 'Volume Anatomy'), in which
 case this will be used for the [[Volume]] and [[Gray]] views of the new session. The 3D Anatomy should also be NIFTI.
-
-
-
-= The mrSESSION file =
-
-The key information is stored in two data-structure variables (named ''mrSESSION'' and ''dataTYPES'') saved in the file '''mrSESSION.mat'''. The structure of the variables in the mrSESSION file is [[MrVista_1_conventions | described on its own page]].  The mrSESSION file also contains a third variable, vANATOMYPATH, that is used find the T1 anatomical associated with that data set.
-
-For analyzing functional data from a scanner, [[mrVista]] requires an '''Inplane''' directory, which contains scanner data in the Inplane format. 
-
-
-= The [[mrVista]] directories =
-The directories are organized by the view, such as mySession/Inplane or mySession/Gray. Each directory contains all data related to the given session stored in the relevant view. 
-
-Initially, the Inplane directory has data oriented according to the functional data files. After [[Alignment|aligning]] the inplane data to a volume, [[Volume]] and [[Volume|Gray]] directories have data re-oriented to the reference anatomy; and the [[Flat]] directory has data projected onto a flattened 2D representation of a gray matter patch. 
-
-Each view directory has subdirectories for different [[MrVista_1_conventions#dataTYPES_variable_structure | data types]], as well as an ROIs directory to save regions of interest. At first, only an 'Original' data type is created, referring to the Original data returned from the scanner in the Raw files. This subdirectory (e.g., ''mySession/Inplane/Original'') contains all time series and analysis files related to this data type, including parameter maps and [[Retinotopy_Tutorial|traveling wave analyses]], and [[pRF_Tutorial|population receptive field models]]. The function <code> dataDir </code> will return this directory; e.g., <code> savePath = dataDir(INPLANE{1}) </code> will return the data directory for the selected data type for the INPLANE view.
 
 
 == Using mrInit interactively ==
@@ -63,7 +47,7 @@ The session description dialog allows you to enter a scan description (which wil
 mrSESSION.description), and descriptions for each scan (dataTYPES.scanParams.annotation), as
 well as more lengthy comments about the session (stored in mrSESSION.comments).
 
-==== Cropping Inplanes ====
+=== Cropping Inplanes ===
 Cropping data is no longer enabled.
 
 === Setting Analysis Parameters ===
@@ -85,6 +69,22 @@ The remaining buttons apply to [[GLM|General Linear Model]] analyses. They will 
 If you select '''Assign Parfiles''', you will get a prompt to assign a set of .par "paradigm" files for each scan. These are text files which describe the experimental paradigm / design matrix of your analysis for each scan, and are described in detail on the [[GLM]] page. 
 
 Similarly, if you select '''Assign Parfile Pattern''', you will be able to assign a range of parfiles for each scan, according to a sequence of integer numbers. For instance, suppose you ran your experiment in reverse order: scan 1 is stimulus 10, scan 2 is stimulus 9, and so on to scan 10/stimulus 1. Suppose the corresponding .par files are name stim1.par through stim10.par You would first enter the pattern, as if you were using a MATLAB '''sprintf'''-style command: <code> stim%i.par </code>. Then you would enter the range <code> 10:-1:1 </code>.
+
+
+= The mrSESSION file =
+
+The key information is stored in two data-structure variables (named ''mrSESSION'' and ''dataTYPES'') saved in the file '''mrSESSION.mat'''. The structure of the variables in the mrSESSION file is [[MrVista_1_conventions | described on its own page]].  The mrSESSION file also contains a third variable, vANATOMYPATH, that is used find the T1 anatomical associated with that data set.
+
+For analyzing functional data from a scanner, [[mrVista]] requires an '''Inplane''' directory, which contains scanner data in the Inplane format. 
+
+
+= The [[mrVista]] directories =
+The directories are organized by the view, such as mySession/Inplane or mySession/Gray. Each directory contains all data related to the given session stored in the relevant view. 
+
+Initially, the Inplane directory has data oriented according to the functional data files. After [[Alignment|aligning]] the inplane data to a volume, [[Volume]] and [[Volume|Gray]] directories have data re-oriented to the reference anatomy; and the [[Flat]] directory has data projected onto a flattened 2D representation of a gray matter patch. 
+
+Each view directory has subdirectories for different [[MrVista_1_conventions#dataTYPES_variable_structure | data types]], as well as an ROIs directory to save regions of interest. At first, only an 'Original' data type is created, referring to the Original data returned from the scanner in the Raw files. This subdirectory (e.g., ''mySession/Inplane/Original'') contains all time series and analysis files related to this data type, including parameter maps and [[Retinotopy_Tutorial|traveling wave analyses]], and [[pRF_Tutorial|population receptive field models]]. The function <code> dataDir </code> will return this directory; e.g., <code> savePath = dataDir(INPLANE{1}) </code> will return the data directory for the selected data type for the INPLANE view.
+
 
 After assigning .par files for each scan, the updated assignments will be shown in the parfile listbox to the right of the scans listbox.
 
