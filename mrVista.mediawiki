@@ -2,7 +2,7 @@ The Matlab interface for analyzing functional and anatomical data is called [[mr
 
 See the [https://github.com/vistalab/vistasoft/wiki/Software-overview Software] page to learn about setting up Matlab, and obtaining the other packages used in conjunction with mrVista.
 
-For this section of the tutorial, we assume that you will start with an existing data set that contains functional measurements and that the data have already been [[Initialization | initialized]] using mrInitRet.  You can obtain an example data set from the [http://white.stanford.edu/software VISTASOFT download page]. 
+For this section of the tutorial, we assume that you will start with an existing data set that contains functional measurements and that the data have already been [[Initialization | initialized]] using mrInitRet.  You can obtain an example data set from the [tutorials | tutorials page] using the [Remote data | remote data toolbox]. 
 
 Further information regarding mrVista can also be found on the [[MrVista_1_conventions | mrVista conventions]] page.
 
