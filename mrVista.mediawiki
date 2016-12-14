@@ -41,7 +41,7 @@ If the data have been processed to incorporate the other types of views, when yo
 
 There are various tasks that we normally perform prior to analyzing the data in detail. These include
 
-* [[Alignment]] of the inplane images to the anatomy file.
+* [https://github.com/vistalab/vistasoft/wiki/mrAlign Alignment] of the inplane images to the anatomy file.
 * [https://github.com/vistalab/vistasoft/wiki/Segmentation Segmentation] of the volume anatomy.
 
 In addition, there are a wide variety of general purpose analyses you can apply, such as
