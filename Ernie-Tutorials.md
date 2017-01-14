@@ -6,7 +6,6 @@ These tutorials require that you have freesurfer paths available in Matlab. They
 
 * [t_initAnatomyFromFreesurfer](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_initAnatomyFromFreesurfer.m)
 * [t_meshFromFreesurfer] (https://github.com/vistalab/vistasoft/blob/master/tutorials/mesh/t_meshFromFreesurfer.m)
-* [t_atlasAndTemplates.m] (https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_atlasAndTemplates.m)
 
 ### MRVISTA Initialization and preprocessing
 These tutorials initialize a vistasession from raw MRI files, and then preprocess the data.
@@ -17,8 +16,9 @@ These tutorials initialize a vistasession from raw MRI files, and then preproces
 * [t_motionCorrection] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/timeseries/t_motionCorrection.m)
 * [t_averageTSeries] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/timeseries/t_averageTSeries.m)
 
-### Population Receptive field modeling
+### Atlases and Population Receptive field modeling
 These tutorials set up and solve pRF models.
+* [t_atlasAndTemplates.m] (https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_atlasAndTemplates.m)
 * [t_pRF] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRF.m)
 * [t_pRFInplane] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRFInplane.m)
 
