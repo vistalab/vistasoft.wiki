@@ -5,9 +5,8 @@ These tutorials download (a) a freesurfer directory, and (b) a sample data set. 
 These tutorials require that you have freesurfer paths available in Matlab. They generate the volume anatomy, class file, meshes, and ROIs, starting from a sample freesurfer directory, which is downloaded in the first tutorial. To run one of the tutorials just type the name at the Matlab command prompt.  This assumes you have vistasoft on your path.
 
 * [t_initAnatomyFromFreesurfer](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_initAnatomyFromFreesurfer.m)
-* t_meshFromFreesurfer 
-* t_bensonTemplate (NYI)
-* t_wangAtlasROIs (NYI)
+* [t_meshFromFreesurfer] (https://github.com/vistalab/vistasoft/blob/master/tutorials/mesh/t_meshFromFreesurfer.m)
+* [t_atlasAndTemplates.m] (https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_atlasAndTemplates.m)
 
 ### MRVISTA Initialization and preprocessing
 These tutorials initialize a vistasession from raw MRI files, and then preprocess the data.
