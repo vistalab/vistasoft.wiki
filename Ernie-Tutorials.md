@@ -10,17 +10,17 @@ These tutorials require that you have freesurfer paths available in Matlab. They
 
 ### MRVISTA Initialization and preprocessing
 These tutorials initialize a vistasession from raw MRI files, and then preprocess the data.
-* t_initVistaSession
-* t_alignInplaneToVolume
-* t_installSegmentation
-* t_sliceTiming
-* t_motionCorrection 
-* t_averageTSeries 
+* [t_initVistaSession] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/session/t_initVistaSession.m)
+* [t_alignInplaneToVolume] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/session/t_alignInplaneToVolume.m)
+* [t_installSegmentation] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/session/t_installSegmentation.m)
+* [t_sliceTiming] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/timeseries/t_sliceTiming.m)
+* [t_motionCorrection] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/timeseries/t_motionCorrection.m)
+* [t_averageTSeries] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/timeseries/t_averageTSeries.m)
 
 ### Population Receptive field modeling
 These tutorials set up and solve pRF models.
-* t_pRF 
-* t_pRFInplane
+* [t_pRF] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRF.m)
+* [t_pRFInplane] (https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRFInplane.m)
 
 ### TODOs
 * viewSet is in conflict between vistasoft and the vision toolbox in new Matlab (9.1)
