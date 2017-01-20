@@ -112,7 +112,7 @@ The number of iterations (200 in the example) determines the level of smoothing.
 
 This will run and create a new mesh file, rightNoSmooth_surfRelaxed_200.mat, which is an inflated version of your original mesh. Back in Windows, you can load this mesh from the 3D window as you would load any mesh file.
 
-== Storing / Retrieving Mesh View Settings ==
+## Storing / Retrieving Mesh View Settings 
 
 There are some tools to remember the view angle, zoom, and lighting in a mesh, and restore it later. The main tool is, in the [[Gray_Menu|Gray Menu]], the '''Mesh Settings''' options. This sub-menu will allow you to store, retrieve, rename, and delete settings for the currenlty-selected mesh attached to the Volume/Gray window. The settings are saved in a file named "MeshSettings.mat", in the same directory as the mesh files. These settings can be used by any meshes in that directory. 
 
