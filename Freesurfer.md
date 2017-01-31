@@ -17,7 +17,7 @@ To check if Freesurfer was downloaded successfully, open Matlab and type the fol
 `getenv('SUBJECTS_DIR')`
 <br>
 
-If Freesurfer installation was successful, these Matlab calls should return paths, not empty vectors: <br>
+These Matlab calls should return paths, not empty vectors: <br>
 `/Applications/freesurfer` <br>
 `/Volumes/server/Freesurfer_subjects`
 <br>
