@@ -16,7 +16,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
 
 # Quick links
 
-
+* [[Getting Started]]
 * [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview)   
   + [Git tips](Git-tips)
   + Unit testing 
