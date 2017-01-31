@@ -19,5 +19,5 @@ To check if Freesurfer was downloaded successfully, open Matlab and type the fol
 
 These Matlab calls should return paths, not empty vectors: <br>
 `/Applications/freesurfer` <br>
-`/Volumes/server/Freesurfer_subjects`
+`Your/Freesurfer_subjects/directory/Freesurfer_subjects` 
 <br>
