@@ -21,3 +21,5 @@ These Matlab calls should return paths, not empty vectors: <br>
 `/Applications/freesurfer` <br>
 `Your/Freesurfer_subjects/directory/Freesurfer_subjects` 
 <br>
+
+Tip: It might be tedious to add Freesurfer to your path every time you open up Matlab. 
