@@ -10,3 +10,5 @@ The Vistasoft git repository has several dependencies which are not part of the 
 
 * Test that vistasoft was installed properly. For example, try a test function such as `test_mrInit();`. If this runs without error, then you will have succeeded. You will also see that a directory called Your/Matlab/home/toolboxes/vistasoft/local/mrBOLD_01 was added by the test function.
 
+* The [[Freesurfer]] dependency is NOT handled by the toolbox toolbox. Freesurfer is a large program, and while free, it requires a license. Several vistasoft functions assume you have freesurfer. We recommend that you install freesurfer, and make sure that the Freesurfer paths are available to Matlab. 
+
