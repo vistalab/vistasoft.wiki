@@ -12,5 +12,5 @@ The Vistasoft git repository has several dependencies which are not part of the 
 
 * The [[Freesurfer]] dependency is NOT handled by the toolbox toolbox. Freesurfer is a large program, and while free, it requires a license. Several vistasoft functions assume you have freesurfer. We recommend that you install freesurfer, and make sure that the Freesurfer paths are available to Matlab. 
 
-* You can also watch the first and second tutorial found [HERE](http://psych.nyu.edu/winawerlab/Vistasoft%20Code%20Review/index.htm) 
+* You can also watch the first and second tutorial found [HERE](http://psych.nyu.edu/winawerlab/Vistasoft%20Code%20Review/index.htm). 
 Note: The instructions above and the video tutorials are similar, but not exactly the same (e.g. Instead of installing toolbox toolbox, the tutorial shows how to install Vistasoft). However, the sequence of steps is very similar and will help you on getting started!
