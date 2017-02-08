@@ -9,7 +9,7 @@ This is a [[Ernie Tutorials|sequence of tutorials]] that goes through several st
 *[https://github.com/vistalab/vistasoft/wiki/t_initVistaSession t_initVistaSession]
 **initialize a mrVista session
 
-*[https://github.com/vistalab/vistasoft/wiki/t_alignInplaneToVolume t_initInplaneToVolume]
+*[https://github.com/vistalab/vistasoft/wiki/t_alignInplaneToVolume t_alignInplaneToVolume]
 **align the inplanes to the volume anatomy
 
 *functional preprocessiong
