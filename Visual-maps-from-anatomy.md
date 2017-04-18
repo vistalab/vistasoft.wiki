@@ -21,11 +21,11 @@ More detailed information for the docker outputs can be found [here](https://git
   
 ## Visualizing
 
-*In Flywheel ...* 
+**In Flywheel ...** 
 * Select the visualization icon and choose Papaya or Slice Drop.  
 * The color map "Spectrum" works well in Papaya.
 
-*In mrVista ...*
+**In mrVista ...**
 
 
 ## TODO
