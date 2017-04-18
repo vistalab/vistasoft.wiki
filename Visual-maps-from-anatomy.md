@@ -5,11 +5,11 @@ The docker container (also a Flywheel Gear) that we describe here implements Noa
 
 It also returns the assignments of all the visual field maps represented in the [Wang et al. atlas](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4585523/)  onto the T1-weighted image.
 
-##Input
+## Input
 
 T1 anatomy nifti file. 
 
-##Outputs
+## Outputs
 
 More detailed information for the docker outputs can be found [here](https://github.com/scitran-apps/retinotopy-templates). Below we list the most relevant files:  
 
@@ -19,7 +19,7 @@ More detailed information for the docker outputs can be found [here](https://git
 
 * **retinotopy_templates.zip** - This zip files contains the maps in Freesurfer form. 
   
-##TODO
+## TODO
 
 A few comments on things we should change.
 
@@ -31,11 +31,11 @@ A few comments on things we should change.
 The conversion from MGZ to GIFTI seems to be broken in Flywheel.  Let's see if we can't figure out what the deal is.
 
 
-##Visualizing
+## Visualizing
 
 In Flywheel, select the visualization icon and choose Papaya or Slice Drop.  The color map "Spectrum" works well in Papaya.
 
-##References
+## References
 
 Benson, N. C., Butt, O. H., Datta, R., Radoeva, P. D., Brainard, D. H., & Aguirre, G. K. (2012). [The retinotopic organization of striate cortex is well predicted by surface topology.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3494819/) Current Biology, 22(21), 2081-2085.
 
