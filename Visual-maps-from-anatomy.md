@@ -23,7 +23,7 @@ More detailed information for the docker outputs can be found [here](https://git
 
 A few comments on things we should change.
 
-* The word 'scanner' is misleading.  The output files are in the same coordinate frame as the T1-weighted input.  Those data may or may not be in scanner (image) coordinates.  Indeed, we often run the container on T1-weighted data that have been registered into AC-PC space.
+* The word 'scanner' (denoting the space: 'scanner' space vs 'native' space) is misleading.  The output files are in the same coordinate frame as the T1-weighted input, which is usually ACPC-space.  Those data may or may not be in scanner (image) coordinates.  
 *  We should probably regularize 'wang2015_atlas' and 'template_areas' to both be, say, 'wang2015_atlas' and benson2014_atlas'. We think that would be helpful.
 * Currently the Benson template niftis do not distinguish between left and right hemispheres. There are .label files however that do distinguish left and right. RL is working on code to convert from .label to .nii.gz files (might try a few approaches)
 *  The algorithm also returns gifti files.  These can be downloaded and viewed with a gifti viewer (e.g. [http://www.artefact.tk/software/matlab/gifti/].
