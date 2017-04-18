@@ -7,7 +7,7 @@ It also returns the assignments of all the visual field maps represented in the 
 
 ## Input
 
-T1 anatomy nifti file. 
+T1 anatomy nifti file (usually in acpc-space). 
 
 ## Outputs
 
@@ -19,6 +19,15 @@ More detailed information for the docker outputs can be found [here](https://git
 
 * **retinotopy_templates.zip** - This zip files contains the maps in Freesurfer form. 
   
+## Visualizing
+
+*In Flywheel ...* 
+* Select the visualization icon and choose Papaya or Slice Drop.  
+* The color map "Spectrum" works well in Papaya.
+
+*In mrVista ...*
+
+
 ## TODO
 
 A few comments on things we should change.
@@ -29,11 +38,6 @@ A few comments on things we should change.
 *  The algorithm also returns gifti files.  These can be downloaded and viewed with a gifti viewer (e.g. [http://www.artefact.tk/software/matlab/gifti/].
 
 The conversion from MGZ to GIFTI seems to be broken in Flywheel.  Let's see if we can't figure out what the deal is.
-
-
-## Visualizing
-
-In Flywheel, select the visualization icon and choose Papaya or Slice Drop.  The color map "Spectrum" works well in Papaya.
 
 ## References
 
