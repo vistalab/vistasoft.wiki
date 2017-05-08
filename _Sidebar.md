@@ -1,5 +1,6 @@
 * [Vistasoft](HOME)
 * [Getting Started](Installation)
+* [mrVista Tool Overview](mrVista)
 * [Software overview](Software-overview)
    * [Git tips](Git-tips)
    + [Remote Data](https://github.com/vistalab/vistasoft/wiki/Remote%20data)
