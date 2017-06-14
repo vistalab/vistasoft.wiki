@@ -25,9 +25,12 @@ Following softwares are optional, but also highly recommended to install:
 ## Requirement 
 * Preprocessed Diffusion MRI dataset (nifti format)
 * T1-weighted Anatomical image (nifti format)
-These two images should be coregistered prior to run the subsequent process
+
+These images should be coregistered prior to run the subsequent analysis process. 
 
 ## Run whole-brain segmentation
+
+`recon-all -i t1.nii.gz -subjid HCP_001 -all`
 
 ## Generating whole-brain streamlines 
 
