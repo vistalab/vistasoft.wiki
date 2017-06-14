@@ -1,16 +1,26 @@
 # Tutorial of human SIPS
 
-This documentation describe how to identify the human Stratum proprium of Interparietal Sulcus (SIPS) from diffusion MRI dataset. Human SIPS is initially identified by Sachs (1892).
+This documentation describe how to identify the human Stratum proprium of Interparietal Sulcus (SIPS) from diffusion MRI dataset, as described in Uesaki et al. (2017). Human SIPS is a white matter tract in human parietal cortex initially identified by Sachs (1892), and later by Vergani et al. (2014). 
 
 Note: This tutorial is still under development. 
 
-References: 
-Uesaki, M., Takemura, H. & Ashida, H. (2017) Computational neuroanatomy of human stratum proprium of interparietal sulcus. bioRxiv, 126961. 
+## Code download
 
-## Dependency 
-The code required for human SIPS identification is hosted here: 
+The code required for human SIPS identification is hosted in following repository (open to public upon publication of the paper): https://github.com/htakemur/SIPS 
 
 We plan to include it as a part of AFQ repository in the future. 
+
+## Dependency
+
+To identify human SIPS, we need to install several different software distributions together with MATLAB. 
+
+* [Freesurfer](https://surfer.nmr.mgh.harvard.edu)
+* [vistasoft](https://github.com/vistalab/vistasoft)
+* [mba](https://github.com/francopestilli/mba)
+
+Following softwares are optional, but also highly recommended to install: 
+* [MRTrix](http://www.mrtrix.org)
+* [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki)
 
 ## Run whole-brain segmentation
 
@@ -20,5 +30,5 @@ We plan to include it as a part of AFQ repository in the future.
 
 ## Identify human SIPS 
 
-
-
+## Citations to this work
+Uesaki, M., Takemura, H. & Ashida, H. (2017) Computational neuroanatomy of human stratum proprium of interparietal sulcus. bioRxiv, 126961. 
