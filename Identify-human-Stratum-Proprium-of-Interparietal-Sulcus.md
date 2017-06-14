@@ -29,8 +29,12 @@ Following softwares are optional, but also highly recommended to install:
 These images should be coregistered prior to run the subsequent analysis process. 
 
 ## Run whole-brain segmentation
+First step of the analysis is to run the Freesurfer command for tissue segmentation, using recon-all command. This will typically require about one day for one single subject. 
 
+Example usage is:
 `recon-all -i t1.nii.gz -subjid HCP_001 -all`
+
+where -i requires the file name of nifti file (T1-weighted image), and -subjid requires the subject ID used for defining Freesurfer subject directory. 
 
 ## Generating whole-brain streamlines 
 
