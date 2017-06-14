@@ -36,6 +36,8 @@ Example usage is:
 
 where -i requires the file name of nifti file (T1-weighted image), and -subjid requires the subject ID used for defining Freesurfer subject directory. 
 
+See Freesurfer Wiki (http://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferWiki?action=fullsearch&context=180&value=linkto%3A%22FreeSurferWiki%22) to figure out how to install and set up subject folder to run Freesurfer segmentation. 
+
 ## Generating whole-brain streamlines 
 
 ## Defining cortical ROIs based on Freesurfer parcellation  
