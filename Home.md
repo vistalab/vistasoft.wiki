@@ -38,7 +38,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
   + [LiFE and Ensemble Tractography](LiFE)
   + [[Contrack]]
-  + [Other Diffusion MRI utilities](Other Diffusion MRI utilities)
+  + [Other Diffusion MRI utilities](https://github.com/vistalab/vistasoft/wiki/Other%20Diffusion%20MRI%20utilities)
 * [Quantitative MR](mrQuant)
   + [mrQ](https://github.com/mezera/mrQ/wiki) - Quantitative T1 and PD mapping
 * [Visualization](http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Visualization)
