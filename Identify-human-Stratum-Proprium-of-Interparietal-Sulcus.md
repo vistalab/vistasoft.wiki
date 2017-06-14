@@ -22,6 +22,11 @@ Following softwares are optional, but also highly recommended to install:
 * [MRTrix](http://www.mrtrix.org)
 * [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki)
 
+## Requirement 
+* Preprocessed Diffusion MRI dataset (nifti format)
+* T1-weighted Anatomical image (nifti format)
+These two images should be coregistered prior to run the subsequent process
+
 ## Run whole-brain segmentation
 
 ## Generating whole-brain streamlines 
