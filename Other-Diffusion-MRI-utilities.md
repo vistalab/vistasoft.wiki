@@ -4,5 +4,6 @@
   + [Convert mrVista ROIs into mrDiffusion ROIs](https://github.com/vistalab/vistasoft/wiki/Convert-mrVista-ROIs-into-mrDiffusion-ROIs)
   + [Convert mrDiffusion ROIs into Nifti files](https://github.com/vistalab/vistasoft/wiki/Convert-mrDiffusion-ROIs-into-Nifti-files)
   + [Edit nifti brain masks to simplify diffusion model testing](niftiCrop)
+  + [Identify human Stratum Proprium of Interparietal Sulcus](hSIPS)
 
 
