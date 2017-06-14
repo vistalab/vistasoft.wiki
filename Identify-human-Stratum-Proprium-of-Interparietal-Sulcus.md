@@ -40,6 +40,10 @@ See [Freesurfer Wiki](http://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferWiki?ac
 
 ## Generating whole-brain streamlines 
 
+Second step is to generate whole-brain candidate streamlines using tractography. Vistasoft requires the specific format to identify streamlines, but code for the conversion from several tools (MRTrix, Camino) are available. 
+
+The recommended pipeline for identifying the human SIPS is to use CSD-based Anatomically Constrained Tractography (ACT; Smith et al. 2012 NeuroImage), implemented in MrTrix3. The documentation of ACT is [here](http://mrtrix.readthedocs.io/en/latest/quantitative_structural_connectivity/act.html). 
+
 ## Defining cortical ROIs based on Freesurfer parcellation  
 
 ## Identify human SIPS 
