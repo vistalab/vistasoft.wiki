@@ -58,7 +58,7 @@ Example usage:
      alignTo     = '/data/anatomy/HCP_001/t1_acpc.nii.gz';
      resample_type= 'nearest';
      fs_ribbon2itk(subjID, outfile, fillWithCSF, alignTo, resample_type);
-'''
+```
  
 
 ## Identify human SIPS 
