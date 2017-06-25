@@ -88,3 +88,9 @@ SIPS_convertROI(fsFolder, anatomyFile)
 
 ## Citations to this work
 Uesaki, M., Takemura, H. & Ashida, H. (2017) Computational neuroanatomy of human stratum proprium of interparietal sulcus. bioRxiv, 126961. 
+
+## References
+
+Sachs H. (1892) Das hemisphärenmark des menschlichen grosshirns. Leipzig: Verlag von georg thieme.
+
+Vergani F, Mahmood S, Morris CM, Mitchell P, Forkel SJ. 2014. Intralobar fibers of the occipital lobe: a post mortem dissection study. Cortex. 56:145–156.
