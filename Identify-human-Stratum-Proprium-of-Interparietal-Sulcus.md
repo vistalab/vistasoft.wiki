@@ -52,12 +52,17 @@ We use the function named fs_ribbon2itk in vistasoft.
 
 Example usage:
 
-`subjID      = 'HCP_001';
- 'outfile     = 't1_freesurfer_class.nii.gz';
- 'fillWithCSF = true;
- 'alignTo     = '/data/anatomy/HCP_001/t1_acpc.nii.gz';
- 'resample_type= 'nearest';
- 'fs_ribbon2itk(subjID, outfile, fillWithCSF, alignTo, resample_type);'
+ subjID      = 'HCP_001';
+
+ outfile     = 't1_freesurfer_class.nii.gz';
+
+ fillWithCSF = true;
+
+ alignTo     = '/data/anatomy/HCP_001/t1_acpc.nii.gz';
+
+ resample_type= 'nearest';
+
+ fs_ribbon2itk(subjID, outfile, fillWithCSF, alignTo, resample_type);
  `
  
 
