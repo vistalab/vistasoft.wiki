@@ -62,7 +62,7 @@ anatomyfolder = '/data/HCP/anatomy'; % Path to folder with T1 anatomy file
 % Loops for running individual subjects
 for i = 1:length(fs_subjid)
 fsIn = fullfile(fsdir, fs_subjid{i},fsfile);
-outDir = fullfile(fsdir,'mrDiffusionROI',fs_subjid{i}); % The directory for output files
+outDir = fullfile(fsdir,'FSROI',fs_subjid{i}); % The directory for output files
 type   = 'nifti'; % nifti or mat
 refT1  = fullfile(anatomyfolder,fs_subjid{i},'t1_acpc.nii.gz'); % Full path to T1 anatomy file
     
@@ -75,6 +75,12 @@ end
 2. Use [SPIS_convertROI.m] (https://github.com/htakemur/SIPS/blob/master/SPIS_convertROI.m) to create ROI files to identify SIPS.
 
 ```{matlab}
+% Path to the folder storing ROI file created in an above step
+fsFolder = '/data/freesurfer/FSROI/HCP_001'; 
+% Path to T1-weighted anatomy file
+anatomyfile = '/data/HCP/anatomy/HCP_001/t1_acpc.nii.gz';
+% Run
+SIPS_convertROI(fsFolder, anatomyFile)
 
 ```
 
