@@ -72,7 +72,7 @@ fs_roisFromAllLabels(fsIn,outDir,type,refT1);
 end
 ```
 
-2. Use [SPIS_convertROI.m] (https://github.com/htakemur/SIPS/blob/master/SPIS_convertROI.m) to create ROI files to identify SIPS.
+2. Use [SPIS_convertROI.m](https://github.com/htakemur/SIPS/blob/master/SPIS_convertROI.m) to create ROI files to identify SIPS.
 
 ```{matlab}
 % Path to the folder storing ROI file created in an above step
