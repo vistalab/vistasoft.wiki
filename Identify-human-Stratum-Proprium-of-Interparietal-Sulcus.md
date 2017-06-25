@@ -86,6 +86,24 @@ SIPS_convertROI(fsFolder, anatomyFile)
 
 ## Identify human SIPS 
 
+To identify SIPS, we use a function [AFQ_findSPIS](https://github.com/htakemur/SIPS/blob/master/AFQ_findSPIS.m). We need one ROI in superior parietal ("lh_precuneus_spl" or "rh_precuneus_spl"), and the other ROI in supramarginal gyrus ("1031_ctx-lh-supramarginal" or "2031_ctx-lh-supramarginal"). To run AFQ_findSPIS, we need to specify the path to these ROI together with a path to streamlines generated in a step above. 
+
+```{matlab}
+% Path to whole-brain streamline file (.tck or .pdb or .mat) 
+fgFile = '/data/HCP/diffusion/mrtrix/HCP_001/2million_act.tck';  
+% Define tract name to save
+tractname = 'LH_SIPS.pdb';
+% Specify ROI directory 
+roiDir = '/data/freesurfer/FSROI/HCP_001';
+% Define two ROI required to identify Left SIPS
+targetROI1 = 'lh_precuneus_spl';
+targetROI2 = '1031_ctx-lh-supramarginal';
+
+% Run
+AFQ_findSPIS(fgFile, tractname, roiDir, targetROI1, targetROI2);
+
+```
+
 ## Citations to this work
 Uesaki, M., Takemura, H. & Ashida, H. (2017) Computational neuroanatomy of human stratum proprium of interparietal sulcus. bioRxiv, 126961. 
 
