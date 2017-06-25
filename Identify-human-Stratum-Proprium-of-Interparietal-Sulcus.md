@@ -51,12 +51,14 @@ In order to define the cortical ROI used for identifying SIPS, we need to perfor
 We use the function named [fs_ribbon2itk](https://github.com/vistalab/vistasoft/blob/master/fileFilters/freesurfer/fs_ribbon2itk.m) in vistasoft. 
 
 Example usage:
+```{matlab}
      subjID      = 'HCP_001';
      outfile     = 't1_freesurfer_class.nii.gz';
      fillWithCSF = true;
      alignTo     = '/data/anatomy/HCP_001/t1_acpc.nii.gz';
      resample_type= 'nearest';
      fs_ribbon2itk(subjID, outfile, fillWithCSF, alignTo, resample_type);
+'''
  
 
 ## Identify human SIPS 
