@@ -48,16 +48,27 @@ The recommended pipeline for identifying the human SIPS is to use CSD-based Anat
 In order to define the cortical ROI used for identifying SIPS, we need to perform following steps. 
 
 1. Convert freesurfer format into vistasoft format.
-We use the function named [fs_ribbon2itk](https://github.com/vistalab/vistasoft/blob/master/fileFilters/freesurfer/fs_ribbon2itk.m) in vistasoft. 
+We use the function named [fs_roisFromAllLabels](https://github.com/vistalab/vistasoft/blob/master/fileFilters/freesurfer/fs_roisFromAllLabels.m) in vistasoft. 
 
 Example usage:
 ```{matlab}
-     subjID      = 'HCP_001';
-     outfile     = 't1_freesurfer_class.nii.gz';
-     fillWithCSF = true;
-     alignTo     = '/data/anatomy/HCP_001/t1_acpc.nii.gz';
-     resample_type= 'nearest';
-     fs_ribbon2itk(subjID, outfile, fillWithCSF, alignTo, resample_type);
+fs_subjid = {'HCP_001','HCP_002','HCP_003'}; % List of subject id used in Freesurfer processing
+
+fsdir = '/data/freesurfer'; % Freesurfer directory
+fsfile = '/mri/aparc+aseg.mgz'; % The mgz file including ROI information
+anatomyfolder = '/data/HCP/anatomy'; % Path to folder with T1 anatomy file
+
+% Loops for running individual subjects
+for i = 1:length(fs_subjid)
+fsIn = fullfile(fsdir, fs_subjid{i},fsfile);
+outDir = fullfile(fsdir,'mrDiffusionROI',fs_subjid{i}); % The directory for output files
+type   = 'nifti'; % nifti or mat
+refT1  = fullfile(anatomyfolder,fs_subjid{i},'t1_acpc.nii.gz'); % Full path to T1 anatomy file
+    
+mkdir(outDir);
+% Run conversion
+fs_roisFromAllLabels(fsIn,outDir,type,refT1);
+end
 ```
  
 
