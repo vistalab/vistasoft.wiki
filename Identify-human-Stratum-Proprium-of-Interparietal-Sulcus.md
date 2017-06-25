@@ -52,7 +52,8 @@ We use the function named [fs_roisFromAllLabels](https://github.com/vistalab/vis
 
 Example usage:
 ```{matlab}
-fs_subjid = {'HCP_001','HCP_002','HCP_003'}; % List of subject id used in Freesurfer processing
+fs_subjid = {'HCP_001','HCP_002','HCP_003'}; 
+% List of subject id used in Freesurfer processing
 
 fsdir = '/data/freesurfer'; % Freesurfer directory
 fsfile = '/mri/aparc+aseg.mgz'; % The mgz file including ROI information
