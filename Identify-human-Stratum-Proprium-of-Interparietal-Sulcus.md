@@ -48,7 +48,7 @@ The recommended pipeline for identifying the human SIPS is to use CSD-based Anat
 In order to define the cortical ROI used for identifying SIPS, we need to perform following steps. 
 
 1. Convert freesurfer format into vistasoft format.
-We use the function named fs_ribbon2itk in vistasoft. 
+We use the function named [fs_ribbon2itk](https://github.com/vistalab/vistasoft/blob/master/fileFilters/freesurfer/fs_ribbon2itk.m) in vistasoft. 
 
 Example usage:
 
