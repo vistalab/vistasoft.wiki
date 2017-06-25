@@ -45,6 +45,19 @@ Second step is to generate whole-brain candidate streamlines using tractography.
 The recommended pipeline for identifying the human SIPS is to use CSD-based Anatomically Constrained Tractography (ACT; Smith et al. 2012 NeuroImage), implemented in MrTrix3. The documentation of ACT is [here](http://mrtrix.readthedocs.io/en/latest/quantitative_structural_connectivity/act.html). 
 
 ## Defining cortical ROIs based on Freesurfer parcellation  
+In order to define the cortical ROI used for identifying SIPS, we need to perform following steps. 
+
+1. Convert freesurfer format into vistasoft format.
+We use the function named fs_ribbon2itk in vistasoft. 
+
+Example usage:
+ `subjID      = 'HCP_001';`
+ 'outfile     = 't1_freesurfer_class.nii.gz';'
+ 'fillWithCSF = true;'
+ 'alignTo     = '/data/anatomy/HCP_001/t1_acpc.nii.gz';
+ 'resample_type= 'nearest';'
+ 'fs_ribbon2itk(subjID, outfile, fillWithCSF, alignTo, resample_type);'
+ 
 
 ## Identify human SIPS 
 
