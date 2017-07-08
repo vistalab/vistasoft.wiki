@@ -1,6 +1,8 @@
 
 Assigned to Wandell and others
 
+See OBJ in FileFilters, and OBJ in external.  Should be put together somehow.
+
 Say more stuff here.  Identify the key functions and file formats.  PDB.  
 ```
 Viewers, MNI OBJ format, OBJ format, trk to fg ...
