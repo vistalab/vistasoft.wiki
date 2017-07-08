@@ -6,7 +6,7 @@
    + [Remote Data](https://github.com/vistalab/vistasoft/wiki/Remote%20data)
 * [Tutorials](tutorials)
 * [Anatomy](Anatomy)
-   * [ACPC alignment](ACPC alignment)
+   * [ACPC alignment](ACPC-alignment)
    * [Segmentation](Segmentation)
    * [mrAlign](mrAlign)
 * [Diffusion weighted MRI](Diffusion-weighted-MRI)
