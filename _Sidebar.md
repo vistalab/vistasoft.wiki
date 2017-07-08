@@ -10,7 +10,7 @@
    * [Segmentation](Segmentation)
    * [mrAlign](mrAlign)
 * [Diffusion weighted MRI](Diffusion-weighted-MRI)
-   * [Initialization](dwi-Initialization)
-   * [Parameters](dwi-InitParams)
-   * [Files](DWI-Files)
+   * [DWI Initialization](dwi-Initialization)
+   * [DWI Parameters](dwi-InitParams)
+   * [DWI Files](DWI-Files)
    
