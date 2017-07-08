@@ -10,7 +10,9 @@
    * [Segmentation](Segmentation)
    * [mrAlign](mrAlign)
 * Functional MRI
-   * Population RF methods
+   * mrVista
+   * [Retinotopy tutorial](Retinotopy-tutorial)
+   * [Population RF methods](prf-Methods) also prf Model, prf_tutorial, prf tutorial
 * [Diffusion weighted MRI](Diffusion-weighted-MRI)
    * [DWI Initialization](dwi-Initialization)
    * [DWI Parameters](dwi-InitParams)
