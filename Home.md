@@ -47,5 +47,6 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [[DTIQuery]] - interactive visualization
   + [[Flattening]] Cortical flattening
 * Reproducible research and data management
-  + [Flywheel: A commercial venture to support reproducible research] (https://flywheel.io/)
-  + [Project on scientific transparency: The code] (http://scitran.io)
+  + [Flywheel: A commercial venture to support reproducible research](https://flywheel.io/)
+  + [Matlab interface to Flywheel](https://github.com/scitran/client)
+  + [Project on scientific transparency: The code](http://scitran.io)
