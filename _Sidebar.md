@@ -16,7 +16,7 @@
    * [DWI Parameters](dwi-InitParams)
    * [DWI Files](DWI-Files)
 * [Tractography](Tractography-Overview)
-   * LiFE
+   * [LiFE](LiFE)
    * [Ensemble Tractography](Ensemble-Tractography)
    * [Tract visualization](Tract-visualization)
    * [Tract files](Tract-files)
