@@ -9,8 +9,8 @@
    * [ACPC alignment](ACPC alignment)
    * [Segmentation](Segmentation)
    * [mrAlign](mrAlign)
-* [Diffusion weighted MRI](Diffusion weighted MRI)
-   * [Initialzation](dwi-Initialization)
+* [Diffusion weighted MRI](Diffusion-weighted-MRI)
+   * [Initialization](dwi-Initialization)
    * [Parameters](dwi-InitParams)
    * [Files](DWI-Files)
    
