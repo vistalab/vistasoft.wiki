@@ -1,3 +1,6 @@
+
+Maybe this should be deprecated for the one Nathan drafted, based on this.  pRF_Tutorial, I think (BW).
+
 This page contains a tutorial on the population receptive field (pRF) method first described in [http://white.stanford.edu/~brian/papers/mri/2007-Dumoulin-NI.pdf Dumoulin and Wandell (2008)]. It walks you through the analysis of a sample data set available online.
 
 * [[pRF_Model|'''pRF Model''' page]]
