@@ -9,6 +9,7 @@
    * [ACPC alignment](ACPC-alignment)
    * [Segmentation](Segmentation)
    * [mrAlign](mrAlign)
+* Functional MRI
 * [Diffusion weighted MRI](Diffusion-weighted-MRI)
    * [DWI Initialization](dwi-Initialization)
    * [DWI Parameters](dwi-InitParams)
