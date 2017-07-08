@@ -1,5 +1,7 @@
 **LiFE** stands for **Linear iterative Fascicle Evaluation.**
 
+Link out to Brain-Life and Franco-land.  Minimal but helpful here.
+
 The paper introducing the software and the methods can be found [here](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180802/).
 
 **Code dependencies and setup:**
