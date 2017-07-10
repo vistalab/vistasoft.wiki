@@ -20,7 +20,6 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [Remote Data](Remote data)
 * [Tutorials](tutorials)
 * [[Anatomy]]
-  + [[Flat]]
   + [Visual maps from anatomy](Visual-maps-from-anatomy)  - Using the Benson Gear to define retinotopic maps from a T1 anatomy
   + [Working with Freesurfer](Freesurfer)
 * [Functional MRI](https://github.com/vistalab/vistasoft/wiki/mrVista)
@@ -37,6 +36,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [[Quench]] - interactive fascicle visualization
   + [[DTIQuery]] - interactive visualization
   + [[Flattening]] Cortical flattening
+  + [[Flat]]
 * Reproducible research and data management
   + [Flywheel: A commercial venture to support reproducible research](https://flywheel.io/)
   + [Matlab interface to Flywheel](https://github.com/scitran/client/wiki)
