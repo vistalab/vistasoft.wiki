@@ -20,7 +20,6 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [Remote Data](Remote data)
 * [Tutorials](tutorials)
 * [[Anatomy]]
-  + [ACPC alignment](ACPC-alignment)
   + [[Flat]]
   + [Visual maps from anatomy](Visual-maps-from-anatomy)  - Using the Benson Gear to define retinotopic maps from a T1 anatomy
   + [Working with Freesurfer](Freesurfer)
