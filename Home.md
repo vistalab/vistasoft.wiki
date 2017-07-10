@@ -24,10 +24,7 @@ Our intention is to integrate information about Vistasoft here. This project is 
   + [Visual maps from anatomy](Visual-maps-from-anatomy)  - Using the Benson Gear to define retinotopic maps from a T1 anatomy
   + [Working with Freesurfer](Freesurfer)
 * [Functional MRI](https://github.com/vistalab/vistasoft/wiki/mrVista)
-  + [Retinotopy tutorial](Retinotopy-Tutorial) - Traveling wave
-  + [Population receptive fields](pRF-methods)
 * [[Diffusion weighted MRI]]
-  + [Initialization](https://github.com/vistalab/vistasoft/wiki/DWI-Initialization) - dtiInit, dtiInitParams, ...
   + [Automated Fiber Quantification](https://github.com/yeatmanlab/AFQ/wiki)
   + [Tensor Statistics] (http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Tensor_Statistics)
   + [LiFE and Ensemble Tractography](LiFE)
