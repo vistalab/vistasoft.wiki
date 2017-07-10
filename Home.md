@@ -16,15 +16,11 @@ Our intention is to integrate information about Vistasoft here. This project is 
 
 # Quick links
 
-* [Getting Started](Installation)
 * [Software overview](https://github.com/vistalab/vistasoft/wiki/Software-overview)   
-  + [Git tips](Git-tips)
-  + Unit testing 
   + [Remote Data](Remote data)
 * [Tutorials](tutorials)
 * [[Anatomy]]
   + [ACPC alignment](ACPC alignment)
-  + [Segmentation](Segmentation) 
   + [Alignment of functional to anatomical](mrAlign) - Aligning various modalities to T1-anatomical
   + [[Flat]]
   + [Visual maps from anatomy](Visual-maps-from-anatomy)  - Using the Benson Gear to define retinotopic maps from a T1 anatomy
