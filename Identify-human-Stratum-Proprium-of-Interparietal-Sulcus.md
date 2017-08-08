@@ -105,7 +105,7 @@ AFQ_findSPIS(fgFile, tractname, roiDir, targetROI1, targetROI2);
 ```
 
 ## Citations to this work
-Uesaki, M., Takemura, H. & Ashida, H. (2017) Computational neuroanatomy of human stratum proprium of interparietal sulcus. bioRxiv, 126961. 
+Uesaki, M., Takemura, H. & Ashida, H. (2017) Computational neuroanatomy of human stratum proprium of interparietal sulcus. Brain Structure and Function, in press. 
 
 ## References
 
