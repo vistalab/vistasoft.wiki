@@ -86,7 +86,7 @@ SIPS_convertROI(fsFolder, anatomyFile)
 
 ## Identify human SIPS 
 
-To identify SIPS, we use a function [AFQ_findSPIS](https://github.com/htakemur/SIPS/blob/master/AFQ_findSPIS.m). We need one ROI in superior parietal ("lh_precuneus_spl" or "rh_precuneus_spl"), and the other ROI in supramarginal gyrus ("1031_ctx-lh-supramarginal" or "2031_ctx-lh-supramarginal"). To run AFQ_findSPIS, we need to specify the path to these ROI together with a path to streamlines generated in a step above. 
+To identify SIPS, we use a function [AFQ_findSPIS](https://github.com/htakemur/SIPS/blob/master/AFQ_findSIPS.m). We need one ROI in superior parietal ("lh_precuneus_spl" or "rh_precuneus_spl"), and the other ROI in supramarginal gyrus ("1031_ctx-lh-supramarginal" or "2031_ctx-lh-supramarginal"). To run AFQ_findSPIS, we need to specify the path to these ROI together with a path to streamlines generated in a step above. 
 
 ```{matlab}
 % Path to whole-brain streamline file (.tck or .pdb or .mat) 
