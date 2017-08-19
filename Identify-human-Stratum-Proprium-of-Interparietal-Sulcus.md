@@ -8,7 +8,7 @@ Note: This tutorial is still under development.
 
 The code required for human SIPS identification is hosted in following repository (open to public upon publication of the paper): https://github.com/htakemur/SIPS 
 
-We plan to include it as a part of AFQ repository in the future. 
+We plan to include it as a part of AFQ repository in the future: https://github.com/yeatmanlab/AFQ
 
 ## Dependency
 
