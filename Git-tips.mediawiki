@@ -114,6 +114,12 @@ Look at [https://help.github.com/articles/set-up-git the bottom of this web page
 
 [http://githowto.com/ A good resource]
 
+== Configure ==
+
+ git config --global user.name
+
+ git config --global core.editor
+
 == Show the remote URL (on github, usually) ==
 
   git remote show origin
@@ -167,6 +173,11 @@ This is a nice way to set an alias to show commits
  git checkout master               # first get back to master
  git checkout experiment -- app.js # then copy the version of app.js 
                                    # from branch "experiment"
+
+== Delete a branch ==
+
+  git branch -D branchName               % Local branch
+  git push origin --delete branchName    % Remote branch
 
 == Override local changes with repository ==
 
@@ -236,17 +247,6 @@ Label a commit (e.g., version 2.3)
  git tag -a v1.4 -m 'my version 1.4' (Adds a tag and a message for this tag)
 
  [http://git-scm.com/book/en/Git-Basics-Tagging From the book]
-
-== Configure ==
-
- git config --global user.name
-
- git config --global core.editor
-
-== Delete a branch ==
-
-  git branch -D branchName               % Local branch
-  git push origin --delete branchName    % Remote branch
 
 = Tips and tricks = 
 
