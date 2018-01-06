@@ -63,6 +63,10 @@ Download the [http://help.github.com/articles/set-up-git github software].  This
 * Edit on your branch
 * Commit your changes to your branch
 
+== Finding the remote URL ==
+
+  git remote show origin
+
 == Sharing your branch and changes with others ==
 
 * To share the changes on your branch, push it to github where others can see it
