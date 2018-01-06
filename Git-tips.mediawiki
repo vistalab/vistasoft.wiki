@@ -114,16 +114,6 @@ Look at [https://help.github.com/articles/set-up-git the bottom of this web page
 
 [http://githowto.com/ A good resource]
 
-== Commit and add in one command ==
-
-Rather than git add XXX and git commit XXX you can use
-
- git commit -a
-
-To also type a comment use
-
- git commit -am "YOUR COMMENT HERE"
-
 == Show the remote URL (on github, usually) ==
 
   git remote show origin
@@ -151,6 +141,16 @@ Suppose there is a branch called camera on github.  You don't have a local versi
 For example, to track dev on github with a local branch also named dev, type
 
  git branch --track dev origin/dev
+
+== Commit and add in one command ==
+
+Rather than git add XXX and git commit XXX you can use
+
+ git commit -a
+
+To also type a comment use
+
+ git commit -am "YOUR COMMENT HERE"
 
 == Viewing the commit history ==
 
