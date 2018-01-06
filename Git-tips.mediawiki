@@ -63,10 +63,6 @@ Download the [http://help.github.com/articles/set-up-git github software].  This
 * Edit on your branch
 * Commit your changes to your branch
 
-== Finding the remote URL ==
-
-  git remote show origin
-
 == Sharing your branch and changes with others ==
 
 * To share the changes on your branch, push it to github where others can see it
@@ -127,6 +123,10 @@ Rather than git add XXX and git commit XXX you can use
 To also type a comment use
 
  git commit -am "YOUR COMMENT HERE"
+
+== Show the remote URL (on github, usually) ==
+
+  git remote show origin
 
 == Pushing a local branch to github ==
 
@@ -247,14 +247,6 @@ Label a commit (e.g., version 2.3)
 
   git branch -D branchName               % Local branch
   git push origin --delete branchName    % Remote branch
-
-== Show the origin and branches ==
-
-Let's you know who is tracking what
-
- git remote show origin
-
-
 
 = Tips and tricks = 
 
