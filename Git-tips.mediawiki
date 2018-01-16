@@ -167,13 +167,14 @@ This is a nice way to set an alias to show commits
 [http://githowto.com/aliases From this page]
 
 == Restore a deleted file ==
-[https://stackoverflow.com/questions/953481/find-and-restore-a-deleted-file-in-a-git-repository]
 
-  git rev-list -n 1 HEAD -- <file_path>
-  
+[https://stackoverflow.com/questions/953481/find-and-restore-a-deleted-file-in-a-git-repository Restore deleted file]
+
+ git rev-list -n 1 HEAD -- <file_path>
+
 Then checkout the version at the commit before, using the caret (^) symbol:
 
-  git checkout <deleting_commit>^ -- <file_path>
+ git checkout <deleting_commit>^ -- <file_path>
 
 == Get file from branch ==
 
