@@ -9,10 +9,8 @@ To interact with the data in this way, we create meshes of the cortical surface.
 
 Elsewhere we describe the [segmentation process](https://github.com/vistalab/vistasoft/wiki/Segmentation) in more detail.
 
-We create a mesh, smooth and shade them, from mex-functions called from Matlab.
-
 The software architecture for interacting with the 3D meshes is based on a client-server model (mrMesh).
-The server is a stand-alone program for Windows, Linux, and Mac that uses OpenGL routines for fast rendering of 3D  wire meshes. The client is a set of Matlab routines that send commands and data to the server.
+The server is a stand-alone program for Windows, Linux, and Mac that uses OpenGL routines for fast rendering of 3D  wire meshes. The client is a set of Matlab routines that send commands and data to the server. Although we still create a mesh, smooth and shade them, from mex-functions called from Matlab, the processing has become fast enough within Matlab proper that we could, at some point, eliminate the mex functions and much headache.
 
 ## System and software requirements 
 
