@@ -1,6 +1,6 @@
 There are many advantages to examining functional data on 3D renderings of the surface of the brain.  Most importantly, these renderings help the scientist understand where the different regions are with respect to one another and with respect to the major features of the brain.
 
-<img src="images/MeshVisualize.jpg" width=300 align="middle">
+<img src="images/MeshVisualize.jpg" width=150 align="middle">
 
 To interact with the data in this way, we create meshes of the cortical surface.  The process for creating these meshes begins by identifying the white matter from T1-anatomical data. We use [FreeSurfer](http://surfer.nmr.mgh.harvard.edu/fswiki) to automatically segment our T1 images into different types of tissue. Sometimes we touch up the segmentations using [ITKSnap](http://www.itksnap.org/pmwiki/pmwiki.php).  A description of our segmentation process can be found [here](https://github.com/vistalab/vistasoft/wiki/Segmentation).
 
