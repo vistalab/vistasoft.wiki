@@ -1,7 +1,3 @@
-[http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#mrMesh Original Mesh page]
-
-![](images/MeshVisualize.jpg)
-
 There are many advantages to examining functional data on 3D renderings of the surface of the brain.  Most importantly, these renderings help the scientist understand where the different regions are with respect to one another and with respect to the major features of the brain.
 
 <img src="images/MeshVisualize.jpg" width=300 align="middle">
@@ -325,3 +321,10 @@ See the [[Volume#The_MATLAB_VOLUME.7B.7D_variable|Volume wiki page]] for more in
 Other helpful functions for meshes:
 *meshCursor2Volume
 *mrmMapVerticesToGray
+
+### Historical
+Some of the information on this page is out-of-date.  In particular, we do not use the .class files any more.
+
+[http://web.stanford.edu/group/vista/cgi-bin/wiki/index.php/Software#mrMesh Original Mesh page]
+
+![](images/MeshVisualize.jpg)
