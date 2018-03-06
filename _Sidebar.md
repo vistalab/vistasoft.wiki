@@ -13,6 +13,7 @@
    * [DWI Initialization](dwi-Initialization)
    * [DWI Parameters](dwi-InitParams)
    * [DWI Files](DWI-Files)
+* [Visualization](Visualization-overview)
 * [Tractography](Tractography-Overview)
    * [LiFE](LiFE)
    * [Ensemble Tractography](Ensemble-Tractography)
