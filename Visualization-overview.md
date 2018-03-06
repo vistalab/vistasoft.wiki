@@ -1,5 +1,5 @@
 
-In process of converting to Markdown from Mediawiki
+**In process of converting to Markdown from Mediawiki.  Also in process for updating.**
 
 MeshVisualize.jpg
 
@@ -7,10 +7,8 @@ There are many advantages to examining functional data on 3D renderings of the s
 
 To interact with the data in this way, we create meshes of the cortical surface.  The process for creating these meshes begins by identifying the white matter from T1-anatomical data. We use [ITKGray](ITKGray-Using) to segment the T1 data. 
 
-We create a mesh, smooth and shade them, from mex-functions called from Matlab.
-
 The software architecture for interacting with the 3D meshes is based on a client-server model (mrMesh).
-The server is a stand-alone program for Windows, Linux, and Mac that uses OpenGL routines for fast rendering of 3D  wire meshes. The client is a set of Matlab routines that send commands and data to the server.
+The server is a stand-alone program for Windows, Linux, and Mac that uses OpenGL routines for fast rendering of 3D  wire meshes. The client is a set of Matlab routines that send commands and data to the server. We create a mesh, smooth and shade them, from mex-functions called from Matlab.  As Matlab and hardware have gotten faster, we are considering eliminating some of these mex-functions.
 
 # System and software requirements
 
@@ -35,10 +33,10 @@ We created several means of interacting with these 3D representation.
 
 There is a 3D Window for interacting with meshes. There is also a newer Gray Menu within a volume or gray window which contains a subset of the most commonly used options These two interfaces both allow you to do several things:
 
-    * You can build, load and save meshes based on the installed gray/white segmentations. (.class files from mrGray)
-    * You can display data (corAnal fields, parameter maps) on the surface.
-    * You can draw ROIs on the surface.
-    * You can show ROIs defined from other sources on the surface. 
+    * Build, load and save meshes based on the installed gray/white segmentations.
+    * Display data (corAnal fields, parameter maps) on the surface.
+    * Draw ROIs on the surface.
+    * Show ROIs defined from other sources on the surface. 
 
 It is possible to create, smooth, and display meshes from the Matlab command line interface without invoking the full [[mrVista]] interface. The methods are summarized here.
 
