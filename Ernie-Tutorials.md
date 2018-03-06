@@ -16,12 +16,12 @@ These tutorials initialize a vistasession from raw MRI files, and then preproces
 * [t_motionCorrection](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/timeseries/t_motionCorrection.m)
 * [t_averageTSeries](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/timeseries/t_averageTSeries.m)
 
-### Atlases and Population Receptive field modeling
+### Atlases, ROIs, and Population Receptive field modeling
 These tutorials set up and solve pRF models.
-* [t_atlasAndTemplates.m](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_atlasAndTemplates.m)
+* [t_atlasAndTemplates](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_atlasAndTemplates.m)
 * [t_pRF](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRF.m)
 * [t_pRFInplane](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRFInplane.m)
-
+* [t_ROIAnalysis](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_ROIAnalysis.m)
 ### TODOs
 * Tutorial to predict responses from pRF model for a different stimulus
 * Publish tutorials by code
