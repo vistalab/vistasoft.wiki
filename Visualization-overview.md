@@ -1,21 +1,24 @@
-[[Image:MeshVisualize.jpg|thumb|right|250px|Mesh colored by curvature]]
+
+In process of converting to Markdown from Mediawiki
+
+MeshVisualize.jpg
 
 There are many advantages to examining functional data on 3D renderings of the surface of the brain.  Most importantly, these renderings help the scientist understand where the different regions are with respect to one another and with respect to the major features of the brain.
 
-To interact with the data in this way, we create meshes of the cortical surface.  The process for creating these meshes begins by identifying the white matter from T1-anatomical data. We use [[ITKGray-Using | ITKGray]] to segment the T1 data. 
+To interact with the data in this way, we create meshes of the cortical surface.  The process for creating these meshes begins by identifying the white matter from T1-anatomical data. We use [ITKGray](ITKGray-Using) to segment the T1 data. 
 
 We create a mesh, smooth and shade them, from mex-functions called from Matlab.
 
 The software architecture for interacting with the 3D meshes is based on a client-server model (mrMesh).
 The server is a stand-alone program for Windows, Linux, and Mac that uses OpenGL routines for fast rendering of 3D  wire meshes. The client is a set of Matlab routines that send commands and data to the server.
 
-= System and software requirements =
+# System and software requirements
 
 To use the mesh software you must follow the set up instructions for [[Matlab]]. On WIndows, you must have the libraries and .NET framework installed as described in the [[Matlab#Installing_Necessary_Libraries | installing libraries section.]] On Linux, you will need the correct versions of the dynamically linked libraries. If you have problems with compatibility, you will need to recompile mrMeshSrv for your system. To do so, check out [[Mesh Compile]] for specific instructions.
 
 On Linux you must be running a video card with proprietary 3D accelerated graphics drivers. mrMesh will not work properly with open source 3D drivers!
 
-== Known Issues ==
+## Known Issues 
 
 In some computers (like KA's Panasonic laptop), the installation of these three dlls doesn't solve the mex error. This might be because a little bit different version of the dll (e.g. msvcp71.dll) is called. You can find out the dependencies of dlls by using a free software named "Dependency Walker" (http://www.dependencywalker.com/).
 
@@ -24,7 +27,7 @@ mrMesh runs on 32-bit linux machines and Macs with PowerPC architecture. Support
 The mrMesh code is known to have problems with 64-bit Intel architecture (specifically, Xeon architecture) machines. The code seems to have no problems with 64-bit AMD processor machines. This is an odd bug which we are trying to figure out; likely the core mrMesh code will be re-implemented in Python to be more portable. This can be worked around (in linux, at least) by starting MATALB with the 
 '''-glnx86''' flag, which forces 32-bit mode.
 
-= mrVista meshes =
+# mrVista meshes 
 
 mrVista analyses are tightly integrated with mesh representations; we do much of our analysis by interacting with the data on a 3D mesh representation of the cortical surface.
 
@@ -37,10 +40,9 @@ There is a 3D Window for interacting with meshes. There is also a newer Gray Men
     * You can draw ROIs on the surface.
     * You can show ROIs defined from other sources on the surface. 
 
-
 It is possible to create, smooth, and display meshes from the Matlab command line interface without invoking the full [[mrVista]] interface. The methods are summarized here.
 
-== Creating a mesh ==
+## Creating a mesh 
 You can use [http://white.stanford.edu/software/downloadsData/mrVistaAnatomy.zip a sample anatomical data set] to experiment with building meshes. 
 
 After downloading and extracting the data, find one of the white matter class files (left.Class or right.Class).  Currently these files are created using [[ITKGray-Using | ITKGray]];  previously we used [[MrGray-Retired | mrGray]].
@@ -80,7 +82,7 @@ To visualize the right hemisphere, you can run
 
 You can also visualize 'both' hemispheres.
 
-== Modifying meshes ==
+## Modifying meshes
 
 A mesh can be smoothed / inflated either from the Matlab command line or from the window interface described below (Open 3D Window).
 
@@ -108,7 +110,7 @@ The number of iterations (200 in the example) determines the level of smoothing.
 
 This will run and create a new mesh file, rightNoSmooth_surfRelaxed_200.mat, which is an inflated version of your original mesh. Back in Windows, you can load this mesh from the 3D window as you would load any mesh file.
 
-== Storing / Retrieving Mesh View Settings ==
+## Storing / Retrieving Mesh View Settings
 
 There are some tools to remember the view angle, zoom, and lighting in a mesh, and restore it later. The main tool is, in the [[Gray_Menu|Gray Menu]], the '''Mesh Settings''' options. This sub-menu will allow you to store, retrieve, rename, and delete settings for the currenlty-selected mesh attached to the Volume/Gray window. The settings are saved in a file named "MeshSettings.mat", in the same directory as the mesh files. These settings can be used by any meshes in that directory. 
 
@@ -142,7 +144,7 @@ meshCompareScans(view, scans, dts, angles, savePath, leg);
 meshCompareScans(VOLUME{1}, [1:4], 'Original', {'Medial' 'Posterior' 'Lateral'}, 'Images/Comparison.png'), 1);  
 </code>
 
-== ROI selection: functions ==
+## ROI selection: functions 
 
 Regions of interest can be imported onto the mesh from the Gray (or Volume) window.
 
@@ -154,7 +156,7 @@ You can access the menu function '''Gray | Mesh ROIs | Grow Gray Matter Patch fr
 
 (This section needs editing).
 
-== ROI selection: drawing ==
+## ROI selection: drawing
 
 We describe how to draw ROIs directly onto the 3D visualization.  
 
@@ -183,9 +185,9 @@ Summary of keystrokes, in a typical sequence:
 * '''f''' (fill selected region, click within region)
 * '''d''' (toggles between interactive and drawing mode, in this sequence: exit drawing mode)
 
-== Creating mesh pictures for publications and talks ==
+## Creating mesh pictures for publications and talks 
 
-=== [[mrmViewer]] Stand-alone Mesh Viewer ===
+### [[mrmViewer]] Stand-alone Mesh Viewer 
 You can use the function [[mrmViewer]] to set up a mesh window that you use during a talk.  Simply save the mesh from the 3D window in [[mrVista]]. Then, before your talk, use [[mrmViewer]] to load the mesh and display the mesh. You can close the viewer and even Matlab during your talk.  The mesh windows will still be available as long as you leave the mesh server running.
 
 The program brings up a small window that allows you to select the fMRI or diffusion data file. The program starts the meshServer by calling mrmStart, and then brings up a window with the selected data.
@@ -196,8 +198,7 @@ The program brings up a small window that allows you to select the fMRI or diffu
 
 This viewer will display meshes that have been saved from [[mrVista]] or image planes and fiber tracts created using [[mrDiffusion]].
 
-
-=== [[mrmMakeMovieGUI]]: Mesh movie maker ===
+### [[mrmMakeMovieGUI]]: Mesh movie maker
 
 [[mrmMakeMovieGUI]] is a tool for making movies (rotating, zoom, translating) of meshes.
 
@@ -205,11 +206,12 @@ This movie maker can be accessed directly or from [[mrmViewer]].
 
 Alternatively, it can be opened manually with one argument: the mesh ID.  The mesh ID is the number displayed in the window header of any mesh displayed by the mrMesh server.  Sometimes these are displayed as mrMesh 1.  In that case the mesh ID is simply the number 1. For example,
 
- mrmMakeMovieGUI(1)
+   mrmMakeMovieGUI(1)
 
 An example of a movie generated with this tool: http://white.stanford.edu/~rfbowen/brainMovie.avi
 
-=== Scripting the production of many mesh images ===
+### Scripting the production of many mesh images
+
 The mesh code is accessible via the MATLAB command line, and can be scripted. Some useful functions for scripting include:
 * '''meshStoreSettings''': saves the view angle, zoom level, and lighting settings for a mesh, in order to retrieve the same view settings later. (E.g., if you want to view several different maps on the brain using the same angle.)
 * '''meshRetrieveSettings''': retrieves the stored settings. 
@@ -221,7 +223,7 @@ In additions, there are some example scripts in the repository and on this wiki 
 
 There is also a page containing an [[Example Mesh Snapshot Script]] which Rory used to create images of different data maps (retinotopic in this example) across different subjects, hemispheres, and view angles in a consistent way.
 
-== Projecting data onto a mesh without a mrSESSION structure ==
+## Projecting data onto a mesh without a mrSESSION structure
 
 (Does this have to be here?)
 
@@ -236,18 +238,18 @@ your data initialized in mrVista. To do this, you will need:
 
 To project the data:
 
-# start mrViewer for the anatomy image: <code> mrViewer anatomy.img </code>
-# select the menu '''File''' | '''Load''' | '''mrGray Segmentation'''. 
-## The program will prompt you for the .class and .gray files, and a name for the segmentation (e.g., 'Right'). 
-## A '''Mesh''' menu will also appear in the mrViewer window, with mesh-related options.
-# If you haven't yet built a mesh, select '''Mesh''' | '''Build Mesh'''. If you have a saved mesh, select '''Mesh''' | '''Load and Display Mesh'''.
-# Load the MR data map: '''File''' | '''Load''' | '''MR Data Map'''. 
-# Set the appropriate thresholds for the map in the [[mrViewer#Overlay | Overlay]] panel.
-# Select '''Mesh''' | '''Project Data Onto Mesh''' to display the map on the mesh, using the same thresholds and settings.
-# Make the mesh panel visible ('''View''' | '''Mesh Panel (Ctrl-5)'''), and click on the Prefs button to access the mesh
+* start mrViewer for the anatomy image: <code> mrViewer anatomy.img </code>
+* select the menu '''File''' | '''Load''' | '''mrGray Segmentation'''. 
+    * The program will prompt you for the .class and .gray files, and a name for the segmentation (e.g., 'Right'). 
+    * A '''Mesh''' menu will also appear in the mrViewer window, with mesh-related options.
+* If you haven't yet built a mesh, select '''Mesh''' | '''Build Mesh'''. If you have a saved mesh, select '''Mesh''' | '''Load and Display Mesh'''.
+* Load the MR data map: '''File''' | '''Load''' | '''MR Data Map'''. 
+* Set the appropriate thresholds for the map in the [[mrViewer#Overlay | Overlay]] panel.
+* Select '''Mesh''' | '''Project Data Onto Mesh''' to display the map on the mesh, using the same thresholds and settings.
+* Make the mesh panel visible ('''View''' | '''Mesh Panel (Ctrl-5)'''), and click on the Prefs button to access the mesh
 preferences, controlling how data are projected onto the mesh.
 
-= Creating a [[Flat]] view from a mesh=
+# Creating a [Flat] view from a mesh
 
 We use the flattening tool [[mrFlatMesh]] to create a flattened representation from a mesh. This tool was written by Alex Wade. 
 
@@ -257,7 +259,7 @@ The [[Flat]] page contains information on performing analyses on the flat view, 
 
 (Do we still need this [http://white.stanford.edu/~brian/mri/segmentUnfold.htm segmenting and unfolding page]? I think not - BW)
 
-=Mesh Structure=
+# Mesh Structure
 
 A mesh is a [http://en.wikipedia.org/wiki/Edge_(graph_theory) graph] structure composed of nodes, vertices, and edges. 
 
@@ -265,7 +267,7 @@ mrMesh Server allows you to interact with the mesh outside of mrVista.
 
 This section should contain info about the mesh structure handy for programming with the mesh. 
 
-==Fields==
+## Fields
 Edit meshGet, meshSet, mrmGet, mrmSet to see more information.
 
 X/Y/Z coordinates are given in "mrVista" space, which for a given brain is about X:0-200 (200 is right-most), Y:0-200 (200 is most posterior), Z:0-150 (150 is most inferior). 
@@ -285,7 +287,7 @@ X/Y/Z coordinates are given in "mrVista" space, which for a given brain is about
 * Has as many other colors as your ROI does. E.g., purple: [128; 0; 128; 128]; % purple is equal parts R and B, no G
 * To change what the mesh looks like, you can manipulate the the colors matrix, and then update the colors field: '''mrmSet(msh,'colors',uint8(round(newColors')));'''
 
-==How is a mesh created?==
+## How is a mesh created?
 <ol>
 <li> '''mrgGrowGray''' turns the voxels from the gray/white segmentation created by itkGray into a gray matter graph structure with a specified number of gray layers. It returns nodes, edges, and classData. 
 * A gray voxel is equivalent to one node.
@@ -295,7 +297,7 @@ X/Y/Z coordinates are given in "mrVista" space, which for a given brain is about
 * For example, we can use '''meshColor(meshSmooth(msh))''' to view a smoothed mesh. 
 </ol>
 
-===Mesh Issue===
+### Mesh Issue
 '''mrgGrowGray''' returns nodes and '''meshBuildFromClass''' returns msh.vertices. However, the mesh created does not have a vertexGrayMap mesh field. This field is important for connecting the vertices to the nodes.
 *You need a vertexGrayMap provides the node index for a serious of vertices  that you can then use to interact with the node matrix at a given vertex. 
 * nodeIndex= msh.vertexGrayMap(1, vertexIndex);
