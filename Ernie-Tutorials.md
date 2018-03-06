@@ -1,4 +1,4 @@
-###An end-to-end sequence of tutorials on an example data set
+# An end-to-end sequence of tutorials on an example data set
 These tutorials download (a) a freesurfer directory, and (b) a sample data set. The freesurfer directory will be copied to your local freesurfer subjects directory. The sample data set will be placed in your vistasoft/local directory. The sameple data set contains a fully processed mrVista session, including the mrSESSION file, pre-processed data, meshes and class files, pRF model solutions, and so on. The tutorials below show, step-by-step, how this fully processed session is created. 
 
 ### Volume anatomy, classification file, and meshes
