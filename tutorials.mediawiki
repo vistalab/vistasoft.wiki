@@ -3,30 +3,6 @@ Vistasoft tutorials operate on sample data sets. Accessing the sample data sets 
 ==An end-to-end sequence of tutorials on an example data set==
 This is a [[Ernie Tutorials|sequence of tutorials]] that goes through several steps of processing on a sample data set. It begins by getting anatomical files from Freesurfer, then initializes a vistasession, then precosseses the data, then runs a pRF model. 
 
-*[https://github.com/vistalab/vistasoft/wiki/t_initAnatomyFromFreesurfer t_initAnatomyFromFreeSurfer]
-**get the anatomical files and create a volume nifti and a grey/white boundary nifti
-
-*[https://github.com/vistalab/vistasoft/wiki/t_initVistaSession t_initVistaSession]
-**initialize a mrVista session
-
-*[https://github.com/vistalab/vistasoft/wiki/t_alignInplaneToVolume t_alignInplaneToVolume]
-**align the inplanes to the volume anatomy
-
-*functional preprocessiong
-**motion correction, clip time series, smoothing etc.... 
-
-*install the segmentation as gray
-** some choices here 
-
-*transform timeseries from the inplanes to the volume/gray
-
-*[https://github.com/vistalab/vistasoft/wiki/t_glmRun t_glmRun]
-**fit a GLM
-
-*fit the pRF model
-
-*build a mesh and view the fits
-
 ==Tutorials by category==
 * [[anatomy-tutorials|anatomy]]
 **for ubuntu version 14.04, mri_convert across multiple versions of freesurfer produces a segmentation fault as discussed [https://www.mail-archive.com/freesurfer@nmr.mgh.harvard.edu/msg38161.html here]
