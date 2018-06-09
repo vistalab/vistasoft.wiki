@@ -10,4 +10,4 @@ which is stored in Applications2/Retinotopy/standard.
 
 There is an object_retinotopy directory in vistadisp.  It was written some time ago by RAS, and we aren't sure about its current status.
 
-Rosemary used the code from Kendrick Kay, which can be downloaded from [this site](https:/kendrickkay.net)
+Rosemary used the code from Kendrick Kay, which can be downloaded from [this site](http://kendrickkay.net/analyzePRF/)
