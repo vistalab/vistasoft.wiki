@@ -1,5 +1,7 @@
-Running the pRF stimulation methods requires [vistasoft](https://github.com/vistalab/vistasoft), [vistadisp](https://github.com/vistalab/vistadisp), and [Psychtoolbox](http://psychtoolbox.org/)
 
+## Dependencies
+
+Running the pRF stimulation methods requires [vistasoft](https://github.com/vistalab/vistasoft), [vistadisp](https://github.com/vistalab/vistadisp), and [Psychtoolbox](http://psychtoolbox.org/)
 
 ## Standard retinotopy with checkerboards
 
