@@ -20,7 +20,7 @@ These tutorials initialize a vistasession from raw MRI files, and then preproces
 These tutorials set up and solve pRF models.
 * [t_atlasAndTemplates](https://github.com/vistalab/vistasoft/blob/master/tutorials/anatomy/anatomy/t_atlasAndTemplates.m)
 * [t_pRF](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRF.m)
-* [t_pRFInplane](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRFInplane.m)
+* [t_pRFInplane](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_pRFInplane.m) (In development; Currently produces an error)
 * [t_ROIAnalysis](https://github.com/vistalab/vistasoft/blob/master/tutorials/bold/statistical/t_ROIAnalysis.m)
 ### TODOs
 * Tutorial to predict responses from pRF model for a different stimulus
