@@ -5,3 +5,7 @@ The location of the files that need to be compiled are in the mrMesh subdirector
 The instructions for the mex compile (Matlab) are in the header of pnet.c.  Here is a look 
 
 ![image](https://github.com/user-attachments/assets/93dc259c-fb28-415f-bc00-f1c9d8c17d93)
+
+On August 27, 2024 Wandell used mex -O pnet.c to generate the mex file for Apple silicon.  It generated 9 warnings, but did complete.
+
+[Warning from the compile](pnet-warning-messages)
