@@ -17,7 +17,7 @@ We then did an install.
 
 An issue with wine is that it requires Rosetta 2 to be installed.  I already had it installed, and we think many people do. To check, we ran this:
 
-  `arch -x86_64 zsh'
+  `arch -x86_64 zsh`
 
 It returned and that required Rosetta.
 
