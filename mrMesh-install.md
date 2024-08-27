@@ -9,3 +9,21 @@ The instructions for the mex compile (Matlab) are in the header of pnet.c.  Here
 On August 27, 2024 Wandell used mex -O pnet.c to generate the mex file for Apple silicon.  It generated 9 warnings, but did complete.
 
 [Warning from the compile](pnet-warning-messages)
+
+We then did an install. 
+
+   `brew update`
+   `brew install wine-stable`
+
+An issue with wine is that it requires Rosetta 2 to be installed.  I already had it installed, and we think many people do. To check, we ran this:
+
+  `arch -x86_64 zsh'
+
+It returned and that required Rosetta.
+
+Then, I invoked
+
+   `wine mrMeshSrv.exe`
+
+I had to go to Settings, Privacy and Security, to allow wine to run.  I did, and then the mrMeshSrv window appeared on my Mac.
+
