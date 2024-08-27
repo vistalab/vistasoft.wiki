@@ -18,6 +18,8 @@ On Linux you must be running a video card with proprietary 3D accelerated graphi
 
 # mrVista meshes 
 
+[mrMesh installation]
+
 mrVista analyses are tightly integrated with mesh representations; we do much of our analysis by interacting with the data on a 3D mesh representation of the cortical surface.
 
 We created several means of interacting with these 3D representation.
