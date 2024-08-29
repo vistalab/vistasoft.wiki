@@ -12,8 +12,9 @@ On August 27, 2024 Wandell used mex -O pnet.c to generate the mex file for Apple
 
 We then did an install. 
 
-   `brew update
-   brew install wine-stable`
+   `brew update`
+
+   `brew install wine-stable`
 
 An issue with wine is that it requires Rosetta 2 to be installed.  I already had it installed, and we think many people do. To check, we ran this:
 
