@@ -1,3 +1,8 @@
+The RDT methods have been deprecated.  
+
+See mrtInstallSampleData and related for the new approach which is based on the OSF download and API.
+
+## Deprecated
 For several reasons, including tutorials and unit testing, it is useful to have access to specific data sets. The size of the MRI data needed for these purposes can be too large to store in a git repository.  We use cloud storage, instead. And we interact with the data using the Matlab [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox).
 
 Data are stored on an Amazon machine running an Archiva server.  You can browse the [vistasoft repository](http://52.32.77.154/#browse~vistasoft). Scripts illustrating how to use the Remote Data Toolbox (RDT) are in the [vistasoft/rdt directory](https://github.com/vistalab/vistasoft/tree/master/rdt). 
