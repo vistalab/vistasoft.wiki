@@ -7,7 +7,7 @@ Building with 'Xcode with Clang'.
 /Users/wandell/Documents/MATLAB/vistasoft/mrMesh/tcpToolbox/pnet.c:193:34: warning: illegal character encoding in string literal [-Winvalid-source-encoding]
               
     "Copyright (C) Peter Rydes<E4>ter, Sweden, et al. , 1998 - 2003\n"
-                                        ^~~~
+                               ^~~~
 
 /Users/wandell/Documents/MATLAB/vistasoft/mrMesh/tcpToolbox/pnet.c:695:48: warning: incompatible pointer types passing 'int[20]' to parameter of type 'const mwSize *' (aka 'const unsigned long *') [-Wincompatible-pointer-types]
 
