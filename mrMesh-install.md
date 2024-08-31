@@ -8,19 +8,25 @@ The instructions for the mex compile (Matlab) are in the header of pnet.c.  Here
 
 On August 27, 2024 Wandell used mex -O pnet.c to generate the mex file for Apple silicon.  It generated 9 warnings, but did complete.
 
-[Warning from the compile](pnet-warning-messages)
+[Warning from the Apple Silicon compile](pnet-warning-messages)
 
-We then did an install. 
+We then installed 'wine' using 'brew'.  I did this both on the Apple Silicon and on my Intel Mac at home. 
+```
+   brew update
+   brew install wine-stable
+```
 
-   `brew update`
+I had not updated using brew in a long time, so I also called `brew upgrade`.  In some cases, the brew install required permission to write or create new directories.  The brew command can not be run as sudo any more.  So I did a couple of 
 
-   `brew install wine-stable`
+`chmod -R wandell <directoryName>`
 
-An issue with wine is that it requires Rosetta 2 to be installed.  I already had it installed, and we think many people do. To check, we ran this:
+to let brew complete its task.
+
+Another issue with wine is that it requires Rosetta 2 to be installed on Apple Silicon.  I already had it installed, and we think many people do. To check, we ran this:
 
   `arch -x86_64 zsh`
 
-It returned and that required Rosetta.
+It returned and since it required Rosetta, I figured Rosetta was installed.  I ran the same command on my Intel Mac, and it ran there, too.  
 
 Then, I invoked
 
