@@ -2,6 +2,8 @@ The RDT methods have been deprecated.
 
 See mrtInstallSampleData and related for the new approach which is based on the OSF download and API.
 
+We need to write a page for OSF Sample Data
+
 ## Deprecated
 For several reasons, including tutorials and unit testing, it is useful to have access to specific data sets. The size of the MRI data needed for these purposes can be too large to store in a git repository.  We use cloud storage, instead. And we interact with the data using the Matlab [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox).
 
