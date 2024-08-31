@@ -1,3 +1,6 @@
+# Apple Silicon warning messages
+
+
 Building with 'Xcode with Clang'.
 
 /Users/wandell/Documents/MATLAB/vistasoft/mrMesh/tcpToolbox/pnet.c:62:69: warning: '/*' within block comment [-Wcomment]
