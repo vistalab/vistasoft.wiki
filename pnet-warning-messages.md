@@ -5,22 +5,23 @@ Building with 'Xcode with Clang'.
                                                                     ^
 
 /Users/wandell/Documents/MATLAB/vistasoft/mrMesh/tcpToolbox/pnet.c:193:34: warning: illegal character encoding in string literal [-Winvalid-source-encoding]
-              "Copyright (C) Peter Rydes<E4>ter, Sweden, et al. , 1998 - 2003\n"
+              `"Copyright (C) Peter Rydes<E4>ter, Sweden, et al. , 1998 - 2003\n"`
                                         ^~~~
 
 /Users/wandell/Documents/MATLAB/vistasoft/mrMesh/tcpToolbox/pnet.c:695:48: warning: incompatible pointer types passing 'int[20]' to parameter of type 'const mwSize *' (aka 'const unsigned long *') [-Wincompatible-pointer-types]
 
-            gplhs[gret_args] = mxCreateNumericArray(0,dims,id,mxREAL);
+```            gplhs[gret_args] = mxCreateNumericArray(0,dims,id,mxREAL);
                                                       ^~~~
+```
 
 /Applications/MATLAB_R2024a.app/extern/include/matrix.h:971:49: note: passing argument to parameter 'dims' here
 mxCreateNumericArray(mwSize ndim, const mwSize *dims, mxClassID classid, mxComplexity flag);
                                                 ^
 
 /Users/wandell/Documents/MATLAB/vistasoft/mrMesh/tcpToolbox/pnet.c:697:61: warning: incompatible pointer types passing 'int[20]' to parameter of type 'const mwSize *' (aka 'const unsigned long *') [-Wincompatible-pointer-types]
-            gplhs[gret_args] = mxCreateNumericArray(return_no_dims,dims,id,mxREAL);
+```            gplhs[gret_args] = mxCreateNumericArray(return_no_dims,dims,id,mxREAL);
                                                                    ^~~~
-
+```
 
 /Applications/MATLAB_R2024a.app/extern/include/matrix.h:971:49: note: passing argument to parameter 'dims' here
 mxCreateNumericArray(mwSize ndim, const mwSize *dims, mxClassID classid, mxComplexity flag);
