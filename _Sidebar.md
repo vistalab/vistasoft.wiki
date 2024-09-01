@@ -14,6 +14,7 @@
    * [DWI Parameters](dwi-InitParams)
    * [DWI Files](DWI-Files)
 * [Visualization](Visualization-overview)
+   * [Mesh](Mesh)
 * [Tractography](Tractography-Overview)
    * [LiFE](LiFE)
    * [Ensemble Tractography](Ensemble-Tractography)
