@@ -21,7 +21,7 @@
    * [Tract visualization](Tract-visualization)
    * [Tract files](Tract-files)
 * [Tutorials](tutorials)
-   * [Ernie Tutorials](Ernie_Tutorials)
+   * [Ernie Tutorials](Ernie Tutorials)
 * [Software overview](Software-overview)
    * [Git tips](Git-tips)
    + [Remote Data](https://github.com/vistalab/vistasoft/wiki/Remote%20data)
