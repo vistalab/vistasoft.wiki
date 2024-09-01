@@ -16,6 +16,7 @@
 * [Visualization](Visualization-overview)
    * [Mesh](Mesh)
 * [Tractography](Tractography-Overview)
+   * [Ernie Tutorials](Ernie_Tutorials)
    * [LiFE](LiFE)
    * [Ensemble Tractography](Ensemble-Tractography)
    * [Tract visualization](Tract-visualization)
