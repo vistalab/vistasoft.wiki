@@ -16,7 +16,7 @@ The server is a stand-alone program for Windows, Linux, and Mac that uses OpenGL
 
 ## System and software requirements 
 
-To use the mesh software you must follow the set up instructions for [[Matlab]]. On WIndows, you must have the libraries and .NET framework installed as described in the [[Matlab#Installing_Necessary_Libraries | installing libraries section.]] On Linux, you will need the correct versions of the dynamically linked libraries. If you have problems with compatibility, you will need to recompile mrMeshSrv for your system. To do so, check out [[Mesh Compile]] for specific instructions.
+To use the mesh software you must follow the set up instructions for [[Matlab]]. On WIndows, you must have the libraries and .NET framework installed as described in the (Matlab#Installing_Necessary_Libraries | installing libraries section.) On Linux, you will need the correct versions of the dynamically linked libraries. If you have problems with compatibility, you will need to recompile mrMeshSrv for your system. To do so, check out [[Mesh Compile]] for specific instructions.
 
 On Linux you must be running a video card with proprietary 3D accelerated graphics drivers. mrMesh will not work properly with open source 3D drivers!
 
