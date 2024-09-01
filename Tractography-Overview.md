@@ -2,7 +2,7 @@ Overview of tractography methods should go here.
 
 LIFE
 
-Ensemble
+[Ensemble Tractograph](Ensemble-Tractography)
 
 AFQ
 
