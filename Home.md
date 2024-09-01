@@ -10,7 +10,6 @@ Our intention is to integrate information about Vistasoft here. This project is 
 
 * [Wandell Lab](http://vistalab.stanford.edu/wiki) 
 * [Winawer Lab](https://wikis.nyu.edu/pages/viewpage.action?pageId=53865692)
-* [Mezer lab](http://elsc.huji.ac.il/mezer/pages/resources)
 * [Yeatman lab](http://depts.washington.edu/bdelab/software/)
 
 Need updates:  Dumoulin, Mezer
