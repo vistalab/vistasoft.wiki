@@ -4,6 +4,6 @@ Overview of tractography methods should go here.
 
 [Ensemble Tractograph](Ensemble-Tractography)
 
-AFQ
+[AFQ: Automated Fiber (streamline) Quantification](https://github.com/yeatmanlab/AFQ/wiki)
 
 [Contrack](Contrack)
