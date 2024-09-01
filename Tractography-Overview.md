@@ -1,4 +1,4 @@
-Overview of tractography methods should go here.
+Introduction to the tractography tools we have used
 
 [LiFE](LiFE)
 
@@ -7,3 +7,5 @@ Overview of tractography methods should go here.
 [AFQ: Automated Fiber (streamline) Quantification](https://github.com/yeatmanlab/AFQ/wiki)
 
 [Contrack](Contrack)
+
+Also, something about tract visualization with mrMesh
