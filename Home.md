@@ -8,7 +8,6 @@ Certain Vistasoft functions rely on other open-source projects, including SPM, F
 
 Our intention is to integrate information about Vistasoft here. This project is not complete, so that information about Vistasoft is still distributed across several sites. 
 
-* [Wandell Lab](http://vistalab.stanford.edu/wiki) 
 * [Winawer Lab](https://wikis.nyu.edu/pages/viewpage.action?pageId=53865692)
 * [Yeatman lab](http://depts.washington.edu/bdelab/software/)
 
