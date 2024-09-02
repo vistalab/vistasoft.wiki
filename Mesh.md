@@ -16,18 +16,21 @@ The server is a stand-alone program for Windows, Linux, and Mac that uses OpenGL
 
 ## System and software requirements 
 
-To use the mesh software you must follow the set up instructions for [[Matlab]]. On WIndows, you must have the libraries and .NET framework installed as described in the (Matlab#Installing_Necessary_Libraries | installing libraries section.) On Linux, you will need the correct versions of the dynamically linked libraries. If you have problems with compatibility, you will need to recompile mrMeshSrv for your system. To do so, check out [[Mesh Compile]] for specific instructions.
+To use the mesh software you must follow the set up instructions for Matlab. 
 
-On Linux you must be running a video card with proprietary 3D accelerated graphics drivers. mrMesh will not work properly with open source 3D drivers!
+On Windows, you must have the libraries and .NET framework installed as described in the (Matlab#Installing_Necessary_Libraries | installing libraries section.) In particular, mrMeshSrv.exe requires two very old runtime libraries, msvcr70.dll and msvcp70.dll. Microsoft never distributed those directly, but there are still some websites that provide them.
+
+On Linux, you can run mrMestSrv.exe using wine (a windows emulator). Some instructions:
+
+•	Connect to a Linux machine either via the console or using Chrome Remote Desktop
+•	Pull dev branch of Vistasoft
+•	Sudo apt install wine
+•	Launch mrMeshSrv.exe  using wineconsole (it doesn’t work if you just use the regular wine command)
+•	Bumping up the allowed delay in pnet_readmsg (this is actually already checked in to the dev branch
 
 ## Known Issues 
 
-In some computers (like KA's Panasonic laptop), the installation of these three dlls doesn't solve the mex error. This might be because a little bit different version of the dll (e.g. msvcp71.dll) is called. You can find out the dependencies of dlls by using a free software named "Dependency Walker" (http://www.dependencywalker.com/).
-
-mrMesh runs on 32-bit linux machines and Macs with PowerPC architecture. Support for the newer Intel Macs is more limited: you can build and smooth surface meshes, but not visualize them (the VTK Mesh Server needs to be recompiled for this architecture). For 64-bit linux, see the [[Mesh#Known Issues| Known Issues]] section below.
-
-The mrMesh code is known to have problems with 64-bit Intel architecture (specifically, Xeon architecture) machines. The code seems to have no problems with 64-bit AMD processor machines. This is an odd bug which we are trying to figure out; likely the core mrMesh code will be re-implemented in Python to be more portable. This can be worked around (in linux, at least) by starting MATALB with the 
-'''-glnx86''' flag, which forces 32-bit mode.
+?? Support for the newer Intel Macs is more limited: you can build and smooth surface meshes, but not visualize them (the VTK Mesh Server needs to be recompiled for this architecture). 
 
 ## mrVista meshes
 
