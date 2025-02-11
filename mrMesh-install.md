@@ -28,9 +28,11 @@ Another issue with wine is that it requires Rosetta 2 to be installed on Apple S
 
 It returned and since it required Rosetta, I figured Rosetta was installed.  I ran the same command on my Intel Mac, and it ran there, too.  
 
-Then, I invoked
+Then, from the directory that contains mrMeshSrv.exe, (vistasoft/mrMesh/meshserver) I invoked
 
    `wine mrMeshSrv.exe`
 
 I had to go to Settings, Privacy and Security, to allow wine to run.  I did, and then the mrMeshSrv window appeared on my Mac.
+
+Next, I should include an example here of how to show a mesh in the Window.  Hopefully one of the tutorials will run.  In fact, with 2024a running this just now crashed Matlab.  I have a vague feeling it runs on other Matlab releases.  
 
